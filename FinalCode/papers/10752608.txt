@@ -1,0 +1,263 @@
+Protein Science ~2000!, 9:466–475.
+Cambridge University Press.
+Printed in the USA.
+Copyright © 2000 The Protein Society An additional aromatic interaction improves the thermostability and thermophilicity of a mesophilic family 11 xylanase: Structural basis and molecular study JACQUES GEORIS,1 FREDERIC DE LEMOS ESTEVES,1 JOSETTE LAMOTTE-BRASSEUR,1 VIVIANE BOUGNET,1 BART DEVREESE,2 FABRIZIO GIANNOTTA,1 BENOÎT GRANIER,3 and JEAN-MARIE FRÈRE1 1Centre d’Ingénierie des Protéines, Institut de Chimie B6, Université de Liège, Sart-Tilman, B-4000 Liège, Belgium 2Laboratorium voor Eiwitbiochemie en Eiwitengineering, Universiteit-Gent, K.L.
+Ledeganckstraat, 35, B-9000 Gent, Belgium 3Bio-Argos, Allée du VI Août, Institut de Chimie B6, Sart-Tilman, B-4000 Liège, Belgium ~Received October 13, 1999; Final Revision December 13, 1999; Accepted December 20, 1999!
+Abstract In a general approach to the understanding of protein adaptation to high temperature, molecular models of the closely related mesophilic Streptomyces sp.
+S38 Xyl1 and thermophilic Thermomonospora fusca TfxA family 11 xylanases were built and compared with the three-dimensional ~3D! structures of homologous enzymes.
+Some of the structural features identified as potential contributors to the higher thermostability of TfxA were introduced in Xyl1 by site-directed mutagenesis in an attempt to improve its thermostability and thermophilicity.
+A new Y11–Y16 aromatic interaction, similar to that present in TfxA and created in Xyl1 by the T11Y mutation, improved both the thermophilicity and thermostability.
+Indeed, the optimum activity temperature ~70 vs. 60 8C! and the apparent Tm were increased by about 9 8C, and the mutant was sixfold more stable at 57 8C.
+The combined mutations A82R0F168H0N169D0D170 potentially creating a R82–D169 salt bridge homologous to that present in TfxA improved the thermostability but not the thermophilicity.
+Mutations R820D170 and S33P seemed to be slightly destabilizing and devoid of influence on the optimal activity temperature of Xyl1.
+Structural analysis revealed that residues Y11 and Y16 were located on b-strands B1 and B2, respectively.
+This interaction should increase the stability of the N-terminal part of Xyl1.
+Moreover, Y11 and Y16 seem to form an aromatic continuum with five other residues forming putative subsites involved in the binding of xylan ~13, 12, 11, 21, 22!.
+Y11 and Y16 might represent two additional binding subsites ~23, 24! and the T11Y mutation could thus improve substrate binding to the enzyme at higher temperature and thus the thermophilicity of Xyl1.
+Keywords: aromatic interaction; endo-b-1,4-xylanase; molecular modeling; site-directed mutagenesis; structural analysis; thermophilicity; thermostability Complete breakdown of xylans requires the action of several enzymes of which endo-b-1,4-xylanases ~EC 3.2.1.8! are the crucial enzymes for depolymerization.
+According to Henrissat and Bairoch ~1993!, xylanases fall into two families.
+Family 10 groups endo-b-1,4-xylanases ~and some cellulases! with high molecular mass ~.30 kDa! and acidic pIs whose three-dimensional ~3D! structures all present ~a0b!8 barrel folds ~Dominguez et al., 1995!.
+Reprint requests to: Jean-Marie Frère, Centre d’Ingénierie des Protéines, Institut de Chimie, B6, Sart-Tilman, B-4000 Liège, Belgium; e-mail: jmfrère@ulg.ac.be.
+Abbreviations: BCX, Bacillus circulans xylanase XynA; CD, circular dichroism; EX 10, family 10 endo-b-1,4-xylanase; EX 11, family 11 endob-1,4-xylanase; IU, international unit; PCR, polymerase chain reaction; SCR, structurally conserved region; SVR, structurally variable region; TfxA, Thermomonospora fusca xylanase TfxA; Xyl1, Streptomyces sp.
+S38 xylanase Xyl1; YNA, Thermomyces lanuginosus xylanase XynA. 466 Family 11 groups xylanases with generally low molecular masses ~,30 kDa! and basic pIs, although acidic pIs have been observed for some enzymes of fungal origin.
+The 3D structures of 10 family 11 endo-b-1,4-xylanases ~EXs 11! are known so far, and the overall structure has the shape of a “right hand” as described by Törrönen et al. ~1994!.
+Xylanases are used in pulp and paper industries to reduce the chlorine consumption in the bleaching process of kraft pulp and thus to lower environmental pollution by organic halogens ~Viikari et al., 1994!.
+The pulp being produced by treating the wood batches at high temperature and basic pH, the subsequent enzymatic procedures require proteins exhibiting a high thermostability and activity in a broad pH range.
+Most xylanases present an optimum activity around 50–60 8C and a half-life of about 1 h at 55 8C.
+However, 16 known xylanases exhibit higher thermal stability and are optimally active at high temperatures.
+Only one EX 11 is optimally active above 80 8C ~Morris et al., 1998!, while six EXs An aromatic interaction improves thermoproperties of a xylanase 467 10 behave similarly, of which three are active above 100 8C ~Saul et al., 1995; Winterhalter & Liebl, 1995; Zverlov et al., 1996!.
+Considering that approximately the same number of enzymes have been isolated in each family, the EX 10-fold appears to be more prone to give rise to thermostable proteins ~Fontes et al., 1995!; however, despite their lower thermostabilities, EXs 11 seem to be more attractive thant EXs 10 in enhancing the bleaching of kraft pulp ~Clarke et al., 1997; Morris et al., 1998; Georis et al., 2000!.
+Table 1.
+Structural features potentially responsible for the thermal stability differences between the EXs 11: T. fusca TfxA, Streptomyces sp.
+S38 Xyl1, B. circulans XynA (BCX), and T. lanuginosus XynA (YNA) T. fusca S38 Xyl1 B. circulans T. lanuginosus Optimum activity 75 8C 60 8C 55 8C 70 8C t102 55 8C 55 min t102 57 8C 50 min t102 608C 7 days 10 min t102 708C .18 h 2 min Salt bridges  ~R57–T188!a ~R59–*!b ~R49–*!
+R58–D192  R80c–E126 ~A82–E128!
+R73–D119 R81–D129  R80c–D167 ~A82–Y170! ~R73–A165! ~R81–Y171!
+E90–R142 D92–R144 E83–R136 E91–R145  R96–D113 R98–D115 R89–D106 D97–R116  E126–R129 E128–K131 ~D119–R122!d ~E126–Q132!
+Aromatic bonds  Y9–F14 ~T11–Y16! ~ –Y5!
+W9–Y14  W39–F45 W41–F47 W30–F36 ~W39–L45!  Y76–Y87 Y78–Y89 Y69–Y80 Y77–Y88 W78–F131 W80–F133 W71–F125 W79–F134  Y86–F153 Y88–F155 ~Y79–V150!
+Y87–F156  ~Y176–Q177! ~Y179–Q180! ~Y174–Q175!
+Y180–F181 Hydrophobic contacts  V59–L75–I88–I147 V61–L77–I90–I149 I51–L68–V81–I144 I60–V76–I89–I147  L83–I125 L85–V127 L76–I118 L84–I128  V84–L163 V86–L165 I77–L160 ~V85–V166!d ~M102–M161–A155! ~M104–M163–A157! ~K95–M158–A152!
+L105–L164–A162  V105–I114 V107–V116 ~V98–I107!d V108–L117 Entropic effects Xaa r Pro S4 T6 — P4 P22 G24 G13 G22 P31 S33 S22 E31 T53 N55 T44 P53 Gly r Xaa A21 G23 G12 G21 A63 G65 G56 G64 S144 G146 S140 S147 Disulfide bridge ~T107–N151! ~S109–N153! ~S100–N148!
+C110–C154 Residues homologous to “sticky patches” F19 F17 — W17 F181 Y185 Ser r Thr T24 S26 I15 Q24 T107 S109 S100 C110 T146 S148 T143 T149 T165 S167 S162 D169 Note that the numbering of the residues is that of each individual protein and is thus different from that in Figure 1. aWhen between parentheses, the residues cannot form the expected interaction. bThe asterisk indicates the protein is shorter; no residue corresponding to YNA D192. cResidues R80 and E126 are involved in a network of three salt bridges with residues R129 and D167. dResidues unable to create the interaction.
+Recently, the 3D structures of two thermostable EXs 11 have been solved.
+The structure of the Bacillus D3 xylanase reveals an unusual feature of surface aromatic residues that form “sticky patches” allowing intermolecular interactions and might contribute to a higher thermostability ~Harris et al., 1997!.
+The thermostability of Thermomyces lanuginosus DSM 5726 XynA seems to be due to the presence of an additional disulfide bridge between Cys100 and Cys154, as well as to an increase in the density of charged 468 J.
+Georis et al. residues throughout the protein ~Gruber et al., 1998!.
+In a general approach to high temperature adaptation, two properties should be distinguished: the thermostability is defined as the ability of an enzyme to remain stable and active after storage at high temperature without substrate, while the thermophilicity is defined as the ability of an enzyme to exhibit activity at high temperature, thus in the presence of substrate.
+Wakarchuk et al. ~1994! and Arase et al. ~1993! have significatively improved the thermostability of the Bacillus circulans XynA and Bacillus pumilus XynA EXs 11, respectively, without improvement of their thermophilicity.
+Xyl1, the major xylanase from Streptomyces sp.
+S38, is responsible for the bleaching and delignification properties of the culture supernatants ~Georis et al., 2000!.
+Moreover, this EX 11 is one of the most active xylanases, nevertheless its thermal stability is lower than that of other well-known thermostable EXs 11 ~Irwin et al., 1994; Harris et al., 1997; Gruber et al., 1998; Morris et al., 1998!.
+Since the known 3D structures of EXs 11 are closely related, models could be constructed of the mesophilic Streptomyces sp.
+S38 Xyl1 and thermophilic Thermomonospora fusca TfxAEXs 11, and the potentially stabilizing forces involved in the acquisition of “intrinsic” thermostability were tentatively identified.
+Some of these features have been introduced in the Xyl1 structure by site-directed mutagenesis in an attempt to improve its properties at high temperatures.
+Results Homology modeling Among the thermostable EXs 11, Thermomonospora fusca TfxA~Irwin et al., 1994! presents the highest identity ~75.9%! and similarity ~87.2%! scores with Streptomyces sp.
+S38 Xyl1, showing a closely phylogenetic relationship ~Georis et al., 1999!.
+To build the molecular models of their catalytic domains, the known 3D structures were first superimposed by the iterative MNYFIT procedure ~Sutcliffe et al., 1987a, 1987b! that revealed eight Structurally Conserved Regions ~SCRs!.Alignments of the sequences of the enzymes to be modeled on those of the xylanases of known 3D structures ~Fig. 1! revealed strong similarities.
+The hybrid structures, generated as explained in Materials and methods, contained the same number of residues as the modeled structures, so that no Structurally Variable Regions ~SVRs! had to be constructed.
+The identity scores between the modeled and hybrid xylanase sequences were very high ~63%! so that the homology modeling method was expected to give very reasonable estimations of the structures.
+There were no overlaps between atoms in the modeled structures and they were subsequently submitted to energy minimization. Fig. 1.
+Alignment of amino acid sequences of EXs 11: comparison of the structural features potentially responsible of their thermal stability.
+Sequences and crystallographic coordinates of the sequences are available under following access numbers in the SWISSPROT data banks and Brookhaven Protein Data Bank: B. circulans XynA ~P09850, 1BCX!, Bacillus strain D3 ~Harris et al., 1997!, D. thermophilum XynB ~U76545!, Streptomyces sp.
+No.36a ~E02180!, S. lividans XlnB et XlnC ~P26515, P26220!, T. fusca ~U01242!, T. lanuginosus XynA ~U35436, 1YNA!, Trichoderma harzianum ~A44593, 1XND!, T. reesei Xyn1 et Xyn2 ~P36218, 1XYN et U24191, 1XYP!.
+The SCRs chosen for molecular model building are boxed in cyan and the regions of the known structures ~1BCX, 1XND, 1XYN, 1XYP, 1YNA! selected to build the hybrid structure are indicated as follows.
+Only one region is boxed in grey when used for the Streptomyces sp.
+S38 Xyl1 and T. fusca TfxA models while two regions are boxed when they were different for the Xyl1 and TfxA models.
+Both catalytic Glu residues ~l and ;! are in boldface.
+The residues hypothesized to be responsible for the stability are numbered as listed in Table 1 and colored as follow: salt bridges ~magenta!, aromatic interactions ~red!, hydrophobic clusters and contacts ~green!, proline or X r Pro transitions ~cyan!, Gly r X transitions ~dark yellow!, and Ser r Thr transitions ~blue!.
+The unsual aromatic residues of the Bacillus D3 xylanase ~Harris et al., 1997! are colored in white and boxed in black.
+In the consensus, strict identities are in capital letters, and residues involved in strictly conserved interactions are colored.
+Comparison of the TfxA and Xyl1 models with the known BCX and YNA structures The models of both enzymes have similar main-chain conformations and possess the first B1 b-strand and a five residue long “cord” ~between SCR 4 and SCR 5! ~Fig. 1!.
+The TfxA model was compared to that of the mesophilic Xyl1, and to the 3D structures of the mesophilic B. circulans XynA ~BCX! and the thermophilic T. lanuginosus XynA ~YNA!
+EXs 11.
+Some potential stabilizing forces, which might explain these differences, are listed in Table 1 and compared to those of other EXs 11 in Figure 1.
+Both mesophilic Xyl1 and BCX enzymes possess three salt bridges while YNA presents four and TfxA five ~Table 1!.
+The TfxA model reveals a unique network D167-R80-E126-R129 composed of three salt bridges ~numbered 3, 2, and 6!.
+Interestingly, BCX contains three of these four residues, but the conformation of R122 is such that it cannot form salt bridge 6 with D119.
+Moreover, when compared to Xyl1, TfxA salt bridge 6 is reinforced by the replacement of K by R.
+None of the 12 aligned xylanases exhibited all salt bridges ~Fig. 1!.
+Thus, although conserved in the four studied structures, salt bridges 4 and 5 are not conserved in all aligned sequences.
+Moreover, these are the only bridges to be strictly conserved in the most thermostable EX 11 described, Dictyoglomus thermophilum XynB ~Morris et al., 1998!.
+However, other salt bridge~s! could be located at unusual structural positions such as the YNA salt bridge 1 ~Table 1; Fig. 1!.
+The aromatic–aromatic interactions 2, 3, 4 are highly conserved, while interaction 5 is well conserved with the exceptions of the B. circulans and Bacillus D3 enzymes ~Fig. 1!.
+BCX and Xyl1 exhibit three and four aromatic interactions, respectively, while YNA and TfxA present a fifth one ~numbered 1! between aromatic residues 9 ~Y or W! and 14 ~F or Y! located on strands B1 and B2, respectively.
+Interestingly, the absence of interaction 2 in YNA is compensated by the additional Y180–F181 interaction corresponding to one of the aromatic “sticky patches” motifs described in the Bacillus D3 xylanase by Harris et al. ~1997!.
+The other wellconserved aromatic residues are probably involved in interactions with the substrate.
+Despite the fact that no large hydrophobic cluster has been identified, four TfxA hydrophobic contacts or small cluster ~1, 2, 3, and 5! are well conserved in all EXs 11 ~Fig. 1; Table 1!.
+However, some amino acid replacements can modify the effects of these interactions.
+Indeed, the longer V107–V116 distance ~4.5 Å! in Xyl1 when compared to V105–I114 ~3.9 Å! in TfxA decreases the stabilizing effect.
+The YNA 3D structure and sequence comparisons ~Fig. 1! suggest that YNA and Dictyoglo- An aromatic interaction improves thermoproperties of a xylanase 469 470 J.
+Georis et al. mus thermophilum XynB exhibit an additional hydrophobic stabilizing effect for which no real counterpart can be found in BCX, Xyl1, and TfxA ~Table 1!.
+Four prolines are strictly conserved in EXs 11 except for the acidic Xyn1 from Trichoderma reesei ~Fig. 1!.
+Two residues of the mesophilic Xyl1 and BCX xylanases are replaced by prolines in the thermophilic TfxA ~P22 and P31! and YNA ~P4 and P53! enzymes.
+Moreover, three Gly residues of Xyl1 ~two in BCX and YNA! are replaced by other amino acids in TfxA ~A21, A63, S144 in TfxA!.
+Moreover, we observe a T0S ratio of 1.7 ~T 1 S 5 46! for TfxA vs. 1.65 ~T 1 S 5 45! for Dictyoglomus thermophilum XynB, 1.4 ~T 1 S 5 31! for YNA, 1.4 ~T 1 S 5 43! for BCX and only 1.1 ~T 1 S 5 46! for Xyl1.
+Specific Ser r Thr substitutions are reported in Table 1 and should stabilize proteins, mainly in b-sheets, due to the relative bulkiness of the Thr side chain as described by Argos et al. ~1979!.
+Xyl1 and TfxA do not contain a disulfide bond corresponding to that found in YNA ~Gruber et al., 1998!.
+Xyl1 Cys44 is conserved in some other Streptomyces xylanases; these enzymes contain another Cys residue replacing Xyl1 Thr76.
+However, the location of Cys44 and Cys76 is such that they cannot form a disulfide bond.
+Potential surface charges have been identified and numbered using the GRASP program ~Nicholls et al., 1991! and revealed a higher number of charges on the surface of the thermophilic YNA ~n 5 21! and TfxA ~n 5 20! enzymes when compared to their mesophilic Xyl1 ~n 5 13! and BCX ~n 5 12! counterparts.
+Structural localization of the different mutations Several factors described above as possibly responsible for the higher thermostabilities of TfxA or YNA have been used in an attempt to improve the thermal stability of Xyl1.
+The potentially Fig. 2.
+Modeled catalytic domains of the Xyl1 and TfxA and localization of target residues for site-directed mutagenesis.
+The residues are shown in the following colors: salt bridges ~pink!, aromatic interactions ~red!, and X r Pro ~cyan! transitions.
+The figure was obtained with the help of the MOLSCRIPT program. stabilizing effects introduced in Xyl1 by site-directed mutations were selected on the basis of ~1! steric reasons ~torsion angle values c and f!, ~2! their absence in Xyl1 and presence in TfxA, and ~3! the fact that they had not been previously studied by Arase et al. ~1993!, Wakarchuk et al. ~1994!, or Sung et al. ~1998!.
+These mutations, also shown in Figure 2, are as follows: ~1!
+Protein X1A.
+A potential aromatic interaction homologous to that of the thermophilic EXs 11, YNA ~Y-F!, TfxA ~W-F!, and D. thermophilum XynB ~F-Y! ~numbered 1 in Table 1! has been created in Xyl1 by the T11Y substitution.
+This Y11–Y16 interaction would involve residues on b-strands B1 and B2. ~2!
+Protein X1B.
+TfxA presents a proline in a position corresponding to Ser33 of Xyl1.
+The S33P substitution was performed in the loop between b-strands A2 and A3. ~3!
+Protein X1C.
+Xyl1 presents an E128–K131 salt bridge and mutations A82R and Y170D have been performed to create the R82–D170 interaction.
+A82 is in the C-terminal extremity of b-strand B5 on the loop between b-strands B5 and B6b.
+Y170 is on the loop between the a-helix and b-strand B4 in the N-terminal part of B4.
+However, the model shows that residues R82 and E128 cannot create a salt bridge network homologous to D167-R80-E126-R129 in TfxA. ~4!
+Protein X1D.
+The sequence alignment of TfxA, Xyl1, and the highly isologous mesophilic Streptomyces lividans XlnB ~Fig. 3A! reveals that Y170 of Xyl1 does not exactly correspond to D167 in TfxA.
+The FNY motif of Xyl1 has also been replaced by HD-, with the selective mutations F168H, N169D, and DY170. ~5!
+The above mutations have been also combined to study the possible additivity of their contributions yielding the X1AB, X1AC, X1ABC, and X1ABD proteins.
+An aromatic interaction improves thermoproperties of a xylanase 471 Fig. 3.
+A: Effect of temperature on the relative activity.
+P0Pmax ~%! characterizes the relative activity where P is the amount of product and Pmax is the amount of product formed by the wild-type enzyme when incubated at its optimum temperature for 10 min at pH 6 with 1% birchwood xylan as substrate.
+B: Residual activity after incubation of mutant and wild-type Xyl1 at 57 8C without substrate.
+Purified proteins ~50 mg0mL! were incubated without substrate in Na phosphate buffer at pH 6 and different temperatures, and the residual activity was determined at 55 8C.
+Preliminary characterization of the recombinant proteins The molecular masses of the purified proteins determined by laser-MS were in good agreement with those calculated from the sequence.
+Far-UV CD spectra obtained between 200–250 nm for the native recombinant enzymes were similar to those of the wildtype Xyl1, except for X1A, X1B, and X1AB ~not shown!.
+Effects of temperature on the activity X1A presents an optimum temperature of about 68–70 8C, i.e., 8 to 10 8C higher than the wild-type Xyl1 ~60 8C!.
+Moreover, the specific activity values at 70 and 75 8C were two- and fourfold higher than that of the wild-type, respectively ~Fig. 3A; Table 2!.
+X1B presents a slighly lower optimum temperature than Xyl1, while those of X1C and X1D are close to that of Xyl1 ~Table 2!.
+Moreover, the S33P substitution seems to decrease the specific activity on birchwood xylan, whereas both potential salt bridges seem to be without influence on the catalytic efficiency up to 60 8C.
+Furthermore, the T11Y mutation always results in a 5 to 10 8C increase of the optimum temperature when associated whith one of the other modifications.
+However, its effects can be decreased by some other mutations ~Table 2!.
+X1ABC S33P0T11Y0A82R0Y170D P330Y11–Y160R82–D170 2,100 6 200 ~60 8C! 90 63.9 6 0.1 12.8 57.7 6 0.3 10.9 X1ABD S33P0T11Y0A82R0F168H0N169D0Y170– P330Y11–Y160R82–D169 2,400 6 160 ~60 8C! 30 66.0 6 0.1 14.9 62.2 6 0.3 15.4 X1AB S33P0T11Y P330Y11–Y16 1,750 6 140 ~65 8C! 180 65.9 6 0.2 14.8 60.2 6 0.4 13.4 X1AC T11Y0A82R0Y170D Y11–Y160R82–D170 1,900 6 120 ~65 8C! 260 67.3 6 0.1 16.2 64.2 6 0.5 17.4 X1AD T11Y0A82R0F168H0N169D0Y1702 Y11–Y160R82–D169 2,150 6 130 ~64 8C! 400 67.7 6 0.1 16.6 67.3 6 0.3 110.5 aThe specific activity values are given at optimal temperature, and the t102 were determined by measurements of residual activity after incubation of purified enzymes without substrate at 57 8C.
+The apparent melting temperatures ~Tm! were obtained on the basis of the temperature dependence of the fluorescence ~323 nm! and CD ~222 nm! with a gradient of 1 8C0min.
+X1A T11Y Y11–Y16 2,500 6 160 ~70 8C! 300 69.8 6 0.1 18.7 66.7 6 1.0 19.9 X1B S33P P33 1,260 6 160 ~57 8C! 40 61.4 6 0.2 10.3 59.6 6 0.3 12.8 X1C A82R0Y170D R82–D170 2,000 6 170 ~58 8C! 30 62.1 6 0.1 11.0 58.0 6 0.4 11.2 X1D A82R0F168H0N169D0Y1702 R82–D169 2,170 6 130 ~60 8C! 90 64.7 6 0.2 13.6 60.3 6 0.2 13.5 Tm ~8C!
+CD 222 nm DTm ~8C!
+Xyl1 — Wild-type 2,100 6 200 ~60 8C! 50 61.1 6 0.1 — 56.8 6 0.2 — Tm ~8C!
+Fluorescence 323 nm DTm ~8C!
+Mutant name Mutation~s!
+Potential stabilizing effect~s!
+Specific activity ~IU0mg! t102 57 8C ~min!
+Table 2.
+Comparison of specific activity values and thermal stability of mutant and wild-type Xyl1 a 472 J.
+Georis et al. Thermal stability Wild-type and mutant Xyl1 proteins ~50 mg0mL! were incubated without substrate at 57 8C in 25 mM Na phosphate buffer pH 6.
+The residual activity was monitored after different time intervals.
+As shown in Figure 4B and Table 2, the T11Y mutation increased the half-life of X1A at 57 8C to 300 min when compared to 50 min for Xyl1.
+The four mutants that present the highest half-lives at 57 8C carry this mutation.
+Thus, this potential aromatic interaction significantly improved the stability of Xyl1 whether it was associated to one of the other modifications introduced in Xyl1 or not.
+On the other hand, X1D presents a 100 min half-life at 57 8C ~Fig. 3B!, while X1B and X1C were less stable at 57 8C than Xyl1.
+In spite of the fact that X1D and X1C are more and less stable than Xyl1, respectively, it remains unclear why X1ABD is less stable than X1AB, whereas X1AD ~400 min! is more stable than X1A ~300 min! ~Table 2!.
+Thermal denaturation followed by fluorescence and CD A rigorous thermodynamic analysis of thermal unfolding curves from modified and wild-type Xyl1 was not possible due to the irreversibility of the thermal unfolding.
+However, thermal unfolding curves established by recording the decrease of the fluorescence at 323 nm and of CD at 222 nm induced by a temperature increase at a rate of 1 8C0min were used to determine native fraction curves ~not shown! and apparent melting temperatures ~Tm! ~Table 2!.
+The Tm values obtained by CD were slightly lower than those obtained by fluorescence.
+However, the Tm differences between mutant and wild-type enzymes ~DTm! determined by both Fig. 4.
+Frontal view of the TfxA catalytic domain and its continuum of aromatic residues involved in xylan binding.
+The catalytic residues Glu85 and Glu174 are shown in yellow.
+The potential binding residues Tyr115 ~13!, Trp135 ~12!, Tyr87 ~11!, Tyr76 ~21!, Tyr168 ~22!, Phe14 ~23!, and Tyr9 ~24! are shown in green.
+The figure was obtained with the help of the Insight II program. techniques seemed to be in good agreement ~Table 2! except for X1AD, for which DTm was 4 8C larger from CD than from fluorescence results.
+Davoodi et al. ~1998! have shown that the thermal unfolding of the wild-type BCX and its S100C0N148C mutant were irreversible and became reversible in the presence of urea.
+The DTm values obtained in reversible and irreversible conditions were similar ~7.4 vs. 7 8C!, a result that suggests that the DTm values determined for our mutants can be considered as significant.
+The Tm values were always significantly increased by the T11Y substitution in the wild-type protein and in those carrying other mutations ~Table 2!.
+The Tm values of X1A and X1D were, respectively, 9 and 3.5 8C higher than that of Xyl1 while X1B ~61.3 8C! or X1C ~62.1 8C! exhibited Tm values close to that of the wild-type ~61.1 8C!.
+Discussion A comparative structural analysis of the TfxA and Xyl1 molecular models and of the BCX and YNA 3D structures reveals that their different thermostabilities should be the consequence of the modification of simple interactions or substitutions of residues that influence the local conformation.
+Salt bridges are less conserved in EXs 11 than aromatic interactions and hydrophobic contacts.
+The importance of good hydrophobic interactions in the protein core has been previously experimentally verified ~Erikson et al., 1992!.
+However, some substitutions of residues involved in hydrophobic contacts are observed whereas aromatic interactions are qualitatively more conserved.
+Some Gly r X and X r Pro substitutions ~Matthews et al., 1987! have been identified that could confer a higher stability to the thermophilic EXs 11.
+Several additional surface charges could contribute to increase the thermal stability although some of them could be involved in molecular recognition and substrate specificities as proposed by Törrönen and Rouvinen ~1997!.
+Some of these factors could be investigated to improve the stability of Xyl1.
+X1A carries the T11Y substitution that makes the Y11–Y16 aromatic interaction possible, similar to Y9–F14 in TfxA.
+This significantly improves the thermophilicity and thermostability of wild-type Xyl1 or of other mutants.
+However, its effects decrease when T11Y is associated with more than one neutral and0or destabilizing mutations.
+The structural analysis reveals that residues Y11 and Y16 are located on b-strands B1 and B2, respectively, and this additional interaction could stabilize these antiparallel strands in the N-terminal part of the protein.
+They cannot be present in the EXs 11 devoid of b-strand B1: B. circulans XynA ~P09850!, Bacillus subtilis XynA ~P18429!, Bacillus D3 ~Harris et al., 1997!, Aspergillus niger XynI ~A19535!, T. reesei XynI ~P36218!, Aspergillus awamori var. kawachi XynC ~P33557!.
+The residues involved in this interaction in six aligned EXs 11 sequences ~Fig. 1! are highly variable: two present a Y–Y interaction, two a Y–F interaction, and two F–Y or W–Y interactions ~Fig. 1!.
+Our results are related to those of Morris et al. ~1998! and Sung et al. ~1998, Patent US 5759840!, who have also modified the N-terminal part of several EXs 11 and shown that this sequence was important for both thermostability and thermophilicity, while Arase et al. ~1993! have only observed an influence on thermostability.
+Sung et al. ~1998! have produced two chimeric proteins where residues 1 to 29 in T. reesei XynII and 1 to 22 in B. circulans XynA were substituted by residues 1 to 29 and 1 to 31 of T. fusca TfxA, giving Tx3 and Bx2, respectively.
+These introduced fragments carried the TfxA Y9 and F14 residues homologous to Y11 and Y16 in our An aromatic interaction improves thermoproperties of a xylanase 473 Xyl1 mutant.
+The Tx3 protein exhibits an optimum activity temperature of 60 8C, similar to that of the wild-type, while Bx2 presented a shift of about 20 8C to higher temperatures ~75 vs. 55 8C! and its specific activity was improved threefold.
+Moreover, the thermostability was more markedly improved in Bx2 than in Tx3.
+On the basis of our results, we propose that the difference reported by Sung et al. ~1998! should be mainly due to the introduction of the Y9–F14 interaction in B. circulans XynA, an interaction that is naturally present in T. reesei XynII.
+However, we cannot exclude a contribution of the addition of b-strand B1 to the N-terminal part of B. circulans XynA.
+The R82–D169 salt bridge, which is potentially present in X1D improved the thermostability of the enzyme, but not its thermophilicity.
+The situation might be similar to that reported for the introduction of nonnative disulfide bridges in B. circulans XynA ~Wakarchuk et al., 1994!.
+Conversely, A82R0Y170D mutations in X1C had no influence on the thermophilicity but decreased the thermostability when compared to Xyl1.
+This result indicates that the salt bridge configuration found in TfxA is probably more stabilizing.
+Moreover, when mutations from X1A and X1D were combined to yield X1AD, the situation became rather complex: the thermostability increased or decreased, depending upon the analytical technique, and the thermophilicity decreased when compared to X1A ~Table 2!.
+The S33P substitution ~X1B! did not improve the thermophilicity but seemed to be slightly destabilizing.
+The amino acids alignment of EXs 11 reveals that enzymes where this proline is naturally present exhibit a glycine before the proline residue in a GPGG motif homologous to that found in T. reesei XynII and T. fusca TfxA, while our S33P mutant presents an APGG motif in the same position.
+The association of Ala and Pro residues might result in more pronounced steric hindrance in the loop between b-strands A2 and A3 and decrease the stability of the molecule.
+Presently, it remains difficult to understand why the additional Y11–Y16 aromatic interaction confers a higher thermophilicity and thermostability to Xyl1 while other modifications only improve the thermostability.
+Sung et al. ~1998! have proposed that residue F14 in T. reesei XynII, homologous to Y16 in Xyl1, points directly into the enzymatic cavity and may participate in the interaction with the substrate.
+This residue is well conserved and this hypothesis seems to be reasonable.
+Indeed, Törrönen and Rouvinen ~1995! have identified aromatic residues in T. reesei XynII forming five putative subsites for the binding of substrate ~22, 21, 11, 12, 13!.
+Gruber et al. ~1998! have analyzed the 3D structure of the T. lanuginosus XynA and reported two additional sites ~23, 24!, but have not described the corresponding residues.
+We suggest that the residues of EXs 11 homologous to Y9 and F14 in T. reesei XynII and TfxA or residues Y11 and Y16 in Xyl1 could constitute subsites 23 and 24, respectively ~Fig. 4!.
+Indeed this residue could form a continuum with other aromatic residues involved in the binding of xylan.
+The establishment of the 3D structures of Xyl1 and its T11Y mutant should allow the localization of the Tyr11 and Tyr16 residues and to understand the role of this potential interaction in the adaptation of EXs 11 to higher temperatures.
+However, we cannot exclude a structural rearrangement consecutive to the T11Y mutation as reported for the S117F mutation that improves the thermostability of lysozyme T4 and results in an F117–F153 interaction ~Anderson et al., 1993!.
+That a similar phenomenon might occur in the Xyl1 mutant is suggested by the fact that the far-UV CD spectrum of the T11Y mutant slightly differs from that of the wild-type enzyme.
+Materials and methods Bacterial strains and plasmids Streptomyces parvulus IMET41380, the Streptomyces plasmid vectors pIJ486 were gifts from Drs D.A.
+Hopwood and T.
+Kieser ~John Innes Institute, Norwich, UK!. pDML1011 was obtained by subcloning an HindIII-SmaI 1.6 kb DNAfragment from pDML1003 ~Georis et al., 1999! into pUC9 and pDML1012 by subcloning an SstI-StyI 662 bp DNA fragment from pDML1011 into pSL1180 ~Pharmacia LKB, Uppsala, Sweden!.
+The Escherichia coli– Streptomyces shuttle plasmid resulted from the subcloning of pDML1011 ~and its derivatives produced by site-directed mutagenesis! in the unique site HindIII of the pIJ486.
+Media, antibiotics, and culture conditions Xyl1 recombinant proteins were produced as follows: after transformation by shuttle plasmids carrying different mutations, 25 mL of 48 h cultures of S. parvulus in TSB were used to inoculate 1 L Erlenmeyer flasks containing a stainless steel spring to improve oxygen transfer and 250 mL of M13 medium with 1% xylose as carbon source and 25 mg0mL of thiostrepton ~Squibb, New Brunswick, New Jersey!.
+Flasks were incubated for 80 h on a rotatory shaker at 220 rpm and 28 8C, and the production of xylanase was monitored at 8 h intervals.
+Recombinant DNA techniques and DNA sequencing Plasmid DNA was isolated using Nucleobond AX columns ~Macherey-Nagel, Düren, Germany! as recommended by the manufacturer.
+Site-directed mutagenesis for the point mutations T11Y, S33P, A82R, and Y170D was performed by using the QuickChangeTM Site-Directed Mutagenesis Kit from Stratagene ~Wetburge, Leusden, The Netherlands! according to the protocol recommended by the manufacturer and the following primers where mismatched sites for site-directed mutagenesis are underlined ~Pharmacia LKB, Uppsala, Sweden!: T11Y~1!, 59CCACGAACCAGACGGGCTACAACAACGGCTACTACT-39; T11Y~2!, 59-AGTAGTAGCCGTTGTTGTAGCCCGTCTGGT TCGTGG-39; S33P~1!, 59-CATGAACCTGGCGCCCGGCGG CAGTTA-39; S33P~2!, 59-TAACTGCCGCCGGGCGCCAGG TTCATG-39; A82R~1!, 59-CCTCTACGGCTGGACCCGCAA CCCGCTCGTGGAG-39; A82R~2!, 59-CTCCACGAGCGGGT TGCGGGTCCAGCCGTAGAGG-39; Y170D~1!, 59-GCTGGG CAGCTTCAACGACTACATGATCATGGC-39; Y170D~2!, 59GCCATGATCATGTAGTCGTTGAAGCTGCCCAGC-39.
+The sitedirected mutagenesis for the cumulative mutations F168H, N169D, and the Y170 deletion was performed by reverse PCR with Pfu ~Stratagene-Wetburge, Leusden, The Netherlands! as polymerase and the following primers: F168H0N169D0Y170D~1!, 59-TAC ATGATCATGGCGACGGAGGGC-39; F168H0N169D0Y170D~2!, 59-GTCGTGGCTGCCCAGCGGCATCCCGTAGCG-39.
+The PCR conditions were 5 min at 95 8C, 12 times ~30 s at 95 8C; 1 min at 55 8C; 8 min at 68 8C!, 5 min at 68 8C.
+Nucleotide sequences were determined on pDML1012 and its derivates obtained by site-directed mutagenesis by double strand sequencing using the dideoxynucleotide method and the “Thermosequenase” fluorescent DNA sequencing kit ~Amersham, Slough, UK! with universal and reverse primers.
+The experiments were performed on an Alf automated fluorescent DNA sequencer ~Pharmacia, Uppsala, Sweden!. 474 J.
+Georis et al. Xylanase recovery, purification, and analysis Culture supernatants were harvested by centrifugation at 10,000 g for 20 min.
+One liter of each supernatant was microfiltered on 1.6 mm Millipore filters ~Millipore, Bedford, Massachusetts!, diluted to 10 L with water, adjusted to pH 5.0 and mixed with 60 g of moist CM-cellulose equilibrated in 10 mM citrate buffer pH 5.0.
+The exchanger was used to pack an XK50060 column ~60 3 5; Pharmacia LKB! equilibrated with the same buffer.
+Elution was performed with 10 mM citrate buffer pH 5.0 containing 1 M NaCl.
+Fractions exhibiting xylanase activity were pooled, dialyzed against 10 mM citrate buffer pH 4.5 and loaded onto a Sulfopropyl Sepharose High Performance column ~SPHP 15S PE 4.60100; Pharmacia LKB! equilibrated in the same buffer.
+Elution was performed with 10 mM citrate buffer pH 4.5 containing 1 M NaCl.
+Fractions exhibiting xylanase activity were detected, pooled, and concentrated to 0.5 mg0mL.
+Chromatographic steps were performed on Bio-Pilot and Åkta fast protein liquid chromatography instruments, respectively, both from Pharmacia LKB.
+The purified xylanases ~wild-type and mutants! were analyzed as described in Georis et al. ~1999! ~see Materials and methods!.
+Effects of temperature on xylanase activity and stability Endo-b-1,4-xylanase ~EC 3.2.1.8.! activity was measured by the dinitrosalicylic acid ~DNS! method ~Georis et al., 1999!.
+The effect of temperature on xylanase activity was determined at pH 6.0 between 30 and 80 8C.
+For determination of stability, purified enzyme samples ~50 mg0mL! were incubated at 57 8C and pH 6.0.
+After various periods of times, the residual activity was assayed at 55 8C.
+The curve were fitted to equation y 5 A{e2kt by the Excel Microsoft Program.
+Analysis of unfolding by fluorescence emission and CD measurements Intrinsic tryptophan fluorescence was monitored using a Perkin– Elmer LS50 luminescence spectrometer, with excitation and emission wavelengths of 280 and 323 nm, respectively.
+Bandwidths were 5 nm for excitation and 10 or 15 nm for emission.
+Protein concentration was 50 mg0mL.
+To monitor thermal denaturation of the wild-type and mutants Xyl1, the fluorescence at 323 nm was recorded at constant heating rates of 1 8C0min from 30 to 85 8C.
+The temperature in the thermostated cuvette was continuously monitored with a differential thermometer.
+Intrinsic tryptophan fluorescence spectra of the native and denaturated proteins were scanned between 300 and 400 nm with an excitation wavelength of 280 nm.
+Far-UV CD spectra were obtained using a Jobin–Yvon CD6 dichrograph by scanning from 200 to 250 nm with 1 nm steps and an averaging time of 5 s0nm, at 30 8C, using a 0.1 cm quartz cuvette and at protein concentrations of 200 mg0mL.
+All values were corrected for the contribution of the solvent.
+The mean residue ellipticity ~@Q#! was calculated from the mesured ellipticity according to Schmid ~1989!.
+To monitor thermal denaturation of the wild-type and mutant Xyl1, CD transitions at 200 and 222 nm were recorded at a constant heating rate of 1 8C0min from 30 to 85 8C.
+Thermal unfolding was not reversible.
+The thermal unfolding profiles between 45 and 80 8C were determined by fluorescence emission at 323 nm or CD at 222 nm.
+The experimentally determined native fraction given by Equation 1 was found to fit Equation 2.
+Fnative 5 Smes 2 ~U 1 zT ! ~N 1 yT ! 2 ~U 1 zT ! ~1! where Smes was the signal measured by fluorescence or CD and Fnative is the native fraction Fmes 5 ~N 1 yT ! 1 ~U 1 zT !exp~a! 1 1 exp~a! ~2! with a 5 c0T T0Tm 21 .
+Terms ~N 1 yT ! and ~U 1 zT ! were necessary to account for the linear decreases of the intrinsic fluorescence ~323 nm! or increases in the CD spectra ~222 nm! of the native and denaturated states of the protein ~N and U, respectively! upon increasing the temperature.
+Term c is a coefficient, which would correspond to ~DHm0R! if the transitions were reversible.
+Note that under our conditions the proteins were 50% unfolded at Tm, but, since the thermal denaturations were not fully reversible, the Tm values have no thermodynamic meaning and are referred to as “apparent Tm” in the text.
+Homology modeling and energy minimization The two xylanase models were obtained using COMPOSER ~Sutcliffe et al., 1987a, 1987b!.
+Their sequences were aligned on those of the EXs 11 of known 3D structures.
+The overall identity scores were estimated as well as the percent identities in each structurally conserved region ~SCR!.
+From these data, the crystal structures with the highest sequence identity and the lowest number of insertions and deletions were chosen, and a hybrid structure was built to serve as a scaffold for the unknown protein.
+The mainchain coordinates of the hybrid were taken as those of the unknown protein backbone.
+When the residues were identical, the chosen side-chain coordinates were those of the reference protein.
+The other side chains were mutated according to the sequence and their conformations were selected following a set of rules ~Sutcliffe et al., 1987a, 1987b! depending on the amino acid type and its location in the secondary elements.
+The energy of the model structures was subsequently minimized by molecular mechanics using the all-atom model of AMBER 4.1 ~Pearlman et al., 1995! with a distance-dependent dielectric constant.
+Energy minimization was carried out in two phases.
+In the first phase, the side chains that had been replaced in the course of model building were included in the minimization.
+In a second step, the minimization was extended to the residues that had not been replaced.
+Acknowledgments This work was supported in part by Ministry of Walloon Region, Department of Technology Research and Energy ~conventions Bioval 1 n89810 3860 and n898103709!, by the Belgian Government in the framework of the Pôle d’Attraction Interuniversitaire ~PAI P4003!, by an Action Concertée of the Belgian government ~convention 93–098–170! and by the “Fonds pour la Formation à la Recherche dans l’Industrie et dans l’Agriculture” ~FRIA!, Brussels, Belgium.
+We thank Drs.
+Galleni,A.
+Matagne, J.
+Dusart, A.
+Lejeune, and F.
+Bouillenne for their helpful advice.
+An aromatic interaction improves thermoproperties of a xylanase 475

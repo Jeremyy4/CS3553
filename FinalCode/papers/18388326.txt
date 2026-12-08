@@ -1,0 +1,16 @@
+Circ Res. 2008 May 9;102(9):1057-64. doi: 10.1161/CIRCRESAHA.107.163907.
+Epub 2008 Apr 3.
+An acyltransferase controls the generation of hematopoietic and endothelial lineages in zebrafish.
+Xiong JW(1), Yu Q, Zhang J, Mably JD.
+Author information: (1)The Nephrology Division, Massachusetts General Hospital-East, Harvard Medical School, 149 13th St, Room 8216, Charlestown, MA 02129, USA.
+Xiong@cvrc.mgh.harvard.edu Comment in Circ Res. 2008 May 9;102(9):1005-7. doi: 10.1161/CIRCRESAHA.108.176446.
+Hematopoietic and endothelial cells develop from a common progenitor, the hemangioblast, or directly from mesodermal cells.
+The molecular pathway that regulates the specification of both cell lineages remains elusive.
+Here, we show that a lysocardiolipin acyltransferase, lycat, is critical for the establishment of both hematopoietic and endothelial lineages.
+We isolated lycat from the deletion interval of cloche, a zebrafish mutant that has dramatically reduced hematopoietic and endothelial cell lineages.
+Reduction of lycat mRNA levels in wild-type zebrafish embryos decreases both endothelial and hematopoietic lineages.
+Lycat mRNA rescues blood lineages in zebrafish cloche mutant embryos.
+E165R and G166L mutations in the highly conserved catalytic domain in lycat abolish its function in zebrafish hematopoiesis.
+Epistasis analysis supports that lycat acts upstream of scl and etsrp in zebrafish hemangioblast development.
+These data indicate that lycat is the earliest known player in the generation of both endothelial and hematopoietic lineages.
+DOI: 10.1161/CIRCRESAHA.107.163907 PMCID: PMC2405954 PMID: 18388326 [Indexed for MEDLINE]

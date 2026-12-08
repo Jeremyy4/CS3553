@@ -1,0 +1,226 @@
+NIH Public Access Author Manuscript Biochemistry.
+Author manuscript; available in PMC 2008 September 3.
+Published in final edited form as: Biochemistry. 2007 May 15; 46(19): 5697–5708. doi:10.1021/bi602354t.
+NIH-PA Author Manuscript NIH-PA Author Manuscript NIH-PA Author Manuscript The Carboxy-Terminal Region of apoA-I is Required for the ABCA1-Dependent Formation of α-HDL but not preβ-HDL Particles In Vivo Angeliki Chroni*, Georgios Koukos§,&, Adelina Duka§, and Vassilis I.
+Zannis§ *Institute of Biology, National Center for Scientific Research “Demokritos”, Agia Paraskevi, Athens 15310, Greece § Molecular Genetics, Whitaker Cardiovascular Institute, Departments of Medicine and Biochemistry, Boston University School of Medicine, 700 Albany St., W509, Boston, Massachusetts 02118, USA & Department of Basic Sciences, Medical School and Department of Biology, University of Crete, Heraklion 71110, Greece Abstract ABCA1-mediated lipid efflux to lipid poor apoA-I results in the gradual lipidation of apoA-I.
+This leads to the formation of discoidal HDL which are subsequently converted to spherical HDL by the action of LCAT.
+We have investigated the effect of point mutations and deletions in the carboxyterminal region of apoA-I on the biogenesis of HDL using adenovirus-mediated gene transfer in apoA-I deficient mice.
+It was found that the plasma HDL levels were greatly reduced in mice expressing the carboxy-terminal deletion mutants apoA-I[Δ(185-243)] and apoA-I[Δ(220-243)], shown previously to diminish the ABCA1-mediated lipid efflux.
+The HDL levels were normal in mice expressing the WT apoA-I, the apoA-I[Δ(232-243)] deletion mutant or the apoA-I[E191A/ H193A/K195A] point mutant, which promote normal ABCA1-mediated lipid efflux.
+Electron microscopy and two-dimensional gel electrophoresis showed that the apoA-I[Δ(185-243)] and apoAI[Δ(220-243)] mutants formed mainly preβ-HDL particles and few spherical particles enriched in apoE, while WT apoA-I, apoA-I[Δ(232-243)] and apoA-I[E191A/H193A/K195A] formed spherical α-HDL particles.
+The findings establish that a) deletions that eliminate the 220-231 region of apoAI prevent the synthesis of α-HDL, but allow the synthesis of preβ-HDL particles in vivo, b) the aminoterminal segment 1-184 of apoA-I can promote synthesis of preβ-HDL type particles in an ABCA1independent process and c) the charged residues in the 191-195 region of apoA-I do not influence the biogenesis of HDL.
+Apolipoprotein A-I (apoA-I) is the major protein component of high density lipoproteins (HDL), and plays an essential role in the biogenesis, structure, function and plasma concentration of HDL (1-5).
+ApoA-I contains 22- and 11-amino acid repeats (6;7) which based on earlier x-ray crystallography (8) and computer modeling (7) are organized in amphipathic α-helices.
+Most recently the lipid-free apoA-I has been crystallized in salt buffers containing 500 μM Cr(III)-Tris-acetylacetonate (Cr-acac3) (9).
+Under the conditions of crystallization, the protein consists of a four helix amino-terminal bundle and two carboxy-terminal helices.
+The biogenesis and catabolism of HDL can be considered as a complex pathway that involves several proteins (5).
+In the early steps of this pathway, apoA-I is secreted mostly lipid-free by Address correspondence to: Angeliki Chroni, Institute of Biology, National Center for Scientific Research “Demokritos”, Agia Paraskevi, Athens 15310, Greece; Tel. +30 210 6503626; Fax. +30 210 6511767; Email: achroni@bio.demokritos.gr.
+Chroni et al. Page 2 the liver and acquires phospholipid and cholesterol via its interactions with the ATP-binding cassette A1 (ABCA1) lipid transporter (2;10;11).
+Through a series of intermediate steps that are poorly understood, apoA-I is gradually lipidated and proceeds to form discoidal particles which are converted to spherical particles by the action of lecithin:cholesterol acyl transferase (LCAT) (3;12).
+Both the discoidal and the spherical HDL particles interact functionally with the HDL receptor scavenger receptor class B type I (SR-BI) (4;13;14).
+They also interact with the ABCG1 transporter (15).
+The late steps of the HDL pathway involve the transfer of cholesteryl esters to VLDL/LDL for eventual catabolism by the LDL receptor, the hydrolysis of phospholipids and residual triglycerides by the various lipases (lipoprotein lipase, hepatic lipase, and endothelial lipase), and the transfer of phospholipids from VLDL/LDL to HDL by the action of phospholipid transfer protein (16).
+NIH-PA Author Manuscript NIH-PA Author Manuscript NIH-PA Author Manuscript In previous studies we used adenovirus-mediated gene transfer of apoA-I mutants to identify steps in the HDL biogenesis pathway where intermediates of the pathway cannot be converted to products and therefore accumulate in plasma (2;17-20).
+Discrete phenotypes were observed that were characterized by total lack of HDL synthesis, accumulation of discoidal particles of abnormal preβ-/α-HDL ratios and various forms of dislipidemias (2;17-20).
+In the present study we analyzed the impact of carboxy-terminal deletion mutants apoA-I[Δ (185-243)], apoA-I[Δ(220-243)] and apoA-I[Δ(232-243)] as well as of the point mutant apoAI[E191A/H193A/K195A], on the biogenesis of HDL in vivo using adenovirus-mediated gene transfer of apoA-I mutants in apoA-I deficient (apoA-I-/-) mice.
+The formation of HDL was assessed by FPLC fractionation, electron microscopy (EM) analysis and two-dimensional gel electrophoresis of plasma.
+Our findings indicated that carboxy terminal deletions that removes the 220-231 region of apoA-I, prevents the biogenesis of normal α-HDL particles but allows the formation of preβHDL particles by processes which appear to be independent of apoA-I/ABCA1 interactions.
+Experimental Procedures Materials Materials not mentioned in the experimental procedures have been obtained from sources described previously (2;17).
+Generation of adenoviruses expressing the wild-type (WT) and the mutant apoA-I forms The construction of recombinant adenoviruses carrying the genomic sequence for the WT apoA-I, apoA-I[Δ(220-243)] and apoA-I[Δ(232-243)] has been described before (2;19).
+The adenoviruses expressing apoA-I[Δ(185-243)] and apoA-I[E191A/H193A/K195A] were generated in a similar way.
+Briefly, the fourth exon of the human apoA-I gene was amplified and mutagenized by polymerase chain reaction, using a set of specific mutagenic primers (185F and 185R for apoA-I[Δ(185-243)] and M32S and M32A for apoA-I[E191A/H193A/K195A]) containing the mutation of interest and a set of flanking universal primers (AINOTF and AISALR) containing the restriction sites NotI and SalI.
+The sequences of the primers are shown in Table I.
+The pCA13AIgN vector, which contains a NotI site in intron 3 and a XhoI site in the 3′-end of the apoA-I gene, was used as a template in the amplification reactions (19;21).
+The DNA fragment containing the mutation of interest was digested with NotI and SalI and sub cloned into the NotI and XhoI sites of the pCA13AIgN vector, thus replacing the WT with the mutated exon 4 sequence.
+The pCA13-A-I plasmids, containing the 185-243 deletion or the E191A/H193A/K195A point mutation, along with a helper PJM17 adenovirus plasmid were used to generate recombinant adenoviruses as described previously (17;19).
+Biochemistry.
+Author manuscript; available in PMC 2008 September 3.
+Chroni et al. Page 3 Animal studies, plasma lipids, apoA-I and apoA-I mRNA levels analyses ApoA-I-/- (ApoA1tm1Unc) C57BL/6J mice (22) were purchased from Jackson Laboratories (Bar Harbor, ME).
+The mice were maintained on a 12-h light/dark cycle and standard rodent chow.
+All procedures performed on the mice were in accordance with National Institutes of Health and institutional guidelines.
+ApoA-I-/- mice, 6-8 weeks of age, were injected via the tail vein with 1×109 pfu of recombinant adenovirus per animal and the animals sacrificed four days post-injection following a four-hour fast.
+NIH-PA Author Manuscript NIH-PA Author Manuscript NIH-PA Author Manuscript The concentration of total cholesterol, free cholesterol, phospholipids and triglycerides of plasma drawn four days post-infection was determined using the Cholesterol CII, Free Cholesterol C, Phospholipids B (Wako Chemicals USA, Inc.) and INFINITY triglycerides (ThermoDMA) reagents, respectively, according to the manufacturer's instructions.
+The concentration of cholesteryl esters was determined by subtracting the concentration of free cholesterol from the concentration of total cholesterol.
+Plasma apoA-I levels were measured by turbidimetric immunoassay using the Autokit Apo A1 reagents (Wako Chemicals USA, Inc.), according to the manufacturer's instructions.
+Hepatic human apoA-I mRNA levels were determined by Northerm blotting as described (2;4).
+For FPLC analysis of plasma, 17 μl plasma obtained from mice infected with adenovirusexpressing WT or mutant apoA-I forms were loaded onto a Sepharose 6 PC column (Amersham Biosciences) in a SMART micro FPLC system (Amersham Biosciences) and eluted with phosphate-buffered saline (PBS).
+A total of 25 fractions of 50 μl volume each were collected for further analysis.
+The concentration of lipids and apoA-I in the FPLC fractions was determined as described above.
+Fractionation of plasma by density gradient ultracentrifugation and electron microscopy analysis of the apoA-I-containing fractions For this analysis, 300 μl of plasma obtained from adenovirus-infected mice was diluted with saline to a total volume of 0.5 ml.
+The mixture was adjusted to a density of 1.23 g/ml with KBr and overlayed with 1 ml of KBr solution of d=1.21 g/ml, 2.5 ml of KBr solution of d=1.063 g/ml, 0.5 ml of KBr solution of d=1.019 g/ml, and 0.5 ml of normal saline.
+The mixture was centrifuged for 22 h in SW55 rotor at 30,000 rpm.
+Following ultracentrifugation, 0.5 ml fractions were collected from the top for further analyses.
+The refractive index of the fractions was measured using a refractometer (American Optical Corp.) and it was converted to density for each sample based on a standard curve derived from solutions of known densities.
+The fractions were dialyzed against ammonium acetate and carbonate buffer (126 mM ammonium acetate, 2.6 mM ammonium carbonate, 0.26 mM EDTA, pH 7.4).
+Aliquots of the fractions were subjected to SDS-PAGE and the protein bands were visualized by staining with Coomassie Brilliant Blue.
+The fractions that were obtained from the plasma of mice expressing the apoA-I[Δ(185-243)] and apoA-I[Δ(220-243)] mutants were further analyzed by SDSPAGE and Western blotting.
+The nitrocellulose membranes were probed with goat polyclonal anti-human apoA-I antibody (Chemicon International) and/or goat polyclonal anti-mouse apoE antibody (Santa Cruz Biotechnology, Inc.
+Santa Cruz, CA).
+For EM analysis, fractions 6-8 that float in the HDL region were dialyzed against ammonium acetate and carbonate buffer.
+The samples were applied on carbon-coated grids, were stained with sodium phosphotungstate, were visualized in the Phillips CM-120 electron microscope (Phillips Electron Optics, Eindhoven, Netherlands) and photographed as described previously (2).
+The photomicrographs were taken at 75,000× magnification and enlarged 3 times.
+Biochemistry.
+Author manuscript; available in PMC 2008 September 3.
+Chroni et al. Page 4 Non-denaturating two-dimensional electrophoresis The distribution of HDL subfractions in plasma was analyzed by two dimensional electrophoresis as described (23) with some modifications.
+Briefly, in the first dimension, 1 μL of plasma sample was separated by electrophoresis at 4°C in a 0.75% agarose gel using a 50 mM barbital buffer (pH 8.6, Sigma, St.
+Louis, MO) until the bromophenol blue marker had migrated 5.5 cm.
+Agarose gel strips containing the separated lipoproteins were then transferred to a 4% to 20% polyacrylamide gradient gel.
+Separation in the second dimension was performed at 90 V for 2 to 3 hours at 4°C.
+The separated proteins were transferred to a nitrocellulose membrane and human apoA-I and mouse apoE were detected by using a goat polyclonal antihuman apoA-I antibody (Chemicon International) and a goat polyclonal anti-mouse apoE antibody (Santa Cruz Biotechnology), respectively.
+NIH-PA Author Manuscript NIH-PA Author Manuscript NIH-PA Author Manuscript Agarose gel electrophoresis Preβ- and α-HDL were separated by 0.7% agarose gel electrophoresis followed by Oil Red O neutral lipid staining (Sigma, St.
+Louis, MO) according to manufacturer's instructions or Western blotting using a goat polyclonal anti-human apoA-I antibody (Chemicon International).
+Cell secretion of WT and mutant apoA-I forms For assessing the secretion of WT and mutant apoA-I forms, human HTB13 cells (SW 1783, human astrocytoma) grown to 80% confluence in Leibovitz's L-15 medium containing 10% (v/v) fetal bovine serum (FBS) in 100 mm diameter dishes were infected with adenoviruses expressing WT and mutant apoA-I forms at a multiplicity of infection of 20.
+Twenty-four hours post-infection, the cells were washed twice with PBS and preincubated in serum-free medium for 2 h.
+Following an additional wash with PBS, fresh serum-free medium was added.
+After 24 h of incubation, medium was collected and analyzed by SDS-PAGE for apoA-I expression.
+HTB-13 cells have been chosen in these experiments and for large scale growing in roller bottles because they produce higher yields of apoA-I as compared to Chinese Hamster ovary cells (CHO) and C127 mouse mammary tumour carcinoma cells (ATCC CRC1616).
+Cholesterol efflux assay ABCA1-dependent efflux of [3H]cholesterol to lipid–free apoA-I acceptor was measured using J774 macrophages in which expression of ABCA1 was induced by a cAMP analogue, as described previously (2).
+The apoA-I forms used as cholesterol acceptors were produced by infection of HTB-13 cells grown in large scale in roller bottles and purification of apoA-I followed as described (3).
+On day 0 J774 macrophages were plated in 12-well plates at density of 5×105 cells/well in RPMI 1640 with 10 % (v/v) FBS and antibiotics.
+On day 1 cells were labeled with 1 ml of labeling medium (6 μCi/ml 1,2[3H]cholesterol) for 24 h.
+Following 24 h of labeling and washing, cells were treated with serum-free medium and equilibrated for 24 h with or without 0.3 mM 8-(4-chlorophenylthio)adenosine 3′:5′-cyclic monophosphate (cptcAMP).
+At the end of the treatment period with cpt-cAMP, cells were washed twice and incubated with 1 ml of RPMI 1640, supplemented with 0.2 % (w/v) bovine serum albumin (BSA), with or without 1 μM WT apoA-I or mutant forms at 37°C.
+At different time points up to 6 h, 55 μl of medium were collected and clarified by centrifugation in a microcentrifuge for 2 min.
+The radioactivity in 40 μl of the supernatant was determined by liquid scintillation counting.
+At the end of the incubation, cells were lysed by 800 μl of lysis buffer (PBS containing 1 % (v/v) Triton X-100) for 30 min at room temperature and radioactivity was measured in 40 μl cell lysate.
+The percentage of secreted [3H]cholesterol was calculated by dividing the medium-derived counts by the sum of the total counts present in the culture medium and the cell lysate.
+To calculate the net cpt-cAMP-dependent efflux, the cholesterol efflux of the untreated cells was subtracted from the cholesterol efflux of the cells treated with cpt-cAMP.
+Biochemistry.
+Author manuscript; available in PMC 2008 September 3.
+Chroni et al. Page 5 The total and net cpt-cAMP-dependent efflux of cholesterol was linear over a four-hour period and was defined as 100%.
+NIH-PA Author Manuscript NIH-PA Author Manuscript NIH-PA Author Manuscript Results In vitro studies: ABCA1-mediated efflux of cellular cholesterol The overall objective of these studies was to assess the importance of domains and residues of the carboxy-terminal region of apoA-I in the ABCA1-mediated lipid efflux and the biogenesis of HDL following the expression of these mutants in apoA-I-/- mice.
+Based on the three-dimensional structure of apoA-I the amino-terminal four helix bundle of apoA-I is connected with a loop, consisting of amino acids 188-195, to the two carboxyterminal helices of apoA-I (9).
+Previous studies have shown that the carboxy-terminal region of apoA-I is involved in binding to multilamelar phospholipid particles and to HDL particles (3).
+We have shown previously that the ABCA1-mediated cholesterol efflux to the carboxyterminal deletion mutants apoA-I[Δ(185-243)] or apoA-I[Δ(220-243)], that lack the 220-231 region, was reduced to 20% and 9% of WT control, respectively (2).
+However, the ABCA1mediated cholesterol efflux to the carboxy-terminal deletion mutant apoA-I[Δ(232-243)], that retains the 220-231 region, was normal (2).
+In the current study we showed that the cpt-cAMP-dependent (ABCA1-mediated) cholesterol efflux in the presence of apoA-I[E191A/H193A/K195A] acceptor was 92% of the WT control (Figure 1).
+In vivo studies: Plasma lipid, apoA-I and hepatic apoA-I mRNA levels following adenovirus mediated-gene transfer in apoA-I-/- mice To determine the effect of the carboxy-terminal deletions Δ(185-243), Δ(220-243) and Δ (232-243) and the point mutation E191A/H193A/K195A in apoA-I on the biogenesis of HDL we used adenovirus-mediated gene transfer of apoA-I mutants in apoA-I-/- mice.
+For a typical experiment 4-7 mice were injected with 1×109 pfu of recombinant adenoviruses expressing the WT or the mutants apoA-I forms or of the control adenovirus expressing GFP.
+Plasma samples and the liver of mice were collected four days post-infection.
+Analysis of plasma lipids and apoA-I levels, and hepatic apoA-I mRNA levels showed that apoA-I-/- mice infected with adenoviruses expressing the carboxy-terminal deletion mutants apoA-I[Δ(185-243)] or apoA-I[Δ(220-243)] and apoA-I-/- mice infected with the control adenovirus expressing the green fluorescent protein (apoA-I-/- GFP) had reduced levels of total and esterified cholesterol and decreased cholesteryl ester/ total cholesterol (CE/TC) ratio.
+In contrast, the apoA-I-/- mice infected with adenoviruses expressing the WT apoA-I, the carboxyterminal deletion mutant apoA-I[Δ(232-243)] and the carboxy-terminal point mutant apoA-I [E191A/H193A/K195A] had normal levels of total and esterified cholesterol and similar CE/ TC ratios (Table 2).
+The phospholipid levels were normal in mice expressing the WT apoA-I and the apoA-I[Δ(232-243)] and apoA-I[E191A/H193A/K195A] mutants, but were greatly reduced in mice expressing the apoA-I[Δ(185-243)] or apoA-I[Δ(220-243)] mutants as well as in the control mice that express GFP (Table 2).
+The plasma triglycerides in mice expressing the WT or mutant apoA-I forms were moderately increased as compared to apoA-I-/- GFP, but remained within the normal range (Table 2).
+The plasma apoA-I levels in mice expressing the apoA-I[Δ(232-243)] and apoA-I[E191A/H193A/K195A] mutants were 40% and 85% of the levels in mice expressing the WT apoA-I, respectively.
+In contrast, the plasma apoA-I levels were greatly reduced in mice expressing the apoA-I[Δ(220-243)] mutant, and were diminished in mice expressing the apoA-I[Δ(185-243)] mutant (Table 2).
+The differences in plasma lipid and apoA-I levels do not reflect differences in apoA-I expression, since the relative amounts Biochemistry.
+Author manuscript; available in PMC 2008 September 3.
+Chroni et al. Page 6 of apoA-I mRNA were comparable (Table 2).
+In addition the WT and all apoA-I mutant forms were secreted with the same efficiency into the medium of HTB-13 cells following infection with adenoviruses expressing the WT and mutant apoA-I forms (Figure 2).
+As seen in Figure 2 the non infected HTB-13 cells do not synthesize apoA-I.
+NIH-PA Author Manuscript NIH-PA Author Manuscript NIH-PA Author Manuscript FPLC profiles of plasma isolated from mice infected with adenoviruses expressing the WT and the mutant apoA-I forms FPLC analysis of plasma from apoA-I-/- mice infected with recombinant adenoviruses expressing the apoA-I[Δ(185-243)] or apoA-I[Δ(220-243)] mutants showed that small amounts of cholesterol and phospholipids where detected in the HDL region (Figure 3A, B).
+The cholesterol and phospholipid distribution and levels in these mice were comparable to those of mice infected with the control adenovirus expressing the GFP (Figure 3A, B).
+Small amounts of apoA-I were also found in the HDL region in mice infected with the adenovirus expressing the apoA-I[Δ(220-243)] mutant and barely detectable amounts of apoA-I were found in the HDL region in mice infected with the adenovirus expressing the apoA-I[Δ (185-243)] mutant (Figure 3D).
+The plasma cholesterol, phospholipids and apoA-I in mice expressing the WT apoA-I, apoA-I[Δ(232-243)] or apoA-I[E191A/H193A/K195A] were distributed in the HDL region (Figure 3A, B, D).
+The cholesterol, phospholipids and apoA-I FPLC profiles of mice expressing the apoA-I[Δ(232-243)] mutant also had a small shoulder at the LDL region (Figure 3A, B, D).
+The cholesteryl ester profiles in these mice were identical to those of the total cholesterol (data not shown).
+In all mice infected with the recombinant adenoviruses the plasma triglycerides were distributed in the VLDL region (Figure 3C).
+The fractions 14-24, that correspond to the HDL region, obtained from mice expressing the apoA-I[Δ(185-243)] had increased molar ratio of phospholipids/apoA-I compared to that of fractions 14-24 obtained from mice expressing the WT apoA-I (67.2-fold increase) (Figure 3E).
+An increase in the molar ratio of phospholipids/apoA-I of fractions 14-24 obtained from mice expressing the apoA-I[Δ(220-243)] as compared to mice expressing WT apoA-I (4-fold) was also observed, but this increase was less pronounced than that observed for apoA-I[Δ (185-243)] (Figure 3E).
+In a previous study it was observed that the HDL isolated by FPLC from ABCA1-deficient mice also had increased molar ratio of phospholipids/apoA-I compared to HDL isolated from control mice (11-fold increase) (24).
+Furthermore, based on the lipid composition it was observed an increased percentage of triglycerides in fractions 14-24 obtained from mice expressing the apoA-I[Δ(185-243)] and apoA-I[Δ(220-243)] (4- and 3-fold increase, respectively) (Figure 3E).
+An increased percentage of triglycerides (40-fold increase) was also observed in the HDL isolated from ABCA1 deficient mice (24).
+Effect of the carboxy-terminal mutations on the distribution of apoA-I in different densities and the composition of HDL The fractions obtained following density gradient ultracentrifugation of the plasma of mice expressing the WT or the mutant apoA-I forms or the control protein GFP were analyzed by SDS-PAGE and the protein bands were visualized by staining with Coomassie Brilliant Blue.
+This analysis showed that in mice infected with adenoviruses expressing the WT apoA-I, the apoA-I[Δ(232-243)] and the apoA-I[E191A/H193A/K195A] mutants, apoA-I was distributed in the HDL2 and HDL3 region (Figure 4A, D, E).
+In mice expressing the apoA-I[Δ(232-243)] mutant there was a shift in the distribution of apoA-I towards the HDL3 region (Figure 4D).
+In mice expressing the apoA-I[Δ(220-243)] mutant, the low levels of apoA-I were detected in HDL2, HDL3 and the d>1.21g/ml fractions (Figure 4C).
+The majority of apoA-I was found in the HDL3 and the lipid poor fractions.
+In mice expressing the apoA-I[Δ(185-243)] mutant, apoA-I could not be detected by Coomassie Brilliant Blue staining (Figure 4B).
+Western Biochemistry.
+Author manuscript; available in PMC 2008 September 3.
+Chroni et al. Page 7 blotting showed that the majority of apoA-I was found in the d>1.21 g/ml fractions and small quantities were in the HDL3 region (Figure 4G).
+The low levels of apoA-I detected by SDSPAGE analysis of the density gradient ultracentrifugation fractions for the carboxy-terminal mutants are consistent with the low plasma apoA-I levels detected by turbidimetric immunoassay (Table 2).
+In mice expressing the apoA-I[Δ(185-243)] and apoA-I[Δ(220-243)] carboxy-terminal deletion mutants the apoE levels were increased and apoE was distributed in the HDL2 region (Figure 4B,C).
+The apoE levels and distribution in these mice were similar to those observed in mice infected with the control adenovirus that expresses GFP (Figure 4F).
+The HDL fraction of apoA-I-/- mice was shown previously to contain mainly apoE, as well as apoA-IV, apoA-II and apoCs (25).
+NIH-PA Author Manuscript NIH-PA Author Manuscript NIH-PA Author Manuscript Analysis of the distribution of total cholesterol, cholesteryl ester, free cholesterol, triglycerides and phospholipids following density gradient ultracentrifugation of plasma essentially confirmed the distribution of these lipids to different lipoprotein fractions that were obtained by FPLC fractionation (data not shown).
+The CE/TC ratio was calculated in the fractions 4-8 that correspond to the HDL region (Figure 4A-F).
+This analysis showed that the CE/TC ratio in mice infected with the apoA-I[Δ(185-243)] and apoA-I[Δ(220-243)] carboxy-terminal deletion mutants was lower than that of the mice infected with the GFP-expressing adenovirus and was greatly reduced as compared to the CE/TC ratio of mice infected with adenoviruses expressing the WT apoA-I or the apoA-I[Δ(232-243)] and the apoA-I[E191A/H193A/K195A] mutants (Figure 4A-F).
+Similar information for the CE/TC ratio of the HDL region for the WT and mutant apoA-I forms was obtained by analysis of the FPLC fractions (data not shown).
+Consistent with the lipid composition of the FPLC fractions that correspond to the HDL region, the fractions 4-8 obtained by density gradient ultracentrifugation that also correspond to the HDL region had increased molar ratio of phospholipids/apoA-I (57.5-fold increase) and had an increased percentage of triglycerides (4.3-fold increase) in mice expressing the apoA-I[Δ (185-243)] compared to fractions 4-8 obtained from mice expressing the WT apoA-I (Figure 4H).
+A less pronounced increase in the molar ratio of phospholipids/apoA-I (2.1-fold) and the percentage of triglycerides (3.7-fold) was observed for fractions 4-8 obtained from mice expressing the apoA-I[Δ(220-243)] as compared to mice expressing the WT apoA-I (Figure 4H).
+Effect of the carboxy-terminal mutations on the formation of HDL Analysis by EM of the HDL fractions 6 and 7 (density 1.100-1.123 g/ml), obtained by density gradient ultracentrifugation (Figure 4A-F), showed that the mice expressing the WT apoA-I and the apoA-I[Δ(232-243)] and apoA-I[E191A/H193A/K195A] mutants formed a large number of spherical HDL particles (Figure 5A, D, E).
+In contrast the HDL fraction of mice expressing the apoA-I[Δ(185-243)] and apoA-I[Δ(220-243)] mutants contained few spherical particles (Figure 5B,C) similar to those seen in control mice infected with the adenovirus expressing GFP (Figure 5F).
+Similar results were obtained by EM analysis of fraction 8, whereas analysis of d.1.21g/ml fractions did not show the presence of any particles (data not shown).
+The HDL fractions 6 and 7 from mice expressing the WT apoA-I or the carboxy-terminal deletion mutants apoA-I[Δ(185-243)] and apoA-I[Δ(220-243)] or the control protein GFP were also analyzed by SDS-PAGE and Western blotting using an anti-mouse apoE antibody.
+It was found that the apoE levels in the HDL fractions of mice expressing the apoA-I[Δ(185-243)] and apoA-I[Δ(220-243)] mutants, as well as in apoA-I-/- mice infected with the adenovirusexpressing GFP were increased compared to the HDL fractions of mice expressing the WT apoA-I (Figure 5G).
+It has been previously shown that the levels of mouse apoE in plasma as well as in the HDL fraction of apoA-I-/- mice are high and are reduced by expression of WT apoA-I in these mice (26;27).
+Biochemistry.
+Author manuscript; available in PMC 2008 September 3.
+Chroni et al. Page 8 The carboxy-terminal deletions inhibit the formation of α-HDL particles, but can promote the formation of preβ-HDL particles Two-dimensional gel electrophoresis of plasma showed that the WT apoA-I and the apoA-I [Δ(232-243)] and apoA-I[E191A/H193A/K195A] mutants formed α-HDL particles and small amounts of preβ-HDL particles (Figure 6A, J, K).
+In contrast, the apoA-I[Δ(185-243)] mutant formed only preβ-HDL particles and the apoA-I[Δ(220-243)] formed preβ-HDL particles and a very small amount of α-HDL particles (Figure 6D, G).
+When duplicate blots corresponding to those shown in Figure 6A, D, G, J, K were treated with anti-mouse apoE antibodies, apoEcontaining lipoproteins with fast electrophoretic mobility and larger size were detected in the plasma of apoA-I-deficient mice infected with adenoviruses expressing the control protein GFP and those expressing the carboxy-terminal deletion mutants apoA-I[Δ(185-243)], apoA-I[Δ (220-243)] (Figure 6C, E, H).
+ApoE was not detected in the plasma of mice expressing the WT apoA-I (Figure 6B), as well as those expressing the apoA-I[Δ(232-243)] or the apoA-I[E191A/ H193A/K195A] mutants (data not shown).
+Figures 6F, I show the overlapping of Figures 6D, E and Figures 6G, H, respectively, in order to establish the relative positions of the apoA-I and apoE containing lipoprotein particles.
+These observations are consistent with previous findings that showed increased apoE in the HDL fraction of apoA-I-/- mice (25) and decreased apoE in the HDL fraction of WT apoA-I overexpressing mice (26;27).
+The increase in apoE levels in mice expressing the apoA-I[Δ(185-243)] and apoA-I[Δ(220-243)] carboxy-terminal deletion mutants may explain the small number of spherical HDL particles observed in the HDL fraction of these mice as well as of apoA-I-/- mice (Figure 5B,C,F).
+NIH-PA Author Manuscript NIH-PA Author Manuscript NIH-PA Author Manuscript The formation or not of preβ- and α-HDL in mice expressing the WT apoA-I or the apoA-I[Δ (185-243)] mutant was evaluated by agarose gel electrophoresis (Figure 6L).
+HDL was visualized either by Oil Red O neutral lipid staining or Western blot analysis and detection with an anti-human apoA-I polyclonal antibody.
+The expression of WT apoA-I was associated with α-migrating and preβ-migrating HDL bands that were detected by with neutral lipid staining.
+These bands, indicated by an asterisk, corresponded to the position of WT apoA-I as determined by immunoblotting (Figure 6L).
+Oil Red O-stained bands also appear that migrated in the region between preβ- and α-HDL which did not correspond to an apoA-I immunoreactive band.
+The apoA-I[Δ(185-243)] mutant gave a band that had faster electrophoretic mobility than preβ-HDL of WT apoA-I.
+This band, indicated by an arrow, could be stained with Oil Red O and corresponded to the position of apoA-I[Δ(185-24)] as determined by immunoblotting (Figure 6L).
+Another band of faster electrophoretic mobility was detected by Oil Red O staining which did not correspond to an apoA-I immunoreactive band.
+In addition, the purified apoA-I[Δ(185-243)] was not stained with Oil Red O and had faster electrophoretic mobility compared to the preβ band containing apoA-I[Δ(185-243)] that was present in the plasma of mice expressing this mutant and was stained by Oil Red O (indicated by an arrow) (Figure 6L).
+Discussion Role of specific domains and residues of the carboxy-terminal region of apoA-I in the biogenesis of HDL Previous in vitro studies showed that the carboxy-terminal apoA-I deletions that remove the 220-231 region diminished the ABCA1-mediated lipid efflux, whereas the carboxy-terminal (232-243) deletion that retains the 220-231 region does not affect the ABCA1-mediated lipid efflux (2).
+Chemical cross-linking/immunoprecipitation studies showed that the carboxyterminal apoA-I deletions that remove the 220-231 region also had diminished ability to be cross-linked to ABCA1 (28).
+Biochemistry.
+Author manuscript; available in PMC 2008 September 3.
+Chroni et al. Page 9 In this and previous studies we considered HDL biogenesis as a continuous pathway where apoA-I and various participating proteins interact successively to form spherical HDL particles that are biologically active.
+Prerequisite for the biogenesis of HDL are functional interactions between apoA-I and ABCA1 that promote efflux of cellular phospholipids and cholesterol (2;10;11).
+Human patients or animal models that lack apoA-I or ABCA1 or have defective forms of ABCA1 fail to form HDL (11;22;29).
+NIH-PA Author Manuscript NIH-PA Author Manuscript NIH-PA Author Manuscript Studies in HeLa cells expressing an ABCA1 green fluorescence fusion protein (30;31) and in macrophages (32;33) indicated that following interaction at the cell surface, the apoA-I/ ABCA1 complex internalizes, interacts with intracellular lipid pools and is resecreted as a lipidated particle (32;33).
+Following a similar pathway, apoA-I is transcytosed through endothelial cells and is secreted from the apical surface in a lipid-bound form (34).
+Recent data indicate that ABCA1/apoA-I interactions in the liver are essential for the initial lipidation of apoA-I and also determine the subsequent maturation of nascent preβ-HDL to spherical α-HDL particles (35;36).
+When hepatic ABCA1 is inactivated, preβ-HDL fails to mature to α-HDL and is catabolized rapidly by the kidney, thus resulting in low HDL levels (35;36).
+Adenovirus-mediated gene transfer of ABCA1 in total or liver-specific knockout mice for ABCA1 restored the HDL cholesterol levels in the liver-specific knockout mice but only partially in the total knockout mice (37).
+The combined data indicate that the liver is the major site for the initial lipidation of apoA-I, which seems to be the rate-limiting step of HDL biogenesis and the contribution of the peripheral tissues in this process appears to be small.
+In addition, the ABCA1/apoA-I or ABCA1/preβ-HDL interactions in the peripheral tissues appear to enrich the initially lipidated particle with cholesterol and increase its stability (35-37).
+However, the fact that liver-specific inactivation of ABCA1 in mice reduces plasma HDL to approximately 17% of the WT control suggests that other proteins produced locally by the liver, such as LCAT, may be crucial for the maturation of HDL (35;36).
+A fundamental question that remains is how lipid efflux determined by in vitro assays is corelated to the biogenesis of HDL.
+Previous adenovirus-mediated gene transfer studies of apoAI mutants to apoA-I-/- mice showed that a carboxy-terminal deletion (220-243), resulted in low levels of HDL cholesterol and formation of a small number of spherical particles, but no further analysis of the nature of these particles was made (19).
+In the current study we examined by adenovirus-mediated gene transfer in apoA-I-/- mice the effect of previously studied carboxy-terminal deletion mutant apoA-I[Δ(220-243)] along with the apoA-I[Δ(185-243)] and apoA-I[Δ(232-243)] deletion mutants, as well as substitutions of charged amino acids in the 188-195 loop on the biogenesis of HDL.
+Residues His 193 and Lys 195 were shown by x-ray studies to interact with the Cr-acac3 molecules that bridge the aminoand carboxy-terminal regions of apoA-I and therefore support a compact configuration of the two-domain structure of apoA-I in the crystal (9).
+In addition Glu 191 contributes to a patch of charged residues on the surface of apoA-I that is close to hydrophobic residues of the carboxy-terminal domain (9).
+The objective was to identify critical domains or residues in the carboxy-terminal segment of apoA-I that are required for the biogenesis of HDL.
+The initial parameters determined 4 days post-infection were the plasma lipid levels and the lipid FPLC profile that can initially identify putative defects in the biogenesis of HDL, the distribution of HDL in preβ- and α-HDL subpopulations and the formation of HDL by EM.
+Hepatic apoA-I mRNA levels were also determined to ensure comparable levels of expression of WT and mutant apoA-I forms in order to interpret the observed phenotypes.
+Using the above criteria we have established that the two carboxy-terminal deletion mutants apoA-I[Δ(185-243)] and apoA-I[Δ(220-243),] that lack the 220-231 region, had very low total plasma cholesterol and phospholipid levels, that were comparable to those of the control mice Biochemistry.
+Author manuscript; available in PMC 2008 September 3.
+Chroni et al. Page 10 that express the GFP protein and very low HDL levels.
+The near absence of HDL was corroborated by the low plasma apoA-I levels detected by turbidimetric immunoassay and by density gradient ultracentrifugation analysis of plasma.
+Since the hepatic apoA-I mRNA levels and the secretion of these deletion apoA-I mutants from cells was normal, the present findings suggest that the observed low HDL levels following adenovirus infection is the result of fast clearance from plasma.
+Previous studies showed that lipid-free apoA-I or partially lipidated apoA-I forms can be catabolized rapidly in the kidney by the cubulin receptor or other mechanisms (35;38;39).
+NIH-PA Author Manuscript NIH-PA Author Manuscript NIH-PA Author Manuscript The carboxy-terminal apoA-I mutants that lack the 220-231 region fail to form α-HDL but they can form preβ-HDL particles by an ABCA1-independent mechanism Two additional important parameters used to assess biogenesis of HDL particles were the formation of HDL particles as determined by EM and the distribution of HDL in preβ- and αHDL subpopulations as determined by two-dimensional gel electrophoresis.
+The EM analysis showed that mutants that lack the 220-231 region fail to promote formation of spherical HDL particles.
+The small number of spherical HDL particles observed in the plasma of mice expressing the two mutants that lack the 220-231 region or GFP most likely represent apoEcontaining HDL particles.
+The two-dimensional gel electrophoresis of plasma showed that expression of apoA-I[Δ (185-243)] promoted the formation of preβ-HDL particles but not α-HDL particles.
+The apoAI[Δ(220-243)] mutant promoted predominantly the formation of preβ-HDL particles and a few α-HDL particles.
+The preponderance of preβ-HDL particles in the plasma of mice expressing the two carboxy-terminal mutants that lack the 220-231 region can also explain the low levels of plasma HDL.
+The observed phenotypes of the carboxy-terminal mutants that lack the 220-231 region combined with their inability to promote lipid efflux and to cross-link to ABCA1 (2;28) suggest a blockage of the first step in the biogenesis of HDL which involves functional interactions between apoA-I and ABCA1.
+That is necessary for the correct lipidation of apoA-I and the formation of HDL.
+The lack of HDL formation may reflect inability of apoA-I to associate with ABCA1 (28), as well as inability to associate with lipids (3), or both.
+A recent study of refolding of apoA-I during transition from 5 – 0.45M guanidine HCl using stopped flow circular dichroism showed that deletion of the 186-243 carboxy-terminal segment of apoA-I increases the free energy required for the transition from the native state to a partially unfolded intermediate state (40).
+It has been proposed that association of apoA-I with lipids requires partial unfolding of apoAI (40-42).
+Thus the observed change in the free energy required for the transition from the native state to the partially unfolded intermediate state of apoA-I[Δ(186-243)] may affect the association of apoA-I with lipids and possibly its interactions with ABCA1 that lead to lipid efflux and promote the formation of HDL (40).
+In contrast to the properties of the carboxy-terminal deletion mutants that lack the 220 to 231 region, mice expressing the apoA-I[Δ(232-243)] that retains the 220 to 231 region and the point mutant apoA-I[E191A/H193A/K195A] had normal HDL levels.
+The EM and two-dimensional gel electrophoresis analysis showed formation of spherical HDL and normal preβ- and α-HDL subpopulations.
+The overall phenotype of mice expressing these mutants was similar to this observed in mice expressing the WT apoA-I.
+The ability of the apoA-I[Δ(232-243)] and apoAI[E191A/H193A/K195A] mutants to promote formation of normal HDL particles is consistent with their ability to promote normal ABCA1-mediated lipid efflux in vitro.
+Biochemistry.
+Author manuscript; available in PMC 2008 September 3.
+Chroni et al. Page 11 Although more rigorous studies may be required to assess the importance of charged residues of the carboxy-terminal region in the biogenesis of HDL the current findings indicate that charged amino acids Glu191, His193 and Lys195 may not be involve in ABCA1/ apoA-I interactions or interactions of the carboxy- and amino-terminal domains of apoA-I that are important for the biogenesis of HDL.
+Previous studies also showed that substitutions of charged amino acids Glu234, Glu235, Lys238 and Lys239 by Ala did not affect the biogenesis of HDL (19), whereas alteration of hydrophobic residues in the 211- 229 region of apoA-I prevented the maturation of HDL and led to the accumulation of discoidal HDL particles (19).
+NIH-PA Author Manuscript NIH-PA Author Manuscript NIH-PA Author Manuscript The amino-terminal 1-184 and 1-219 region of apoA-I can promote formation of preβ-HDL particles in an ABCA1-independent process Numerous studies have shown that preβ-HDL particles can be formed de novo by an ABCA1dependent process that leads to the formation of HDL (35-37;43-47).
+In addition, processes catalyzed by hepatic lipase, CETP and PLTP can generate preβ-HDL from α-HDL particles (48-52).
+Furthermore, deficiency of apoM inhibits the formation of preβ-HDL (53;54).
+Previous studies also showed that the plasma of humans with Tangier disease (11;55) and of ABCA1-/- mice (24) contains preβ-HDL but lacks α-HDL particles.
+In the ABCA1-/- mice, the composition of HDL is abnormal and has increased PL/apoA-I ratio (24).
+In addition, inhibition of ABCA1 in HepG2 cells and macrophage cultures by glyburide inhibited the formation of α-HDL particles but did not affect the formation of preβ-HDL particles (56).
+All these findings indicate that some types of preβ-HDL particles can be formed independently of apoA-I/ABCA1 interactions.
+Similarly, in this study we show an abnormal PL/apoA-I ratio of the HDL fraction obtained by FPLC or density gradient ultracentrifugation in mice expressing the apoA-I[Δ(185-243)] and apoA-I[Δ(220-243)] mutants.
+Furthermore, the electrophoretic mobility of the lipid-free apoA-I[Δ(185-243)] is different from that of the lipidated particles formed in mice expressing this carboxy-terminal mutant.
+Overall, our studies establish that the 220-231 region of apoA-I is required for functional interactions between apoA-I and ABCA1 that are necessary for the biogenesis of α-HDL particles and the N-terminal domain that lacks the 220-231 region can form preβ-HDL particles in an ABCA1-independent process.
+Acknowledgements We thank Dr Efstratios Stratikos for critical reading and comments and Ms Gayle Forbes for technical assistance.
+This work was supported by the Grant of the 6th Framework Programme of the European Union LSHMCT-2006-037631 (A.C. and V.I.Z.) and the National Institutes of Health Grant HL-48739 (V.I.Z.).

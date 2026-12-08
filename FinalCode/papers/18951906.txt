@@ -1,0 +1,340 @@
+doi:10.1016/j.jmb.2008.09.089 J.
+Mol.
+Biol.
+(2008) 384, 1232–1248 Available online at www.sciencedirect.com Probing the Role of Aromatic Residues at the Secondary Saccharide-Binding Sites of Human Salivary α-Amylase in Substrate Hydrolysis and Bacterial Binding Chandran Ragunath1, Suba G.
+Manuel1, Venkat Venkataraman2, Hameetha B.
+Sait1, Chinnasamy Kasinathan1 and Narayanan Ramasubbu1⁎ 1Department of Oral Biology, University of Medicine and Dentistry of New Jersey, C-634, MSB, 185 South Orange Avenue, Newark, NJ 07103, USA Human salivary α-amylase (HSAmy) has three distinct functions relevant to oral health: (1) hydrolysis of starch, (2) binding to hydroxyapatite (HA), and (3) binding to bacteria (e.g., viridans streptococci).
+Although the active site of HSAmy for starch hydrolysis is well-characterized, the regions responsible for bacterial binding are yet to be defined.
+Since HSAmy possesses several secondary saccharide-binding sites in which aromatic residues are prominently located, we hypothesized that one or more of the secondary saccharide-binding sites harboring the aromatic residues may play an important role in bacterial binding.
+To test this hypothesis, the aromatic residues at five secondary binding sites were mutated to alanine to generate six mutants representing either single (W203A, Y276A, and W284A), double (Y276A/W284A and W316A/W388A), or multiple [W134A/W203A/ Y276A/W284A/W316A/W388A; human salivary α-amylase aromatic residue multiple mutant (HSAmy-ar)] mutations.
+The crystal structure of HSAmy-ar as an acarbose complex was determined at a resolution of 1.5 Å and compared with the existing wild-type acarbose complex.
+The wild-type and the mutant enzymes were characterized for their abilities to exhibit enzyme activity, starch-binding activity, HA-binding activity, and bacterial binding activity.
+Our results clearly showed that (1) mutation of aromatic residues does not alter the overall conformation of the molecule; (2) single or double mutants showed either moderate or minimal changes in both starchbinding activity and bacterial binding activity, whereas HSAmy-ar showed significant reduction in these activities; (3) starch-hydrolytic activity was reduced by 10-fold in HSAmy-ar; (4) oligosaccharide-hydrolytic activity was reduced in all mutants, but the action pattern was similar to that of the wildtype enzyme; and (5) HA binding was unaffected in HSAmy-ar.
+These results clearly show that the aromatic residues at the secondary saccharidebinding sites in HSAmy play a critical role in bacterial binding and in starchhydrolytic functions of HSAmy. © 2008 Elsevier Ltd.
+All rights reserved. 2Department of Cell Biology, University of Medicine and Dentistry of New Jersey, 220 Science Center, 2 Medical Center Drive, Stratford, NJ 08084, USA Received 19 June 2008; received in revised form 28 September 2008; accepted 30 September 2008 Available online 14 October 2008 Keywords: α-amylase, site-directed mutagenesis, enzyme mechanism, hydrolysis, bacterial binding Edited by R.
+Huber *Corresponding author.
+E-mail address: ramasun1@umdnj.edu.
+Abbreviations used: HSAmy, human salivary α-amylase; HA, hydroxyapatite; HSAmy-ar, human salivary α-amylase aromatic residue multiple mutant; AbpA, amylase-binding protein A; PDB, Protein Data Bank; RU, resonance units; G7, maltoheptaoside; CBM, carbohydrate-binding module; SBD, starch-binding domain; BSA, bovine serum albumin; PBS, phosphate-buffered saline; cpm, counts per minute; G5, maltopentaoside; CHESS, Cornell High-Energy Synchrotron Source. 0022-2836/$ - see front matter © 2008 Elsevier Ltd.
+All rights reserved. 1233 Surface Aromatic Residues in a-Amylase Functions Introduction α-Amylases (α-1,4-glucan-4-glucanohydrolases, EC 3.2.1.1), which are widespread in all three domains of life, are ubiquitous enzymes belonging to glycoside hydrolase family 131 that catalyze the hydrolysis of starch and related polysaccharides containing α-1,4-glucosidic bonds.
+Human salivary α-amylase (HSAmy), like other salivary proteins, is an important enzyme in the oral cavity that carries out several functions2 and exists in several isoforms in salivary secretions.
+The structure of HSAmy, consisting of a single polypeptide chain of 496 amino acids,3 can be divided into three domains: domain A (residues 1–99 and 170–404), domain B (residues 100–169), and domain C (residues 405–496).
+The molecular structure adapted by HSAmy is similar to those of other mammalian α-amylases, including the human pancreatic α-amylase, with which it shares over 97% sequence identity.3,4 Apart from the well-documented and wellstudied starch-hydrolytic property of HSAmy, other functions of HSAmy include the ability to bind to oral bacteria and enamel.5 Previous studies have shown that HSAmy binds to numerically prominent species of oral streptococci such as Streptococcus gordonii, Streptococcus crista, and Streptococcus mitis.6 The α-amylase-binding bacterial species constitute a substantial proportion of the total cultivable flora from human teeth5,7 and appear to colonize the mouth of animals that possess amylase activity.
+Such a selective binding ability may have an evolutionary advantage over bacteria that do not possess HSAmy binding properties such as Streptococcus sanguis, Streptococcus oralis, Streptococcus mutans, and Actinomyces viscosus.8–11 Saliva– bacterium interactions are thought to be of key importance in the establishment of dental plaque/ biofilm, which is responsible for oral diseases, including caries and periodontal diseases.12 HSAmy binds to S. gordonii near cell division sites on the surfaces of actively dividing cells.13 The binding of S. gordonii G9B to HSAmy is calciumindependent, is saturable, and leads to a functionally irreversible complex.9 Two S. gordonii proteins, amylase-binding protein A (AbpA; 20 kDa) and amylase-binding protein B (80 kDa), mediate binding of HSAmy to the bacteria.13–16 The gene encoding the 20-kDa AbpA has been cloned and studied extensively,16,17 and its role in biofilm formation has been reported.18 A recent study provided further support for the role of AbpA in human-saliva-supported biofilm formation by S. gordonii.17 While significant progress has been made in studies of bacterial proteins that bind to HSAmy, very little is known about the molecular features of HSAmy that are essential for the interaction.
+Earlier biochemical and structural studies have commented on the similarity between bacterial binding sites and substrate-binding sites and have shown that bacteria-bound HSAmy exhibits significant hydrolytic activity.19 Studies targeting residues at, or within the vicinity of, the active site using site- directed mutagenesis have shown that mutation of three histidine residues in HSAmy did not affect the respective mutants' (H52A, H299A, and H305A) binding to S. gordonii but affected their hydrolytic activities.20 Recent structural studies showed the presence of multiple secondary oligosaccharidebinding sites in HSAmy (Fig. 1).21 The observation of secondary saccharide binding studies in HSAmy underscores the similarity noted between bacterial binding sites and substrate-binding sites.19 The prominent feature at these secondary saccharidebinding sites is the presence of aromatic residues (Tyr and Trp), consistent with many sugar-binding proteins that utilize self-provided stacking interaction for saccharide binding.22 The importance of aromatic residues in substrate binding and in the enzymatic activity of HSAmy was highlighted recently when an aromatic residue at the active site, W58, was mutated to Ala.23 The mutant W58A showed a drastic loss in hydrolytic activity.
+Since bacteria-bound HSAmy retains hydrolytic activity,19 the utilization of an active-site aromatic residue for bacterial binding would negatively impact on hydrolytic activity.
+Hence, bacterial binding at the active site would be inhibitory for the survival of bacteria.
+Therefore, we hypothesized that S. gordonii may utilize one or more of the secondary saccharidebinding sites in HSAmy.21 We reasoned that the conspicuous location of aromatic residues and the potential stacking interactions at these sites might play a significant role in bacterial binding activities and starch-binding activities.
+In order to test these hypotheses, we used site-directed mutagenesis to replace tryptophan and tyrosine residues with Fig. 1.
+Secondary saccharide-binding sites in HSAmy.
+The six aromatic residues at sites 2, 3, 4, and 5 were mutated to Ala.
+Sites 2 and 3 have two aromatic residues each, whereas sites 4 and 5 have one each.
+Sites 2 and 3 are located on opposite surface locations in domain A.
+The residues Y276 and W284 occur on the surface as part of domain A while the residues W316 and W388 occur in the interface between domains A and C. 1234 Surface Aromatic Residues in a-Amylase Functions alanine residues at the four secondary sites observed in HSAmy.21 We generated single, double, and multiple mutants of HSAmy expressed in a baculovirus expression system, and the results of the characterization of the purified mutant enzymes for their enzyme activity, bacteria-binding ability, starch-binding ability, and hydroxyapatite (HA)- binding ability are reported here.
+Results Design of the HSAmy mutants The hypothesis that aromatic residues are involved in starch and/or bacterial binding of HSAmy was tested using the mutants listed in Table 1.
+Of the four secondary sites present in HSAmy, residues at sites 2, 3, 4, and 5 (Fig. 1), which bound at least two saccharide units, were mutated either singly or in combination.
+The mutant DNA was derived from the parent cDNA for HSAmy by mutating one site at a time (mutants 1 through 3), two sites (mutants 4 and 5), or all aromatic residues [mutant 6; human salivary α-amylase aromatic residue multiple mutant (HSAmy-ar)].
+When necessary, subsequent mutations were introduced by using the singlemutant or double-mutant DNAs.
+We designed HSAmy-ar to test whether the mutational effect on starch and bacterial binding, if any, is additive compared to the single or double mutations.
+In this regard, we have reported that single mutations at W316 and W388 also did not affect bacterial binding.24 Our earlier studies have shown that mutation of W58 at the active site completely abolished enzyme activity.23 Therefore, the aromatic residues at the active site (W58, W59, Y62, and Y151) were not mutated.
+The mutant proteins of HSAmy were expressed using the Bac-To-Bac Baculovirus Expression System described in Materials and Methods and purified using procedures already established Table 1.
+Mutagenic primers used in the construction of HSAmy mutants Mutation Sequence Primer W134A 5′-CCCATATTCTGGAGCGGATTTTAATGATGG-3′ Forward W134A 5′-CCATCATTAAAATCCGCTCCAGAATATGGG-3′ Reverse W203A 5′-CAAGCACATGGCGCCTGGAGAC-3′ Forward W203A 5′-GTCTCCAGGCGCCATGTGCTTG-3′ Reverse Y276A 5′-GAGAGAAGATGTCTGCGTTAAAGAACTGGG-3′ Forward Y276A 5′-CCCAGTTCTTTAACGCAGACATCTTCTCTC-3′ Reverse W284A 5′-GGGAGAAGGTGCGGGTTTCATGC-3′ Forward W284A 5′-GCATGAAACCCGCACCTTCTCCC-3′ Reverse Mutants generated Mutant 1: W203A Mutant 2: Y276A Mutant 3: W284A Mutant 4: Y276A/W284A Mutant 5: W316A/W388A Mutant 6 (HSAmy-ar): W134A/W203A/Y276A/ W284A/W316A/W388A in our laboratory.21,23 HSAmy mutant proteins were obtained at greater than 99% purity, with a cell culture yield of 3–5 mg/L.
+Secondary structure content of HSAmy and HSAmy-ar To ensure that the mutations did not alter the overall conformation of HSAmy-ar, we measured the structural characteristics of the wild-type and mutant proteins using circular dichroism (CD) spectroscopy.
+As can be seen in Fig. 2, both HSAmy and HSAmy-ar showed characteristics of a protein with ordered secondary structures, suggesting that the overall conformation of HSAmy is still retained in HSAmy-ar.
+Notably, the wild-type structure has an unusual minimum at 227 nm, while the HSAmy-ar spectrum resembles a typical protein spectrum.
+The unusual negative minimum at 227 nm observed in the wild-type enzyme HSAmy could have arisen from interactions involving aromatic residues.25,26 The lack of this minimum in HSAmy-ar is consistent with the absence of aromatic residues due to mutation.
+The estimation of the secondary structure content from the spectra (Table 2) was analyzed using the program suite CDPRO.27 While the values estimated by the individual programs were inconsistent, comparison of the average values with those derived from the X-ray structure [Protein Data Bank (PDB) code 1SMD] (αhelix, 19%; β-sheet, 21%) suggests that no gross conformational changes have occurred in the structure of HSAmy-ar.
+However, to further ascertain that the structure did not change, we undertook the crystal structure analysis of HSAmy-ar.
+Overall structure of HSAmy-ar An important feature of the structure of HSAmyar is that in spite of the number of mutations, it exhibits an overall fold very similar to that of the native molecule (Fig. 3; r.m.s.d.=0.18 Å).
+In support 1235 Surface Aromatic Residues in a-Amylase Functions Fig. 2.
+CD spectra of HSAmy and HSAmy-ar proteins.
+The double minima of the spectrum are characteristic of proteins with significant secondary structures such as α-helix and β-sheet. of the CD studies that showed retention of conformation as outlined above, we note that some of the salient features of the α-amylase structures, such as the chloride-binding site, the calcium-binding site, and the mobile loop containing the H305 residue, are all well-defined in the mutant and in the HSAmy-ar/acarbose complex structures.
+Analysis of the difference and weighted density maps clearly showed the absence of density corresponding to the side chain at the mutated sites (Fig. 4).
+Data collection and refinement parameters are given in Table 3.
+Structure of the HSAmy-ar/acarbose complex Examination of the structure of the acarbose complex showed that saccharide binding in the HSAmy-ar/acarbose complex was restricted to the active site only.
+Unlike the wild-type/acarbose complex, wherein acarbose was modified into a hexasaccharide (PDB code 1MFV), only a pseudotetrasaccharide (glucose–acarvosine–glucose) was fully occupied in the HSAmy-ar/acarbose complex (Fig. 5a).
+The four sugar rings of the bound ligand occupy subsites −2, −1, +1, and +228 nearly identically with the corresponding tetrasaccharide component in the wild-type enzyme (Fig. 5b).21 The two subsites, subsites −4 and −3, corresponding to the nonreducing end observed in 1MFVare not clearly defined in the maps.
+The presence of the modified tetrasaccharide, and not acarbose, at the active site of the HSAmy-ar/acarbose complex suggests that HSAmyar appears to possess the enzyme activity in the Table 2.
+Secondary structure content analysis of the CD spectra of HSAmy and HSAmy-ar (values in parentheses) Method α-Helix β-Sheet Turns Other Sum CDNN 0.24 (0.21) 0.24 (0.27) 0.19 (0.20) 0.40 (0.43) 1.07 (1.11) SELCON 0.14 (0.13) 0.16 (0.29) 0.30 (0.20) 0.36 (.028) 0.96 (0.90) CONTIN LL 0.28 (0.16) 0.26 (0.33) 0.20 (0.21) 0.26 (0.30) 1.00 (1.00) CDSSTR 0.24 (0.09) 0.27 (0.35) 0.20 (025) 0.28 (0.31) 1.00 (1.00) Average 0.23 (0.15) 0.23 (0.31) 0.22 (0.21) 0.33 (0.33) 1.00 (1.00) SD 0.05 (0.04) 0.05 (0.03) 0.04 (0.02) 0.06 (0.06) 0.04 (0.07) X-ray 0.19 0.21 0.21 0.39 1.00 Fig. 3.
+Superposition of the HSAmy (green) and HSAmy-ar (magenta) structures.
+No significant gross conformational deviations are present between the two structures. crystal—a property that has been noted in several αamylase crystals.21,29–35 The saccharide units at subsites −4 and −3, if any, are not clearly defined in the electron density maps, probably due to positional disorder.
+This positional disorder is even present, to some extent, at subsite −2, since atoms of the sugar unit at this site have high thermal parameters (〈B〉N 43 Å2) compared to the other atoms of subsites −1, +1, and +2 (〈B〉=24 Å2).
+Structural analyses also reveal that inhibitor binding at subsites −2, −1, +1, and +2 has little impact on the interactions and orientation of the catalytic groups in the active site.
+Interestingly, the HSAmy-ar/acarbose complex does not display secondary sugar-binding sites on its surface centered on residues W203, Y276A/W284, and W316/ W388.21 In a separate structural study,24 we ob- 1236 Surface Aromatic Residues in a-Amylase Functions Fig. 4.
+Drawing of the 2Fo−Fc difference density maps contoured around the mutated residues of HSAmy-ar showing A134, A203, A276, A284, A316, and A388.
+The density contours are at 1.0σ.
+The absence of density for the aromatic moiety of the Trp side chain is evident in all mutants.
+The final refined coordinates of the corresponding protein residues are overlaid and shown as thick black lines. served that the structures of the W316A/acarbose complex (PDB code 3BLK) or the W388/acarbose complex (PDB code 3BLP) were also devoid of any Table 3.
+Summary of diffraction data collection parameters and structure refinement statistics Parameters HSAmy-ar/acarbose complex Space group P212121 Cell dimensions a, b, c (Å) 52.74, 73.72, 134.10 Resolution range (Å) 30.9–1.5 Total number of reflections/unique number of reflections 84,462/83,812 Completeness (%): overall/last shell 99.4/99.2 Mean I/σI: overall/last shell 40.9/3.6 Multiplicity 6.3 Rmerge (%): overall/last shell 10.2/36.8 Number of proteins/solvents/other 3934/444/47 Number of reflections used 83,812 〈B〉factor (Å2): proteins/solvents/other 33.1/37.1/37.3 R/Rfree (%) 0.179/0.196 r.m.s.d.: bonds (Å)/angles (°) 0.011/1.329 bound acarbose molecule at site 3 containing residues W316 and W388.24 Clearly, mutation of aromatic residues at these sites has resulted in the inability of these sites to bind a saccharide moiety, as observed in the wild-type enzyme.
+Hydrolytic activity and raw-starch-binding ability of HSAmy enzymes The specific activity of HSAmy mutants for starch hydrolysis was measured and compared to the same activity for wild type (Fig. 6a).
+For HSAmy-ar, the specific activity decreased by 87% (a 10-fold reduction) compared to HSAmy, indicating that the absence of saccharide-binding ability at the secondary binding sites in HSAmy-ar has resulted in a significant reduction in enzyme activity.
+The specific activity of the enzyme is also affected by about 2fold when the aromatic residues at position 203 are mutated.
+Among the single or double mutants studied, W203A exhibits the least activity against starch 1237 Surface Aromatic Residues in a-Amylase Functions Fig. 5.
+(a) The density for the bound oligosaccharide, contoured at 1σ, is shown.
+Note that there are only four carbohydrate moieties that could be fitted.
+The identity of the residues was determined using the method described earlier.21 The final refined coordinates of the corresponding oligosaccharide residues are overlaid and shown as thick black lines.
+(b) Superposition of the pseudotetrasaccharide observed in the HSAmy-ar/acarbose complex structure over that of the pseudohexasaccharide observed in the recombinant HSAmy complexed with acarbose (PDB code 1MFV).
+The two corresponding tetrasaccharides fit the active sites well. hydrolysis.
+Although the site harboring the aromatic residue W284 has been observed in mammalian αamylases as the secondary saccharide-binding site,36 mutations at this site did not alter the specific activity of the enzyme to any significant extent.
+Double mutations at site 3 harboring residues W316 and W388 (mutant W316A/W388A) also did not affect activity.
+Based on the results of specific activity, it appears that a single mutation does not reduce the activity of the wild-type enzyme to the extent observed in HSAmy-ar, although the mutant W203A has affected the activity to a larger extent than any of the mutants studied.
+To achieve a reduction equivalent to that of HSAmy-ar, a synergis- tic effect between residue W203 (site 4) and others might be necessary.
+The reduction in the specific activity of HSAmy-ar towards starch hydrolysis is also reflected in the ability of HSAmy-ar to bind to raw starch, as shown in Fig. 6b.
+The starch-binding ability rb 37 of HSAmy was 91%, whereas the rb value for HSAmy-ar was only 13%.
+In agreement with starch-hydrolyzing activity, HSAmy-ar shows the least starch-binding ability.
+However, the starch-binding ability of W203A is not significantly affected, and its rb value (80%) is comparable to the rb value of the wild-type enzyme.
+Among the mutants studied, mutant W284A and the double mutant Y276A/W284A both possess 1238 Surface Aromatic Residues in a-Amylase Functions Fig. 6.
+Binding abilities of the HSAmy and HSAmy mutants.
+(a) The specific activity for starch hydrolysis for various mutants compared to HSAmy.
+(b) Comparison of starch binding.
+A higher value for HSAmy indicates better binding to starch.
+(c) Bacteria-binding abilities of HSAmy mutants.
+About 107 bacterial cells were incubated with increasing amounts of 125I-labeled enzymes until saturation had been achieved.
+HSAmy ( ), W203A ( ), Y276A ( ), W284A ( ), Y276A/W284A ( ), W316A/W388A ( ), and HSAmy-ar ( ).
+(d) AbpA binding.
+The efficiency of AbpA binding was calculated from the residual specific activities of the enzymes in the supernatant with and without AbpA. an rb value of only 60%, suggesting that W284 is a significant residue in the starch-binding activity exhibited by HSAmy.
+Interestingly, a greater effect is seen in the double mutant W316A/W388A, suggesting the possibility that site 3 residues may contribute, at least partially, to the starch-binding ability of HSAmy.
+Taken together, the higher reduction in the starch-binding ability of HSAmy-ar suggests that a synergistic effect involving multiple residues might be involved in starch binding by HSAmy.
+Bacteria-binding ability of HSAmy enzymes The saturability of the binding of HSAmy and HSAmy mutants to S. gordonii G9B was analyzed using a method previously described,9 and the results are provided in Fig. 6c.
+Clearly, the three single mutants (Table 1), although showing some reduction in bacterial binding, did not exhibit a reduction as high as HSAmy-ar (Fig. 6c).
+Perturbation of all of the aromatic residues in the secondary saccharide-binding sites (HSAmy-ar) has resulted in at least a 2- to 3-log unit reduction in the ability of HSAmy-ar to bind S. gordonii compared to HSAmy.
+Among the single and double mutants tested for bacterial binding activity, the double mutant Y276A/W284A showed an intermediate reduction in activity compared to HSAmy-ar.
+As with the starch-binding ability noted above, the secondary saccharide-binding site 2 harboring residue W284 is again involved in a second function of HSAmy, namely, bacterial binding.
+Previous studies have shown the identities of bacterial proteins responsible for this interaction between S. gordonii and HSAmy.16,17 In this study, we also cloned, expressed, and purified AbpA (Fig. 7; see Materials and Methods) to analyze the efficiency of binding between HSAmy mutants and AbpA.
+We noted that when equimolar mixtures of AbpA and HSAmy are incubated on ice, the HSAmy/AbpA complex precipitates (data not shown).
+Using this property, we determined residual enzyme activity in the supernatant of the equimolar mixture of HSAmy enzymes and AbpA. 1239 Surface Aromatic Residues in a-Amylase Functions Fig. 7.
+Purification profile for AbpA using a Ni2+- affinity column.
+The left y-axis shows the UV absorbance at 280 nm, and the right y-axis shows the imidazole gradient.
+The protein AbpA elutes at about 100 mM imidazole, as indicated by the rectangular box.
+The inset shows the purified protein electrophoresed on a 10% SDSPAGE gel.
+The solid arrow represents the 20-kDa band corresponding to AbpA.
+The efficiency of binding to AbpA was 70% for HSAmy compared to 9% for HSAmy-ar (Fig. 6d).
+Both W203A and site 2 mutants (Y276A, W284A, and the double mutant Y276A/W284A) showed a moderate reduction in efficiency, but the site 3 mutant W316A/W388A showed no reduction in efficiency compared to HSAmy, suggesting that the site 2 and site 4 residues, and not the site 3 residues, are involved in binding to AbpA.
+Our results from both bacterial binding and AbpA binding are in agreement with each other with respect to the fact that aromatic residues are involved in such a binding interaction.
+In addition, our results also extend our knowledge with respect to the identity of the site and residues involved in the binding.
+A common feature that is highlighted by our results is the fact that the secondary binding sites 2 and 4 are likely to play major roles in bacterial binding as well.
+AbpA binding using surface plasmon resonance spectroscopy The binding of both HSAmy and HSAmy-ar (wild type or mutant) to immobilized AbpAwas observed Fig. 8.
+Binding of HSAmy and HSAmy-ar to AbpA.
+(a) A set of sensorgrams depicting the binding of the mutant HSAmy-ar, supplied at concentrations ranging from 1.25 μM to 10 μM.
+The curve at 20 μM (not shown) was identical with that obtained with 10 μM.
+The curves were adjusted for the effects of buffers and salts on resonance signals using the uncoated (blank) surface in flow cell 1 as reference.
+(b) Sensorgrams comparing the binding of HSAmy (thick line) and mutant HSAmy-ar (dashed line) to AbpA.
+Both proteins were supplied in the mobile phase at 1 μM concentration. 1240 Surface Aromatic Residues in a-Amylase Functions Table 4.
+Kinetic parameters for the binding of AbpA to HSAmy enzymes Parameter HSAmy-ar HSAmy kon (M−1s−1) 1134 27,006 koff (s−1) 0.017 3.07×10−4 Ka (M−1) 6.6×104 8.79×107 Kd (M) 1.49×10−5 1.13×10−8 Requilibrium (RU) 20 1419 as an increase in resonance units (RU).
+As shown in Fig. 8, incremental concentrations of the mutant (1.25–10 μM) resulted in a dose-dependent increase in HSAmy-ar binding.
+Analysis of the binding data (BIAevaluation 3.2 software) yielded a Kd (equilibrium dissociation constant) value of 14.9 μM.
+The other apparent binding parameters are given in Table 4.
+These values indicate a weak affinity of the mutant HSAmy-ar, coupled to a faster dissociation rate and a slower association rate.
+In sharp contrast, the Kd for HSAmy (0.0113 μM), which is over 1300fold higher than the Kd for HSAmy-ar, suggests a very tight binding to AbpA.
+HA-binding ability The abilities of HSAmy and its mutants to bind to HA crystallites were compared.
+The HA-binding ability of HSAmy-ar was comparable to the binding ability of HSAmy at all concentrations of labeled enzymes tested (Fig. 9).
+Since the HA-binding ability of HSAmy-ar did not change, the HA-binding abilities of the other mutants generated here were not tested as the mutations in them are a subset of the mutations in HSAmy-ar.
+Thus, the aromatic residues in HSAmy do not affect the conformation of the HA-binding sites in the mutants.
+The absence of reduction in HA binding by the aromatic residue mutation is expected, since the mutation at the secondary saccharide-binding sites did not involve any acidic residues, which are considered to contribute to the HA binding.38–40 Studies in our laboratory have shown that when several acidic residues are mutated, a significant reduction in HA binding is observed (unpublished data).
+Oligosaccharide hydrolysis Since differences in starch-hydrolyzing activity might arise as a result of a longer substrate, we compared the abilities of the mutants to hydrolyze oligosaccharides, maltopentaoside (G5), and maltoheptaoside (G7), and we analyzed product distribution with HPLC (Fig. 10a and b).
+The pentasaccharide is of the right length to fill the active-site subsites, whereas the heptasaccharide is longer.
+The results depicted in Fig. 10a clearly show that all mutant enzymes possess the ability to hydrolyze the pentasaccharide substrate and to generate an action pattern similar to that of HSAmy.
+Of notable interest are the hydrolytic abilities of W203A, W284A, and HSAmy-ar.
+These three mutants generated less of the products, especially W203A and HSAmy-ar, which also required higher enzyme concentration (600 nM versus 60 nM for HSAmy and other mutants) and time (5 min versus 2 min for HSAmy and other mutants).
+Similar results were obtained for the heptasaccharide substrate as well (Fig. 10b).
+Discussion CD spectroscopy of HSAmy and HSAmy-ar While the CD spectra in the far-UVregion are wellknown to reflect the secondary structure of proteins, the tertiary structure sometimes influences the spectrum due to the interaction among aromatic residues.
+Examples in which the side chain of aromatic residues, notably Trp, influences the peptide CD of some proteins have been reported in the literature.25 It has also been shown that exciton coupling between the Trp47 and Trp74 side chains of dihydrofolate reductase causes a change in the farUVregion in the W74 L mutant compared to the wild type.26 The CD spectrum of HSAmy suggests that the aromatic residues are responsible for the change in the far-UV region compared to a typical protein spectrum.
+When some of these residues are mutated, the CD spectrum of the mutant HSAmy-ar reverts back to exhibit a typical protein spectrum.
+The structure of HSAmy shows that the aromatic residues W134, W213, Y276, W284, W316, and W388 are in the vicinity of other aromatic residues.
+In addition, the active site contains residues W58 and W59, which are juxtaposed next to each other.
+If these interactions have contributed to the CD spectrum, then it is entirely possible that the mutant HSAmy-ar would exhibit an altered spectrum compared to HSAmy.
+It is also conceivable that the estimation of secondary structure content in Table 2, using algorithms based on well-behaved proteins structures, will be somewhat skewed due to the unusual contributions from the aromatic residues. Fig. 9.
+Comparison of HA binding between labeled HSAmy and HSAmy-ar.
+HSAmy and HSAmy-ar enzymes bound to HA crystallites equally well. 1241 Surface Aromatic Residues in a-Amylase Functions Structures of HSAmy enzymes and starch-hydrolytic activity In the HSAmy-ar complex, clear density is present only for four residues (1.0σ) in the 2Fo−Fc map at subsites −2, −1, +1, and +2 (Fig. 5a), corresponding to a pseudotetrasaccharide unit at the active site.
+That this tetrasaccharide is not acarbose is clearly evident from the electron density map, since acarbose (acarvosine–glucose–glucose) has two glucose units at the reducing end, unlike the present structure wherein the pseuodtetrasaccharide is glucose–acarvosine–glucose.
+Since the electron density maps clearly showed a sugar moiety attached to the 5-hydroxymethyl-chonduritol moiety at the nonreducing end, the bound tetrasaccharide could only be generated after the initial hydrolysis of acarbose and the subsequent modification of the trisaccharide product.
+One of the characteristics of α-amylases soaked with acarbose is their ability to rearrange the Fig. 10.
+Hydrolytic action profiles of the HSAmy mutants for G5 (a) and G7 (b).
+The action patterns are identical for the mutants, albeit differences in the amount of products generated. pseuodtetrasaccharide acarbose.21,29,31,32,34,41 However, in most α-amylases, including the crystal structures of W316A/acarbose (PDB code 3BLK) and W388/acarbose (PDB code 3BLP),24 a minimum of five sugar units is observed, whereas in the structure of HSAmy-ar, only a tetrasaccharide is observed.
+Although additional sugar units are absent in the HSAmy-ar, the observation of a modified acarbose bodes well with the ability of HSAmy-ar to carry out catalytic reaction in the crystal.
+The weak binding at subsites −3 and −4 in the HSAmy-ar/acarbose complex could be due to the fact that the saccharide binding itself could be affected at these subsites due to a flexible binding pocket.
+In this regard, it is of interest to note that HSAmy-ar exhibits differences in 〈B〉values, especially for residues in the B domain (residues 100 through 167), compared to wild-type HSAmy.
+In the HSAmy-ar complex structure, some of the ordered structures (helices and strands) in the B domain are 1242 Surface Aromatic Residues in a-Amylase Functions lost, as calculated by the program PyMOL.42 For example, the region S132 through F136 is not classified as a helical turn, whereas it is a helix in the wild type.
+Also, two regions H101-G104 and L165-D167, which contain the calcium-binding residues H101 and D167, are no longer classified as β-strands in the mutant structure.
+Our observation that HSAmy-ar has a significantly lower hydrolytic activity in solution suggests that saccharide binding at all the secondary binding sites, in addition to the active site, might be necessary for the enzyme to exhibit optimal hydrolytic activity.
+This is augmented by the observation that single or double mutants (Table 1) did not affect the hydrolytic activity of the enzyme to any significant extent.
+Aromatic residues and starch binding To our knowledge, this is the first report on the starch-binding and bacteria-binding abilities of HSAmy mediated by aromatic residues.
+Starch adsorption in many α-amylases is usually dependent on the existence of a separate domain, which has repeat regions.43 The functions of such domains in barley α-amylase have been studied using recombinant proteins.44,45 However, in HSAmy, no such domain exists.
+Our results show that removal of aromatic residues acting as platforms for sugar binding at the secondary saccharide-binding sites leads to weaker starch binding.
+Since HSAmy has a high affinity for raw starch, a starch-binding capacity for HSAmy-ar of only 13% suggests that the mutated residues are of crucial importance for starch binding.
+A higher reduction observed in mutants W284A, Y276A/W284A, and W316A/W388A, but not in mutant W203A, suggests that the region around W284 and, to some extent, the region around W316 and W388 might contribute to starch binding.
+The involvement of multiple surface sites distal to the active site in starch binding has been proposed in barley α-amylase.
+These sites might play a significant role in localizing the enzyme on starch granule to enhance processivity.46 Interestingly, the site 3 region (W316 and W388) is the interface between domains A and C in HSAmy.
+In this regard, it has been demonstrated that many of the glycoside hydrolases, including some amylases, contain a carbohydrate-binding module (CBM), which is usually present contiguous to a carbohydrate-active enzyme.47 The major purpose of CBMs is to position the substrate near the active site and to improve hydrolysis.
+CBMs have been classified into 52 families based on their sequence similarities, according to the CAZy database†.
+While some of these families have starch-binding domains (SBDs; families CBM20, CBM21, CBM25, CBM26, CBM34, CBM41, and CBM45), HSAmy does not possess an SBD.
+However, among the putative SBD sequences recognized in various plant and animal proteins, two tryptophans (or at least two aromatic residues) are The W203 residue is spatially closer to subsite +2, where a Tyr151 is present.
+Analysis of the structure of the HSAmy-ar/acarbose complex revealed that there was no significant perturbation of the structure around this region.
+The residue W203 is also sequentially closer to H201, which binds to an essential calcium ion.
+Comparison and analysis of † http://www.cazy.org conserved in their sequences.48–50 Our results on the aromatic residues reported here suggest a potential role for domain C, which contains two tryptophans W316 and W388, in HSAmy.
+While sites 2 and 3 are not akin to the “sugar tongs” previously demonstrated in barley α-amylase,46,51,52 our results raise the possibility that distal sites in HSAmy might also be important in starch binding and, to some extent, in enzyme activity.
+Aromatic residues and bacterial binding We designed HSAmy mutants to determine whether S. gordonii bound to the active site of HSAmy or to one of the secondary saccharidebinding sites.
+In all the mutants, the active site is left intact; therefore, if bacterial binding occurs at this site, all the mutants should show binding comparable to that exhibited by the wild-type HSAmy.
+However, we observed that, as with the starch binding described above, there is disparity between the ability of bacteria to bind to the single mutants and the ability of bacteria to bind to the double mutants.
+Conspicuously, we observed that the mutant Y276A/W284A exhibited a reduction in bacterial binding that was in excess of that of the other mutants studied, but less than that observed for HSAmy-ar.
+In this regard, our results on AbpA binding add some insight into bacterial binding by HSAmy.
+Our results show that the ability of AbpA to bind HSAmy is impaired when the aromatic residues are absent.
+This conclusion is also supported by our results using BIAcore, which clearly showed a very tight binding between HSAmy and AbpA.
+However, the dissociation of the HSAmy/ AbpA complex does not occur even after 600 s.
+Even conditions such as 0.1% Triton-X could not break the binding between HSAmy and AbpA.
+Therefore, the relative binding abilities of the mutant enzymes could not be reliably compared with that of HSAmy, since the initial chip was no longer usable.
+Interestingly, the sensogram for one of the mutants (Y276A/ W284A) was similar to that of HSAmy and also formed a tighter complex that could not be dissociated easily.
+These technical difficulties prevented us from carrying out the determination of Kd values for the mutants.
+Irrespective of this setback, it is clear from the data in Table 4 that the aromatic residues located at the secondary binding sites play a significant role in contributing to the affinity at equilibrium, as well as to the association/dissociation kinetics of the binding of HSAmy to AbpA.
+Local architecture and interactions around aromatic residues 1243 Surface Aromatic Residues in a-Amylase Functions the calcium-binding sites in the two structures revealed no significant changes.
+Thus, starch or bacterial binding at this site might involve nearby residues.
+In the immediate vicinity of W203, the residue K140 makes a hydrogen bond with the bound substrate.
+In the structure of the HSAmy-ar/acarbose complex, this hydrogen bond is lacking.
+Alternate conformation was also noted for another residue, S163, at the opposite end of the active site near subsite −2.
+Because of the minimal structural deviations exhibited by HSAmy and HSAmy-ar, the cause of the loss in enzyme activity exhibited by HSAmy-ar is unclear at this time.
+One possible explanation might be that HSAmy-ar is more flexible than the wild type.
+The flexibility in the mutant of the enzyme is illustrated by the alternate conformation adopted by the residues occurring at the edges of the active site, such as K140 and S163, and by the higher 〈B〉values for domain B in HSAmy-ar.
+Oligosaccharide-hydrolytic pattern and amount of product generated (Fig. 9) suggest that even a single mutation of the aromatic residues, such as W203A or W284A, can impair enzyme activity to a considerable extent.
+These two aromatic residues W203 and W284 are located at either end of the active-site pocket.
+The small structural changes noted above due to K140 and S163 residues might affect the way in which the substrates, even smaller oligosaccharides, are guided into the active site.
+However, once the substrate is properly bound at the active site, hydrolysis can occur.
+In this regard, one or more of the secondary binding sites involving aromatic residues could be assisting in holding the starch molecule or in guiding the oligosaccharide into the active site for efficient hydrolysis.
+Interestingly, two aromatic residues W278/W279 have been proposed as starch-granule-binding sites in barley α-amylase.44 Based on our results, the low activity exhibited by HSAmy-ar could arise as a result of a slow initial substrate-binding step.
+Biological significance of the role of aromatic residues Three different functions, such as starch hydrolysis, bacterial binding, and HA binding, have been attributed to HSAmy in the oral cavity.
+Since it has been shown previously that bacteria-bound HSAmy still retains its hydrolytic activity, starch binding and bacterial binding (AbpA) could be independent of each other if two different sites are utilized for the two activities/functions.
+Our results have clearly demonstrated the independence of these two binding interactions.
+An interesting outcome of our study is that both starch binding and AbpA binding to HSAmy might use multiple sites.
+Our results also suggest that both starch binding and AbpA binding might be assisted by at least two secondary binding sites.
+The retention of the HA-binding ability in HSAmy-ar suggests that this third function might utilize yet another site for binding.
+Mutation of acidic residues located on the surface of HSAmy has indicated that these surface acidic residues are involved in HA binding (unpublished data).
+How- ever, the HA-binding ability of HSAmy is unaffected by the secondary site aromatic residues.
+Overall, it is tempting to suggest that the three functions of HSAmy (viz. starch hydrolysis, enamel binding, and bacterial binding) are independent of each other with regard to their interaction domains in HSAmy.
+Although HSAmy, as a component of the acquired enamel pellicle, renders some protection against bacterial insult, the likely independence of its three functions might render a negative impact on oral health, since carcinogenic bacteria could obtain nutrients and thrive in the oral cavity.
+Conclusions We show that the surface aromatic residues located at the secondary saccharide-binding sites in HSAmy play a critical role in starch-binding activities and bacterial binding activities.
+In addition, at least two of these aromatic residues (W203 and W284) might play a role in hydrolytic activity and bacterial binding activity.
+Finally, the surface aromatic residues might provide a synergistic effect on the functions exhibited by HSAmy.
+Materials and Methods General procedures All buffer reagents and other chemicals were obtained from Sigma Chemical Co.
+All oligonucleotides used in this study were synthetic products purchased from Integrated DNA Technologies.
+Nucleotide sequencing was performed at the Molecular Resource Facility at the University of Medicine and Dentistry of New Jersey.
+Bacterial strain, media, and plasmids The variant of HSAmy was generated with the Bac-ToBac Baculovirus Expression System using procedures outlined previously.53,54 The forward primers and the corresponding reverse oligonucleotide primers used to create the mutant reported here are provided in Table 1.
+All primers were used in vector pFASTBAC1 (Invitrogen), into which HSAmy gene was cloned.54 We used a sequential approach to mutate one site at a time in order to introduce multiple mutations at various positions.
+After each mutation had been performed, the mutated sites were confirmed by nucleotide sequencing using appropriate primers.
+The plasmid pFASTBAC1 with mutant HSAmy was transformed into MAX EFFICIENCY DH10BAC™(Invitrogen) cells that contained baculovirus genomic DNA (bacmid) and a helper plasmid.
+Transformed cells were plated on kanamycin-, gentamicin-, tetracycline-, Bluo-gal-, and IPTG-containing plates.
+A single white colony was cultured overnight, and the high-molecular-weight recombinant bacmid DNA was isolated and transfected into Sf9 cells using CELLFECTIN Reagent™(Invitrogen).
+After 72 h of incubation at 28 °C in SF900II serum-free medium (Invitrogen), recombinant baculovirus was harvested from the medium.
+Viral stocks were amplified by reinfection into a suspension culture of Sf9 cells at 28 °C, with continuous shaking, at a speed of 140 rpm. 1244 Surface Aromatic Residues in a-Amylase Functions Protein expression and purification The mutant protein was isolated from an Sf9 cell culture grown in 1 L of medium following the protocol previously established for native HSAmy.54 Briefly, cell debris was removed from a 3- to 5-day postinfected medium, adjusted to pH 8.0 with 5 N NaOH.
+After centrifugation, the supernatant was further clarified by passing through a 0.45-μM filter (Corning, Inc.), and the low-molecularweight proteins were removed by ultrafiltration using a 10-kDa cutoff spiral cartridge (Prep/SCALE® TFF Cartridge; Millipore).
+The medium was lyophilized and resuspended in 100 mM Tris–HCl (pH 8.0).
+Following extensive dialysis against a buffer (5 mM Tris–HCl, pH 8.0) containing 2 mM CaCl2 and centrifugation, the supernatant was applied to a 3-cm×13-cm DEAE-52 cellulose column (Whatman).
+Proteins were eluted from the column as previously described.54 Fractions containing recombinant protein were pooled based on SDS-PAGE55 and Western blot analysis, and dialyzed extensively against cold deionized water using Spectra/Por 2 (molecular weight cutoff, 12,000–14,000; Spectrum Medical Industries, Inc.) and lyophilized.
+At this stage, the enriched proteins were subjected to a BioGel P60 size-exclusion chromatography following a procedure described previously.9 After the fractions containing the desired mutant enzymes had been pooled based on Western blot analysis, enzymes with greater than 99% purity were obtained at approximately 5 mg/L culture medium.
+The mass and purity of the mutant enzyme were confirmed by mass spectral analysis using Perspective Biosystems, a DE Pro matrix-assisted laser desorption/ionization time-of-flight instrument equipped with a laser at 337 nm and operated with positive or negative detection and 6 kV acceleration potential.
+Cloning and expression of AbpA The abpA gene was amplified from the plasmid pCR2KB-7 (provided by Dr.
+Scannapieco, University of Buffalo) using the following primers: 5′-GCGCGCCATATGAAAAAAGTTTTATTGTCAAGCGTG-3′ (forward) 5′-GCAGGGTACCttaGTGGTGGTGGTGGTGGTGTTTAACTGCTGAAG-3′ (reverse).
+The forward primer introduced an NdeI restriction site (underlined), while the reverse primer contained a KpnI restriction site (underlined) and a stop codon (lower case).
+The PCR product (620 bp) was digested with NdeI and KpnI, and ligated into the NdeI–KpnI sites of plasmid pET29b (Novagen).
+The insert of the resulting plasmid (designated pRC4) was subjected to DNA sequence analysis.
+Plasmid pRC4 carried a gene that encoded amino acids 1–195 of abpA fused directly to a hexahistidine metalbinding C-terminal tail to facilitate purification.
+Expression and purification of AbpA The protein AbpA was expressed using a procedure similar to the one previously established for the expression of dispersin B.56 Briefly, a 2-L Erlenmeyer flask containing 500 mL of Luria–Bertani broth supplemented with 30 μg/ mL kanamycin was inoculated with 5 mL of an overnight culture of Escherichia coli strain Rosetta™(DE3) (Novagen)57 transformed with the plasmid pCR4.
+The flask was incubated at 37 °C, with agitation (200 rpm), until the optical density of the culture at 600 nm had reached 0.6 (ca 3 h).
+IPTG was added to a final concentration of 0.1 mM, and the flask was incubated for an additional 5 h, with agitation.
+The cells were harvested by centrifugation at 6000g for 15 min.
+The cell pellet was resuspended in 20 mL of lysis buffer [20 mM Tris–HCl (pH 8.0), 500 mM NaCl, 1 mM phenylmethylsulfonyl fluoride, and 0.1% Nonidet P-40].
+The cell suspension was then sonicated on ice for 30 s (×5 with 2-min intervals) at 30% capacity with a 30% duty cycle by using a Branson model 450 sonicator equipped with a microprobe.
+Cell debris was pelleted by centrifugation (15,000g for 20 min; 4 °C), and the supernatant was filtered using a 0.45-μm syringe filter (Corning, Inc.) and purified by ÄKTA® FPLC system controlled by UNICORN™software, version 5.1 (GE Healthcare).
+Briefly, 2 mL of supernatant was loaded onto a sample loop, which was injected into a 1-mL HisTrap® Chelating HP column (GE Healthcare) at a flow rate of 1.0 mL/min.
+The column was activated with NiSO4 (100 mM) and equilibrated with buffer A [5 mM Tris–HCl (pH 8.0) and 500 mM NaCl, containing 5 mM imidazole] prior to sample injection.
+Unbound proteins were eluted with 5 CV of buffer A.
+The bound proteins were further eluted with imidazole.
+Fractions (1 mL) of the eluate were collected and assayed for the presence of the protein by SDS-PAGE and Coomassie blue staining.58 Fractions containing pure protein were pooled and dialyzed overnight against water (2×4 L changes at 4 °C) by using a 10-kDa cutoff dialysis membrane (Spectra/Por) and lyophilized.
+The purity and molecular mass of AbpA protein were determined by mass spectral analysis.
+The yield of AbpA obtained was 15 mg/L.
+Enzyme activity assays Dinitrosalicylic acid assay was used for measuring the starch-hydrolyzing activity of HSAmy and mutants at 25 °C for 3 min in 20 mM phosphate buffer (pH 6.9) containing 6 mM NaCl, using 1% soluble starch as substrate.59 The concentrations of the HSAmy and the mutants were determined by a protein assay kit (Bio-Rad) using bovine serum albumin (BSA; Sigma Chemical Co.) as standard.
+All experiments were performed in triplicate, and the average value is reported.
+Binding ability of HSAmy enzymes on raw starch The HSAmy enzymes and mutants (0.1 mg/mL) were prepared in 20 mM phosphate buffer (pH 6.9) containing 6 mM NaCl.
+Raw corn starch (10 mg) was added to an aliquot of the stock solution (200 μL).
+The reaction mixture was shaken gently at room temperature for 10 min and centrifuged at 5000 rpm for 5 min.
+An aliquot of the supernatant was used to measure starch-hydrolyzing activity (B) compared with the activity of the original enzyme solution without starch (A).
+The starch-binding activity (rb) of the enzymes was defined by the following equation: rb k ð Þ = A  B ð Þ=A ½   100 Preparation of 125I-labeled α-amylase and mutant proteins Purified recombinant α-amylase (25 μg) was iodinated by the chloramine-T method in 100 μL of phosphatebuffered saline (PBS).60 Iodinated and uniodinated proteins were separated from free iodine by gel filtration on 1245 Surface Aromatic Residues in a-Amylase Functions columns (10-mL disposable pipettes) of BioGel P6DG (BioRad) equilibrated in PBS.
+One-milliliter fractions were monitored for radioactivity with a γ counter (model 5500; Beckman).
+Void volume materials were used for the subsequent studies.
+In vitro interaction of 125I-labeled HSAmy with bacteria S. gordonii was cultured in TSB-Y medium and washed and resuspended in PBS with 0.1% lipid-free BSA.
+Cell density was calculated at A600.
+Experiments were performed in polypropylene microcentrifuge tubes precoated with 1.0% BSA (Sigma-Aldrich) to reduce the nonspecific interaction of the ligand with the tube walls.
+Reaction mixtures contained 0.1 mL of the bacterial suspension (approximately 1×107), various amounts of 125I-labeled protein, and buffer added to a total volume of 200 μL.
+Triplicate samples were incubated at 27 °C for 30 min with continuous rotation (6 rpm) using a mini lab roller (Labnet).
+The reaction was terminated by centrifugation, and the bacterial cells were washed three times (1 mL) with PBS.
+Finally, the pellets were resuspended in 200 μL of PBS.
+The amount of 125I-labeled HSAmy in 10 μL of the control sample [no bacteria; total counts per minute (cpm) added] and in the bacterial suspension (bound cpm) was measured with a γ counter (model 5500; Beckman).
+Negligible radioactivity (b0.01%) was recovered in the control microcentrifuge tubes from reaction mixtures that did not contain bacteria.
+BIAcore assays Surface plasmon resonance experiments were performed on a BIAcore X instrument equipped with research-grade CM5 sensor chips.
+The AbpA surfaces were prepared at 25 °C by the amine-coupling method using reagents available from BIAcore [N-ethyl-N′- dimethylaminopropyl-carbodiimide, N-hydroxysuccinimide, and 1 M ethanolamine–HCl (pH 8.5)].
+Flow cells were activated for 6 min with a solution containing 50 mM N-hydroxysuccinimide and 0.2 mM N-ethyl-N′-dimethylaminopropyl-carbodiimide.
+AbpA was diluted to 1.5 μM in 10 mM sodium acetate (pH 5.0) and injected over the surface for 7 min.
+The remaining reactive groups were blocked with a 7-min injection of 1 M ethanolamine–HCl (pH 8.5).
+Immobilization of AbpA was achieved using a running buffer of NaPO4 (pH 6.9) and 6 mM NaCl at a flow rate of 5 μL/min.
+The change in refractive index induced by the association of compounds interacting with the sensor surface is expressed in RU.
+Typical immobilization levels of AbpA (∼0.2 ng/mm2) yielded values between 2000 RU and 2100 RU.
+Real-time binding analyses to AbpA were performed at room temperature using HSAmy and HSAmy-ar.
+For binding experiments, the running buffer [20 mM (pH 6.9) containing 6 mM NaCl] was used at a flow rate of 5 μL/ min.
+An independent flow cell on the same sensor chip subjected to “blank immobilization” (no amylase-binding protein was added in the process of chip preparation) was used as control.
+Varying concentrations (1.25–20 mM) of HSAmy-ar were flushed over the experimental (AbpAcoated) and control (uncoated) flow cells.
+The amount of binding was observed as an increase in RU, and maximal amplitudes were corrected for nonspecific binding (control flow cell).
+Regeneration of the chip was achieved easily by short pulses (1 min) of 10 mM glycine (pH 2.5) for experiments involving HSAmy-ar.
+However, for experiments using HSAmy, regeneration was unsuccessful even after several regeneration cycles using 10 mM glycine (pH 2.5), 250 mM NaCl, or 2 M NaCl, or a running buffer with increasing concentrations of Triton X-100 up to 1% or 20 mM glucose.
+Therefore, for the binding of the wild type, only a single concentration (1 μM) was used.
+The binding parameters (kon, koff, Ka, and Kd) for the interaction were calculated using BIAevaluation 3.2 software.
+The curves were fitted according to a simple 1:1 interaction.
+The fitting residuals did not exhibit any significant systematic deviations and were minimal (−1 to 1).
+In vitro binding of AbpA and HSAmy enzymes Since AbpA has been suggested to bind to amylase,16 we tested the ability of HSAmy and its variants to bind to AbpA.
+Equimolar concentrations of HSAmy enzymes and AbpA in 20 mM phosphate buffer (pH 6.9) containing 6 mM NaCl were incubated on ice for 30 min.
+The mixture was centrifuged at 12,000 rpm for 5 min at 4 °C, and an aliquot of the supernatant was assayed for enzyme activity using the dinitrosalicylic acid assay as described above.
+Control samples without AbpA were treated similarly.
+All binding experiments were performed in triplicate and repeated twice.
+In vitro assay for HA binding The ability of wild-type HSAmy and HSAmy-ar to bind to HA crystallites is described as follows, using iodinated enzymes.
+Known amounts (125×103 cpm to 1000×103 cpm) of the wild-type and mutant samples were equilibrated with HA crystallites (6 mg, with a surface area of approximately 0.24 m2/g HA; Bio-Rad) in a saturated solution (200 μL) at 37 °C (pH 6.5) using an ionic strength of 0.15 mol/L imidazole for 1 h in polycarbonate tubes precoated with 1% BSA.
+The tubes were continuously rotated at 6 rpm using a mini lab roller (Labnet).
+After equilibration, the HA crystallites were separated from the supernatant solution by centrifugation (0.5g) for 5 min and washed three times with a saturated solution of HA (500 μl).
+Finally, the washed HA crystallites were resuspended in 200 μL of PBS, and the amounts of 125Ilabeled HSAmy in 10 μL of the control sample (no HA crystallites; total cpm added) and in the HA suspension (bound cpm) were measured with a γ counter (model 5500; Beckman).
+Negligible radioactivity (b0.01%) was recovered in control microcentrifuge tubes from reaction mixtures that did not contain HA.
+All adsorption experiments were carried out in triplicate, with similar results.
+Hydrolysis of maltooligosaccharides Assays measuring the products of oligosaccharide hydrolysis were carried out using a Varian HPLC (ProStar) system equipped with a single-port manual injector and a refractive index detector (model 350).
+The hydrolytic ability of the wild-type and mutant enzymes was determined using the substrate maltopentaoside (G5) or maltoheptaoside (G7) by HPLC analysis at room temperature.
+The hydrolysates were analyzed using an analytical Dextropak column (100 mm×8 mm) to which a Novapak C18 Guard Pak module was attached (Waters).
+Water was used as an eluent.
+Integration of the HPLC profiles was carried out using Varian Star software (version 5.51).
+In a typical run, a total reaction volume (200 μL) consisted of either an enzyme concentration of 1246 Surface Aromatic Residues in a-Amylase Functions 60 nM (600 nM for the mutants W203A and HSAmy-ar) or an oligosaccharide concentration of 0.5 mM in water.
+The reaction mixture (20 μL) was injected into the HPLC system after a specific interval of 2 min (5 min for W203A and HSAmy-ar).
+The amount of residual G5 or G7 was determined by using the area under each peak and by converting it into molar concentration using values obtained previously for the standards.
+CD spectroscopy CD spectra were recorded on an AVIV model 215 spectropolarimeter equipped with a five-position thermostated cell holder controlled by a Hewlett-Packard Peltier temperature controller.
+HSAmy and HSAmy-ar solutions of 0.12 mg/mL in 0.15 M NaCl and 0.01 M sodium phosphate (pH 7.4) were transferred into quartz cells with 0.1 cm path length.
+Concentrations were determined using a protein assay kit (Bio-Rad).
+Spectra were collected from 260 nm to approximately 200 nm (with a step size of 0.5 nm and a bandwidth of 1.5 nm) at room temperature, corrected for buffer baseline, and measured in the same cells.
+These results were normalized to mean residue ellipticities ([θ]).
+Structure determination of mutant and acarbose complexes Crystals of HSAmy-ar were grown under conditions previously described3,61 using a final protein concentration of 16 mg/mL.
+Diffraction-quality crystals appeared over a period of 1 week.
+The protein complexes with acarbose were obtained by soaking the enzyme crystals with acarbose (final concentration, 1 mM) in 45% (±)-2-methyl2,4-pentanediol for 24 h, and the soaked crystals were used for data collection.
+The crystals were mounted on loops (Hampton Research) and flash frozen to −170 °C in liquid nitrogen.
+Diffraction data were collected using synchrotron radiation at Cornell High-Energy Synchrotron Source (CHESS) beamline A-1 at liquid nitrogen temperatures and an ADSC Quantum 4 CCD detector.
+A total of 360 frames were collected, with an exposure time of 10–15 s and an oscillation interval of 0.5° to give a 99% complete data set to 1.6 Å.
+Intensity data were integrated, scaled, and reduced to structure factor amplitudes using the HKL2000 suite of programs.62 The unit cell parameters were found to be isomorphous with those of the wild-type HSAmy.54 Refinement of the mutant structure was carried out using Refmac5 of the CCP4 package63 wherein cycles of rigid-body, positional, and thermal B-factor refinements were carried out using phase information from the native enzyme (PDB code 1smd).
+A test set consisting of 5% of the reflections was used to monitor Rfree behavior.
+Manual model rebuilding was carried out using Coot.64 The complete polypeptide chain of HSAmy-ar was examined with Fo−Fc and 2Fo−Fc maps.
+During this process, the mutant structure clearly showed absence of side-chain density for the mutated residues.
+The residues at positions 134, 203, 276 284, 316, and 388 were changed to Ala to reflect the mutation; for the remainder of the refinement, these residues was treated as such.
+At this stage, clear-cut continuous density corresponding to the oligosaccharide ligand was observed in the active-site region at subsites −2, −1, +1, and +2.
+However, no oligosaccharide atoms were included in the refinement until the refinement of the protein had reached convergence.
+The identity of the sugar moieties (either 5-hydroxymethylchonduritol, 4-amino-4,6-dideoxy-α-D-glucose, or glucose) was deduced from the presence or the absence of density for the hydroxyl group of the side chain at position C5 in the ring.21 The refinement was continued by the inclusion of the sugar atoms.
+Further examination of the density maps revealed no additional binding sites in the complex at sites harboring the mutated aromatic residues.
+Solvent molecules were added using the ARP/wARP procedure65 in the CCP4 package.
+The validity of the water molecules was assessed based on the following criteria: (1) the presence of a peak of at least 3σ in the difference map, with at least one hydrogen bond to a protein atom (N or O), or (2) the located water molecule being part of a water chain connecting protein atoms, and (3) water refinement with a thermal factor of less than 50 Å2.
+Manual fitting was interspaced between refinements as and when necessary.
+The programs PROCHECK,66 CCP4, and Coot were used for model analysis of the final refined structures (Table 2).
+PDB accession codes The atomic coordinates and structure factors for the HSAmy-ar/acarbose complex have been deposited with the RCSB PDB, with accession code 3DHP.
+Other structures used for comparison have the following PDB codes: 1smd (HSAmy), 1mfv (HSAmy/acarbose), and 1mfu (Δ306-310HSAmy/acarbose).
+Acknowledgements We thank Dr.
+Norma Greenfield of the CD facility at the University of Medicine and Dentistry of New Jersey for help in obtaining the CD spectra and for evaluating the secondary structural content using the CD-PRO software suite.
+Part of this work was based on research conducted at the CHESS, which was supported by the National Science Foundation under award DMR 97-13424, using the Macromolecular Diffraction at the CHESS facility, which was supported by award RR-01646 from the National Institutes of Health, through its National Center for Research Resources.
+We also thank Dr.
+Scannapieco for providing the clone for AbpA.
+This study was supported by United States Public Health Service grant DE12585 (N.R.).

@@ -1,0 +1,356 @@
+Methionine oxidation impairs reverse cholesterol transport by apolipoprotein A-I Baohai Shao*, Giorgio Cavigiolio†, Nathan Brot‡, Michael N.
+Oda†, and Jay W.
+Heinecke*§ *Department of Medicine, University of Washington, Seattle, WA 98195; †Children’s Hospital Oakland Research Institute, Oakland, CA 94609; and ‡Department of Microbiology and Immunology, Weill Medical College of Cornell University, New York, NY 10021 Edited by John A.
+Glomset, University of Washington, Seattle, WA, and approved June 9, 2008 (received for review February 28, 2008) HDL protects against vascular disease by accepting free cholesterol from macrophage foam cells in the artery wall.
+This pathway is critically dependent on lecithin:cholesterol acyltransferase (LCAT), which rapidly converts cholesterol to cholesteryl ester.
+The physiological activator of LCAT is apolipoprotein A-I (apoA-I), the major HDL protein.
+However, cholesterol removal is compromised if apoA-I is exposed to reactive intermediates.
+In humans with established cardiovascular disease, myeloperoxidase (MPO) oxidizes HDL, and oxidation by MPO impairs apoA-I’s ability to activate LCAT in vitro.
+Because a single methionine residue in apoA-I, Met-148, resides near the center of the protein’s LCAT activation domain, we determined whether its oxidation by MPO could account for the loss of LCAT activity.
+Mass spectrometric analysis demonstrated that oxidation of Met-148 to methionine sulfoxide associated quantitatively with loss of LCAT activity in both discoidal HDL and HDL3, the enzyme’s physiological substrates.
+Reversing oxidation with methionine sulfoxide reductase restored HDL’s ability to activate LCAT.
+Discoidal HDL prepared with apoA-I containing a Met-1483Leu mutation was signiﬁcantly resistant to inactivation by MPO.
+Based on structural data in the literature, we propose that oxidation of Met-148 disrupts apoA-I’s central loop, which overlaps the LCAT activation domain.
+These observations implicate oxidation of a single Met in apoA-I in impaired LCAT activation, a critical early step in reverse cholesterol transport.
+Downloaded from https://www.pnas.org by UNIVERSITY OF NEW BRUNSWICK on November 5, 2026 from IP address 138.119.240.149. atherosclerosis  dysfunctional HDL  hypochlorous acid  inﬂammation  methionine sulfoxide reductase G enetic, epidemiological, and clinical studies indicate that HDL is cardioprotective (1).
+A critical mechanism is reverse cholesterol transport (2), in which HDL accepts cholesterol from macrophage foam cells in the artery wall and transports it back to the liver for excretion (3).
+Strong evidence for this process in humans was provided by the identification of the molecular defects in Tangier disease as mutations in ABCA1.
+This membrane transporter exports free cholesterol to poorly lipidated apoA-I, the major HDL protein (3).
+Lecithin:cholesterol acyltransferase (LCAT), which is bound to HDL, then converts free cholesterol to cholesteryl ester, making it sufficiently hydrophobic to be sequestered in the core of the HDL particle (2, 4).
+It has been proposed that HDL’s cardioprotective effects also depend on the types of particles generated in vivo (5, 6), and that HDL in humans with established cardiovascular disease is dysfunctional (7).
+Indeed, animal studies convincingly demonstrate that genetically engineered changes in HDL metabolism can promote atherosclerosis that is independent of plasma levels of HDL cholesterol (7).
+The failure of recent clinical trials of an HDL-elevating therapy suggests that these observations may be relevant to human vascular disease (8).
+One important pathway for generating dysfunctional HDL may involve oxidative damage by myeloperoxidase (MPO), a heme protein expressed at high levels by macrophages in human atherosclerotic tissue (9).
+The enzyme uses hydrogen peroxide (H2O2) and chloride ion to produce hypochlorous acid (HOCl), which converts Tyr to 3-chlorotyrosine (10, 11), a stable finger- 12224–12229  PNAS  August 26, 2008  vol. 105  no. 34 www.pnas.orgcgidoi10.1073pnas.0802025105 print of MPO activity in vivo (12).
+Oxidation of Tyr and Met residues in apoA-I dramatically impairs the protein’s ability to promote cholesterol efflux by the ABCA1 pathway (13–15).
+Levels of 3-chlorotyrosine are markedly higher in circulating HDL isolated from patients with cardiovascular disease than in HDL isolated from controls (13, 16, 17), indicating that MPO targets HDL for oxidation in humans.
+Met residues may serve as protein-bound antioxidants that sense oxidative stress and regulate cellular behavior (18, 19).
+For example, methionine sulfoxide [Met(O)], has been detected in circulating HDL of humans (20), and reactive intermediates are implicated in impairment of LCAT activity (21–25).
+Moreover, it was recently shown that the Met(O) content of apoA-I is elevated in human type 1 diabetes, a disorder strongly associated with increased levels of oxidative stress (26).
+Because a single Met residue, Met-148, lies in the LCAT activation domain of apoA-I (27), we investigated the role of Met oxidation in the loss of LCAT activity that occurs when MPO oxidizes apoA-I.
+Our observations indicate that oxidation of Met-148 impairs apoA-I’s ability to activate LCAT, suggesting that Met(O) impairs reverse cholesterol transport in the artery wall.
+Results HDL3 Oxidized by MPO Loses Its Ability to Activate LCAT.
+We initially centered our studies in HDL3, the dense subfraction of HDL.
+HDL3 exposed to increasing concentrations of HOCl or H2O2 in the complete MPO-H2O2-chloride system progressively lost the ability to activate LCAT (Fig. 1A).
+In both cases, HDL3 lost 45% of its LCAT activity when it was exposed to a 10-fold molar ratio of oxidant (mol/mol, oxidant/apoA-I).
+MPO Oxidizes Specific Residues of ApoA-I.
+The side chains in the three Met, four Trp, and seven Tyr residues in apoA-I are potentially susceptible to oxidation (28, 29).
+To determine whether MPO can oxidize these amino acids, we exposed HDL3 to HOCl or the MPO-H2O2-chloride system, digested apoA-I with trypsin or Glu-C, and used liquid chromatographyelectrospray ionization-MS/MS to analyze the resulting peptide mixture.
+Together, peptides from tryptic and Glu-C digests span the entire sequence of apoA-I.
+We used the loss of precursor peptides to determine which amino acids were targets of HOCl or the MPO system.
+Peptide loss was quantified by isotope dilution by using 15N-labeled apoA-I as an internal standard.
+We first focused on Met residues because of their high reactivity with HOCl (28, 29) and proposed Author contributions: B.S. and J.W.H. designed research; B.S., G.C., and M.N.O. performed research; G.C., N.B., and M.N.O. contributed new reagents/analytic tools; B.S. and J.W.H. analyzed data; and B.S. and J.W.H. wrote the paper.
+The authors declare no conﬂict of interest.
+This article is a PNAS Direct Submission. §To whom correspondence should be addressed at: Box 356426, Department of Medicine, University of Washington, Seattle, WA 98195.
+E-mail: heinecke@u.washington.edu.
+This article contains supporting information online at www.pnas.org/cgi/content/full/ 0802025105/DCSupplemental. © 2008 by The National Academy of Sciences of the USA Fig. 1.
+Loss of LCAT activation after HDL3 is oxidized by MPO is associated with oxidation of Met-148 and Trp-72 of apoA-I.
+HDL3 was incubated with the indicated molar ratios (oxidant:apoA-I) of HOCl or H2O2 in the complete MPO system.
+Reactions were initiated by adding oxidants and terminated by adding Met.
+LCAT activation by oxidized HDL3 was monitored as the conversion of [3H]cholesterol to [3H]cholesteryl ester.
+Generation of oxidized peptides containing the indicated residues was quantiﬁed by MS and reconstructed ion chromatograms of proteolytic digests of apoA-I.
+Results are from three independent experiments.
+Downloaded from https://www.pnas.org by UNIVERSITY OF NEW BRUNSWICK on November 5, 2026 from IP address 138.119.240.149. role in activating the cholesterol export activity of ABCA1 (15).
+When HDL3 was exposed to a 20-fold molar ratio of oxidant to apoA-I protein, isotope dilution revealed that all three peptides containing a Met residue were lost quantitatively (95%, 100%, and 80% for Met-86, Met-112, and Met-148, respectively) (Fig. 2), suggesting that the amino acid’s thiol ether side chain was a major target for MPO.
+In contrast, there was no evidence of peptide loss in several regions of the protein composed of oxidation-resistant residues (amino acids 41–45, 78–85, and 196–235) (Fig. 2).
+We used the same approach to monitor the loss of peptides containing Trp or Tyr from HDL3.
+All four peptides containing Trp were lost in significant yield (90%, 80%, 40%, and 30% for Fig. 2.
+Loss of precursor peptides of apoA-I in HDL3 exposed to the complete MPO system.
+HDL3 was exposed to a 20-fold molar ratio of H2O2 in the MPO system.
+A mixture of 7 g oxidized HDL3 or control HDL3 and 2.5 g of 15N-labeled apoA-I was digested with trypsin or Glu-C.
+After liquid chromatography-electrospray ionization-MS/MS (LC-ESI-MS/MS) analysis, the ratio of precursor peptides derived from apoA-I in oxidized HDL3 or control HDL3 relative to 15N-labeled peptides derived from 15N-labeled apoA-I was calculated from extracted ion chromatograms.
+Results are from two independent experiments.
+Shao et al. PNAS  August 26, 2008  vol. 105  no. 34  12225 Trp-72, Trp-108, Trp-8, and Trp-50, respectively) (Fig. 2).
+In contrast, only two of the five peptides containing Tyr (Tyr-192 and Tyr-236) showed significant losses (40% and 25%, respectively) (Fig. 2).
+Because a 20-fold molar ratio of HOCl caused HDL3 to lose 65% of its ability to activate LCAT (Fig. 1A), these observations suggest that oxidation of one or more of the three Met residues and/or four Trp residues might impair reverse cholesterol transport by apoA-I.
+It is noteworthy that three peptides (amino acids 63–70, 89–96, and 140–147) that lack oxidation-sensitive amino acids were also significantly lost (40%, 15%, and 55%, respectively) (Fig. 2).
+One possible explanation is that oxidation of Trp-72, Met-86, and Met-148 might induce local conformational changes that decrease apoA-I’s susceptibility to proteolytic degradation.
+MPO Quantitatively Converts Met Residues to Met(O) and Tyr Residues to 3-Chlorotyrosine.
+We used MS/MS analysis and reconstructed chromatograms of digests of HDL3 exposed to HOCl or the MPO system (14, 15, 30) to confirm that Met(O), hydroxy- and dihydroxyTrp (Trp[O] and Trp[O2]), and 3-chlorotyrosine were the major oxidation products in apoA-I.
+The yields of these oxidized amino acids were virtually identical when HDL3 was exposed to either HOCl or the MPO system.
+At a 20-fold molar ratio of oxidant, almost 100% of Met-86 and Met-112, and 70% of Met-148 was converted to Met(O) [supporting information (SI) Fig. S1A].
+A single Tyr residue, Tyr-192, was the major chlorination site (25% product yield), whereas the yield of chlorinated Tyr-236 and Tyr-115 was only 5%.
+We observed a lower level (5%) of chlorination at Tyr-166 and Tyr-29 and none at Tyr-18 and Tyr-100 (Fig. S1C).
+Product yields of Met(O) and 3-chlorotyrosine were in excellent quantitative agreement with those obtained by monitoring the loss of precursor peptides by isotope dilution, except that 3-chlorotyrosine accounted for only 20% of the loss of the peptide containing Tyr-236.
+In contrast, only Trp-72 of apoA-I was converted in high yield to detectable Trp[O] and Trp[O2] isomers (Fig. S1B).
+This likely reflects difficulties in using MS to detect all potential Trp oxidation products (31).
+Taken together, these observations indicate that exposing apoA-I to MPO converts Met residues and Trp-72 in near-quantitative yield to Met(O) and oxygenated Trp, respectively.
+The other three Trp residues are also susceptible to oxidation by MPO (30–70% loss of precursor peptide), but the major products have yet to be identified.
+BIOCHEMISTRY Oxidation of Met-148 and Trp-72 Associates Strongly with Loss of LCAT Activity.
+Oxidation of peptides containing Met-148 or Trp-72 from HDL3 exposed to the MPO-H2O2-Cl system associated strongly with the loss of LCAT activity (Fig. 1B).
+Importantly, the ratio of LCAT inhibition to oxidation of these two amino acids was 1:1, which suggests that oxidation of those two residues might impair apoA-I’s ability to activate LCAT.
+In contrast, there was little correlation between LCAT activity and the loss of peptides containing other Met, Trp, or Tyr residues (Fig. 1B).
+We obtained similar results when we exposed HDL3 to HOCl (data not shown).
+Peroxynitrite Poorly Oxidizes Met-148 and Is a Weak Inhibitor of LCAT Activation by HDL3.
+We next compared the ability of peroxynitrite (ONOO), a powerful oxidant derived from NO (14, 50), to inhibit HDL3’s LCAT activity with those of HOCl and the MPO-H2O2-chloride system.
+At a 25-fold molar ratio of oxidant, HOCl reduced LCAT activity by 85%, whereas ONOO decreased it by only 20% (Fig. S2A).
+MS/MS analysis of tryptic and Glu-C digests of oxidized HDL3 revealed that ONOO had oxidized 60% of Met-86, 90% of Met-112, and 20% of Met-148, whereas HOCl had oxidized 70% of Met-148 and almost 100% of Met-86 and Met-112 (Fig. S2B).
+In HOCl- Fig. 3.
+Methionine sulfoxide reductase restores the LCAT activity of oxidized HDL.LCATactivitywasdeterminedinHDL3exposedtoa25-foldmolarratioofthe indicated oxidant or the same oxidized HDL preparation after incubation with PilB, a bacterial methionine sulfoxide reductase with activity on both epimers of Met(O).
+Results are from two independent experiments (means  SDs). oxidized HDL3, Tyr-192 was the single major site of chlorination (20% product yield) (Fig. S2C).
+In contrast, all seven Tyr residues were nitrated to similar extents by ONOO (15–30% product yield) (Fig. S2D), and Trp oxidation products were undetectable at this molar ratio of ONOO.
+These results indicate that ONOO is relatively inefficient at oxidizing Met residues in apoA-I under our experimental conditions, and that oxidation of Met-148 associates with the loss of LCAT activation.
+In contrast, Trp oxidation and Tyr nitration did not associate with the loss of LCAT activation.
+Downloaded from https://www.pnas.org by UNIVERSITY OF NEW BRUNSWICK on November 5, 2026 from IP address 138.119.240.149.
+Oxidation of ApoA-I Decreases the Protein’s Apparent Km and Vmax in the LCAT Reaction.
+To investigate the kinetic parameters for cholesteryl ester formation by LCAT, we constructed Lineweaver– Burk plots (32) by using HDL3 exposed to a 25-fold molar ratio of oxidant (HOCl, MPO, or ONOO) (Fig. S3).
+The overall ability of HOCl- or MPO-oxidized HDL3 to activate LCAT (the apparent Vmax/Km values) was reduced 3-fold.
+In contrast, the overall LCAT activity (the apparent Vmax/Km value) of ONOO-oxidized HDL3 was comparable to that of control HDL3 (Table S1).
+Enzymatic Reduction of Met(O) to Met Restores the LCAT Activity of HDL3 Exposed to HOCl or MPO.
+PilB, a bacterial methionine sulfoxide reductase, reduces both the S and R epimers of Met(O) back to Met (45).
+To assess the contribution of Met oxidation to the loss of LCAT activity, we incubated HOCl- or MPO-oxidized HDL3 with PilB and 15 mM DTT.
+We then assessed the lipoprotein’s ability to activate LCAT and used MS/MS to analyze its Met(O) and Met content.
+Although PilB completely converts all three Met sulfoxide residues of lipid-free apoA-I back to Met (15), MS/MS analysis revealed that it reduced only 50% of the oxidized Met-112 in lipid-associated apoA-I.
+In contrast, PilB almost completely reduced oxidized Met-148 and Met-86 (Fig. S4).
+At a 25-fold molar ratio of oxidant, HDL3 exposed to HOCl or H2O2 in the MPO-chloride system lost 80% of its LCAT activity (Fig. 3, open bars).
+Incubation of HOCl- or MPO-exposed HDL3 with PilB caused a 3.5-fold increase in the lipoprotein’s ability to activate LCAT (Fig. 3, filled bars).
+This observation strongly implicates Met oxidation in the loss of LCAT activity that is seen after HDL3 is exposed to HOCl or the MPO-H2O2-chloride system.
+HOCl Targets Met and Trp Residues of ApoA-I for Oxidation in Recombinant HDL (rHDL).
+Discoidal rHDL is thought to mimic the nascent, poorly lipidated apoA-I particles that are the earliest 12226  www.pnas.orgcgidoi10.1073pnas.0802025105 Shao et al. substrates of LCAT in reverse cholesterol transport (3, 33, 34).
+We therefore used 9.6 nm rHDL particles (prepared from apoA-I, free cholesterol, and 1-palmitoyl-2-oleoyl-sn-glycerophosphocholine by cholate dialysis) to determine whether HOCl or MPO can alter apoA-I’s ability to activate LCAT. rHDL particles exposed to increasing concentrations of HOCl or peroxide in the complete MPO system progressively lost their ability to activate LCAT (data not shown).
+In each case, 50% of the LCAT activity was lost at a 20-fold molar ratio of oxidant.
+Loss of precursor peptides in rHDL was quantified by isotope dilution by using 15N-labeled apoA-I as an internal standard.
+Using both the tryptic and Glu-C digests, we plotted the loss of precursor peptide against the amino acid position in apoA-I (Fig. S5A).
+At a 20-fold molar ratio of HOCl, the precursor peptide containing Met-112 almost completely disappeared.
+Approximately 90% of the precursor peptides containing Trp-108 or Met-86 was also lost, as was 80% of the precursor containing Trp-72 and 65% of the precursor containing Met-148.
+Peptides containing Trp-8, Trp-50, Tyr-192, or Tyr 236 were also oxidized significantly (30–50%).
+We observed similar results when we used the MPO-H2O2-chloride system (data not shown).
+We then used reconstructed ion chromatograms to monitor the formation of oxidized amino acids in the discoidal particles.
+There was a strong linear relationship between oxidation of Trp-72 and Met-148 and the loss of LCAT activity of apoA-I in rHDL.
+In contrast, oxidation of other Trp and Met residues and chlorination of Tyr-192 or Tyr-166 did not associate quantitatively with decreased LCAT activation (Fig. S5B).
+These observations are remarkably similar to those we observed when we exposed HDL3 to HOCl or MPO, and they strongly suggest that oxidation of Met-148 and/or Trp-72 impairs apoA-I’s LCAT activity. rHDL Prepared with ApoA-I Lacking Trp Residues Is Not Protected from Oxidative Inactivation by HOCl.
+Oxidation of Trp-72 in either HDL3 or rHDL associated strongly with the loss of LCAT activity.
+We therefore engineered a mutant apoA-I protein by deleting all four Trp residues (W mutant).
+The sequence of this W apoA-I mutant was confirmed by dideoxy DNA sequencing of the expression vector and MS analysis of the protein.
+The abilities of control or mutant rHDL particles to activate LCAT were comparable (Fig. 4A) over a range of rHDL concentrations (data not shown), indicating that deleting apoA-I’s Trp residues has little effect on the protein’s secondary or tertiary structure in these particles.
+Importantly, exposing control and W apoA-I rHDL particles to HOCl impaired their ability to activate LCAT to a similar extent (Fig. 4B).
+The overall patterns of peptide loss and amino acid oxidation were similar in HOCl-oxidized control and W apoA-I rHDL (data not shown).
+Our observations strongly suggest that oxidation of Trp residues in apoA-I does not greatly impair HDL’s ability to activate LCAT. rHDL Prepared with ApoA-I Lacking Met-148 Is Protected from Oxidative Inactivation by HOCl.
+To determine whether oxidizing Met residues in apoA-I with HOCl or MPO impairs LCAT activity, we generated four mutant apoA-I proteins by replacing Met with Leu (Met86Leu, Met112Leu, Met148Leu, and Met86Leu/ Met112Leu/Met148Leu).
+The LCAT activity of Met3Leu apoA-I was comparable to that of apoA-I prepared from control rHDL (Fig. 4A) over a range of rHDL concentrations (data not shown).
+MS/MS analysis confirmed that the Met residues had been replaced by Leu, and that HOCl or the MPO system failed to oxidize Leu-86, Leu-112, or Leu-148.
+We next compared the effects of oxidation on the ability of control and Met-substituted rHDL to activate LCAT.
+Both the Met148Leu and Met86Leu/Met112Leu/Met148Leu mutant rHDLs retained significant ability to activate LCAT after oxidation (Fig. 4C).
+The Met86Leu mutant rHDL also appeared modestly Downloaded from https://www.pnas.org by UNIVERSITY OF NEW BRUNSWICK on November 5, 2026 from IP address 138.119.240.149. Fig. 4.
+Mutation of Met-148 to Leu protects apoA-I from the oxidative loss of LCAT activity. rHDL was prepared with control or mutated apoA-I.
+(A) LCAT activity of native rHDLs.
+(B) LCAT activity of wild-type (WT) and W apoA-I exposed to the indicated concentrations of HOCl.
+(C) LCAT activity of Metmutated rHDLs exposed to a 30-fold molar ratio of HOCl.
+(D) LCAT activity of Met-, Trp-, and Tyr-mutated rHDLs exposed to a 40-fold molar ratio of HOCl.
+Results are from two independent experiments.
+DeltaW, deletion all four Trp residues of apoA-I. 3M/L, Met86Leu/Met112Leu/Met148Leu mutant apoA-I. resistant to oxidative inactivation (Fig. 4C).
+As assessed by isotope dilution and reconstructed ion chromatograms, the overall patterns of peptide loss and amino acid oxidation were similar in control apoA-I and Met3Leu apoA-I after oxidation with HOCl (data not shown).
+Our observations strongly suggest that converting Met-148 to Met(O) significantly impairs HDL’s ability to activate LCAT.
+To determine whether oxidation of Tyr-166 or Tyr-192 impairs LCAT activity, we generated two additional apoA-I mutants: Tyr166Phe and Tyr192Phe/Met86Leu/Met112Leu/ Met148Leu (quadruple mutant). rHDLs prepared with either of these mutated apoA-I proteins showed a slight decrease (20%) in LCAT activation compared with WT rHDL (Fig. 4A).
+We then compared the effects of oxidation on the ability of control and Met- or Tyr-substituted apoA-I rHDL to activate LCAT.
+Both the Met86Leu/Met112Leu/Met148Leu and the quadruple mutant rHDLs retained significant ability to activate LCAT after oxidation (Fig. 4D).
+However, the quadruple Tyr192Phe/ 3Met33Leu substitution did not show additional protection compared with the triple Met substitution (Fig. 4D), indicating that oxidation of Tyr-192 did not contribute to the loss of activity.
+Similarly, the Tyr166Phe substitution failed to protect apoA-I from inactivation by HOCl (Fig. 4D).
+Our observations suggest that oxidation of Tyr-166 or Tyr-192 of apoA-I does not make a major contribution to the impaired LCAT activity that occurs when HDL is oxidized by MPO.
+Discussion In the current studies, we demonstrated that oxidation of Met-148 by MPO impairs apoA-I’s ability to activate LCAT, an Shao et al. PNAS  August 26, 2008  vol. 105  no. 34  12227 enzyme that plays a central role in HDL maturation and reverse cholesterol transport (2, 4, 27, 33–35).
+Moreover, we previously showed that oxidation of Met residues and Tyr-192 of apoA-I by MPO impairs cholesterol efflux by the ABCA1 pathway (15).
+Taken together, our results indicate that Met oxidation inhibits two critical early events in reverse cholesterol transport: sterol export by ABCA1 and activation of LCAT.
+Importantly, HDL isolated from subjects with established cardiovascular disease shows evidence of oxidation by MPO (13, 16, 17).
+Similarly, HDL isolated from human atherosclerotic lesions contains 0.2–4 mmol of 3-chlorotyrosine per mol Tyr (13, 16, 17), and this abnormal amino acid signifies damage by MPO (12).
+Because HOCl, a major product of MPO, reacts with the thioether group of Met 800,000 times more rapidly than with the phenol group of Tyr (28), Met residues of apoA-I might be oxidized in near quantitative yield in the pericellular environment of the macrophage.
+Therefore, oxidation of Met in apoA-I may serve as a switch for generating dysfunctional HDL in humans.
+We used two strategies to estimate the contribution of Met148 oxidation to the loss of apoA-I’s ability to activate LCAT.
+The first centered on methionine sulfoxide reductase, whose only known activity is to convert Met(O) to Met (36).
+Treating oxidized HDL3 with methionine sulfoxide reductase increased its LCAT activity from 20% to 70%, suggesting a major role for Met(O) in the loss of activity.
+MS and MS/MS analysis of the treated protein strongly supported the proposal that the enzyme made only one change in oxidized apoA-I: reduction of Met(O) to Met.
+The second strategy was to mutate various residues of apoA-I to oxidation-resistant forms.
+The advantage of this approach is the ability to alter individual amino acids.
+A limitation is the possibility that the substituted amino acid(s) affects other properties of the protein.
+Indeed in our hands, the Tyr166Phe mutant lost 20% of its ability to activate LCAT.
+Using the mutation strategy, we showed that the Met148Leu mutant protein exposed to a relatively high concentration of HOCl retained twice as much activity as the WT protein (50% vs. 25%).
+Altering all three Met residues offered no additional protection.
+The difference in the levels of protection provided by methionine sulfoxide reductase and the Met148Leu substitution may reflect differences in the mutant protein’s intrinsic properties.
+Collectively, our observations provide strong evidence for the role of Met-148 in the oxidative inactivation of LCAT.
+Levine et al. (18) suggested that Met functions as a proteinbound antioxidant.
+The observation that Met residues in apoA-I scavenge lipid hydroperoxides and block Tyr chlorination by HOCl is consistent with this suggestion (15, 37).
+Importantly, Met is very hydrophobic, and oxidation of its thiol ether moiety markedly increases its hydrophilicity (19, 21, 38).
+Therefore, Met oxidation clearly has the potential to alter HDL function because apoA-I’s -helical structure depends critically on hydrophobic amino acids, which form its lipid- and self-associating faces (33, 34, 38, 39).
+A key question is why oxidation of Met-148 destroys apoA-I’s LCAT activity.
+Studies have shown that residues 143–164, located in repeat 6 of apoA-I, are crucial for LCAT activation (27).
+Based on structural studies of discoidal rHDL, we recently proposed that a loop centered at position 139 and bordered by residues 133 and 146 partially overlaps the LCAT activation domain (40).
+It is noteworthy that Met-148 lies next to residue 146 of this central loop.
+We propose that oxidation of Met-148 diminishes apoA-I’s ability to activate LCAT because it disrupts the central loop and the conformation of repeat 6.
+In this model, oxidation shifts Met-148 from the protein’s hydrophobic face to its hydrophilic face, rotating the residue’s orientation to the solvent.
+This relocation unwinds the -helix between residues 145 and 148, shifting those lipid-associated residues into the central loop and BIOCHEMISTRY thereby perturbing the LCAT activation site.
+This hypothesis assumes that the central loop is more dynamic (and hence more prone to structural perturbation) than the helical remainder of the apoA-I molecule, which is stabilized by salt bridges to a second molecule of apoA-I (33, 34) and by its association with phospholipids.
+Our observations may be of widespread importance because oxidation of Met residues in proteins could be a general mechanism for disrupting loop domains and the hydrophobic helix–lipid and helix–helix interactions that are key features of proteins.
+Other structural or conformational changes that result from oxidizing apoA-I must also contribute to LCAT inactivation because reduction of Met(O) back to Met restored only 70% of the activity of MPO-oxidized HDL3.
+One potential mechanism involves irreversible unfolding of apoA-I (41).
+Consistent with the proposal that Met(O) exerts a localized effect on the conformation of apoA-I, analysis of HOCl- or MPO-oxidized HDL3 by circular dichroism revealed that its apolipoproteins had lost 8% of their -helical content (ref. 42; unpublished data).
+Recently, Wu et al. (25) reported that Tyr-166 of apoA-I contributes to LCAT activation.
+In their study, rHDL prepared with a Tyr166Phe mutant of apoA-I lost 70% of its ability to activate LCAT.
+Wu et al. also reported an association between Tyr chlorination and LCAT inactivation.
+Based on these observations, they proposed that Tyr-166 chlorination accounted for oxidized apoA-I’s inability to activate LCAT.
+The conclusion that Tyr-166 is a quantitatively important target for oxidation was apparently based on the 70% loss of LCAT activity in Tyr166Phe apoA-I (25).
+In contrast, the Tyr166Phe mutant protein we prepared lost only 20% of its activity.
+We used MS on the intact protein and MS/MS on tryptic and Glu-C digests of the Tyr166Phe mutant of apoA-I to verify the protein sequence.
+The discrepancy in LCAT activity of the mutant proteins in the two studies may reflect differences in the methods used to generate rHDL or other experimental conditions.
+Importantly, Wu et al. (25) found that only 1.8% of Tyr-166 was chlorinated when LCAT activity was inhibited by 50%.
+This result is very similar to our finding that 5% of Tyr-166 was chlorinated even when HDL was exposed to a high concentration of HOCl or H2O2 in the MPO system.
+Thus, we found that chlorination of Tyr-166 could not account quantitatively for the loss of LCAT activity, and Wu et al. reported very similar results.
+Our observations suggest the following model for oxidative regulation of reverse cholesterol transport by Met oxidation.
+Activated macrophages use a membrane-associated NADPH oxidase to produce locally high concentrations of H2O2.
+MPO converts H2O2 to HOCl, which modifies specific Met and Tyr residues in pericellular apoA-I.
+Oxidized apoA-I lacks the ability to activate ABCA1 and LCAT, two key early events in cholesterol efflux from macrophages.
+Thus, oxidation of Met residues may play a critical role in impaired reverse cholesterol transport by apoA-I, promoting foam cell formation and atherogenesis.
+In future studies, it will be of interest to determine whether oxidation also impairs cholesterol efflux by the ABCG1 and scavenger receptor class B1 (SR-B1) pathways, which are also implicated in macrophage cholesterol homeostasis.
+Downloaded from https://www.pnas.org by UNIVERSITY OF NEW BRUNSWICK on November 5, 2026 from IP address 138.119.240.149.
+Experimental Procedures Isolation of HDL3, ApoA-I, MPO, and PilB.
+HDL3 (density 1.125–1.210 g/ml) was isolated from EDTA plasma of fasting adults by sequential ultracentrifugation 1.
+Gordon DJ, Rifkind BM (1989) High-density lipoprotein-the clinical implications of recent studies.
+N Engl J Med 321:1311–1316. 2.
+Glomset JA (1968) The plasma lecithin:Cholesterol acyltransferase reaction.
+J Lipid Res 9:155–167. 3.
+Oram JF, Heinecke JW (2005) ATP-binding cassette transporter A1: A cell cholesterol exporter that protects against cardiovascular disease.
+Physiol Rev 85:1343–1372. 4.
+Jonas A (1991) Lecithin-cholesterol acyltransferase in the metabolism of high-density lipoproteins.
+Biochim Biophys Acta 1084:205–220. 12228  www.pnas.orgcgidoi10.1073pnas.0802025105 Shao et al. (43).
+ApoA-I, MPO (EC 1.11.1.7), and truncated PilB of Neisseria gonorrhoeae were isolated from HDL (43), human neutrophils (44), and Escherichia coli (45), respectively.
+Bacterial Expression of ApoA-I.
+Control and mutated apoA-I were expressed in E. coli (46).
+Individual substitution mutations within the human apoA-I cDNA were introduced by primer-directed PCR mutagenesis or mega-primer PCR.
+All mutations were veriﬁed by dideoxy automated ﬂuorescent sequencing of cDNA and conﬁrmed by MS analysis of the protein. 15N-Labeled apoA-I was prepared by growing bacteria in minimal medium supplemented with [15N]nitrite.
+Preparation of rHDL. rHDL was prepared by sodium deoxycholate dialysis with a molar ratio of 1-palmitoyl-2-oleoyl-sn-glycero-phosphocholine (Avanti Polar Lipids):free cholesterol:apoA-I of 80:4:1 (47).
+After dialysis, rHDL was isolated by discontinuous gradient density ultracentrifugation.
+Then 9.6-nm diameter rHDL particles (47, 48) were isolated by high resolution size-exclusion chromatography.
+Electron microscopy and nondenaturing gel electrophoresis conﬁrmed that rHDL was discoidal and exhibited a single subclass of particles with an average diameter of 9.6 nm (47).
+Oxidation Reactions.
+Reactions were carried out at 37°C for 1 h in 10 mM sodium phosphate buffer (pH 7.4) containing 100 M diethylenetriaminepentaacetic acid (49).
+For the MPO-H2O2-chloride system, the reaction mixture was supplemented with 50 nM MPO and 100 mM NaCl.
+ONOO was synthesized from nitrite and H2O2 (50).
+Concentrations of ONOO, HOCl, and H2O2 were determined spectrophotometrically (302  1,670 M1 cm1, 292  350 M1 cm1, and 240  39.4 M1 cm1, respectively) (50–52).
+Oxidized HDL was incubated with PilB (4:1, HDL:enzyme, wt/wt) for 2 h at 37°C in 25 mM TrisHCl (pH 7.4) containing 15 mM DTT (15).
+LCAT Activity.
+LCAT puriﬁed from human plasma was provided by Dr.
+John Parks (Wake Forest University, NC).
+LCAT activation by HDL3 or rHDL labeled with [1,2-3H (N)]cholesterol was quantiﬁed by monitoring the conversion of free cholesterol to cholesteryl ester as described in ref. 47.
+Liquid Chromatography-Electrospray Ionization-MS.
+HDL was digested with sequencing grade modiﬁed trypsin (Promega) or sequencing grade endoproteinase Glu-C (Roche Applied Science) (14, 53, 54).
+MS and MS/MS analyses were performed in the positive ion mode (mass range 200–2,000 Da) with a Thermo-Finnigan LCQ Deca XP Plus instrument (14, 53, 54).
+Quantifying ApoA-I Oxidation.
+Peptide ion currents and two complementary MS methods were used to quantify oxidation of apoA-I.
+First, the loss of precursor peptides was quantiﬁed by isotope dilution, by using 15N-labeled apoA-I as an internal standard added before digestion (55).
+The loss of precursor peptide was calculated from the ratio of peak area of precursor peptide of apoA-I from HDL to the corresponding 15N-labeled peptide of control 15N-labeled apoA-I.
+Second, product yield of oxidized peptides was determined with reconstructed ion chromatograms of product and precursor peptides, calculated as: product yield (%)  [(product ion peak area)/ (precursor ion peak area  product ion peak area)]  100.
+This method assumes that all precursor peptide is converted into known oxidation products, and that the MS response characteristics of the product ions are similar to those of the precursor ion (54).
+Statistical Analysis.
+Results are reported as means and standard deviations.
+Student’s two-tailed, unpaired t test was used for statistical analyses, and P  0.05 was considered signiﬁcant.
+ACKNOWLEDGMENTS.
+We thank Dr.
+John Parks for providing LCAT.
+Mass spectrometry experiments were performed in the Mass Spectrometry Resource, Department of Medicine, University of Washington.
+This research was supported by Tobacco-Related Disease Research Program of California Grants 16FT-0054 and 16RT-0163, National Institutes of Health Grants HL086798, HL77268, P30ES07083, PO1HL030086, and K99HL091055, and Diabetes Education and Research Center Grant P30DK017047, University of Washington.
+B.S. is the recipient of a Fellowship Award from Philip Morris External Research Program. 5.
+Matsuura F, Wang N, Chen W, Jiang XC, Tall AR (2006) HDL from CETP-deﬁcient subjects shows enhanced ability to promote cholesterol efﬂux from macrophages in an apoE- and ABCG1-dependent pathway.
+J Clin Invest 116:1435–1442. 6.
+Curtiss LK, Valenta DT, Hime NJ, Rye KA (2006) What is so special about apolipoprotein AI in reverse cholesterol transport?
+Arterioscler Thromb Vasc Biol 26:12–19. 7.
+Barter PJ, et al. (2004) Antiinﬂammatory properties of HDL.
+Circ Res 95:764–772. 8.
+Rader DJ (2007) Illuminating HDL-is it still a viable therapeutic target?
+N Engl J Med 357:2180–2183. 9.
+Daugherty A, Dunn JL, Rateri DL, Heinecke JW (1994) Myeloperoxidase, a catalyst for lipoprotein oxidation, is expressed in human atherosclerotic lesions.
+J Clin Invest 94:437–444. 10.
+Hazen SL, Hsu FF, Mueller DM, Crowley JR, Heinecke JW (1996) Human neutrophils employ chlorine gas as an oxidant during phagocytosis.
+J Clin Invest 98:1283– 1289. 11.
+Hurst JK, Barrette WC, Jr.
+(1989) Leukocytic oxygen activation and microbicidal oxidative toxins.
+Crit Rev Biochem Mol Biol 24:271–328. 12.
+Gaut JP, et al. (2001) Neutrophils employ the myeloperoxidase system to generate antimicrobial brominating and chlorinating oxidants during sepsis.
+Proc Natl Acad Sci USA 98:11961–11966. 13.
+Bergt C, et al. (2004) The myeloperoxidase product hypochlorous acid oxidizes HDL in the human artery wall and impairs ABCA1-dependent cholesterol transport.
+Proc Natl Acad Sci USA 101:13032–13037. 14.
+Shao B, et al. (2005) Tyrosine 192 in apolipoprotein A-I is the major site of nitration and chlorination by myeloperoxidase, but only chlorination markedly impairs ABCA1dependent cholesterol transport.
+J Biol Chem 280:5983–5993. 15.
+Shao B, et al. (2006) Myeloperoxidase impairs ABCA1-dependent cholesterol efﬂux through methionine oxidation and site-speciﬁc tyrosine chlorination of apolipoprotein A-I.
+J Biol Chem 281:9001–9004. 16.
+Pennathur S, et al. (2004) Human atherosclerotic intima and blood of patients with established coronary artery disease contain high density lipoprotein damaged by reactive nitrogen species.
+J Biol Chem 279:42977–42983. 17.
+Zheng L, et al. (2004) Apolipoprotein A-I is a selective target for myeloperoxidasecatalyzed oxidation and functional impairment in subjects with cardiovascular disease.
+J Clin Invest 114:529–541. 18.
+Levine RL, Mosoni L, Berlett BS, Stadtman ER (1996) Methionine residues as endogenous antioxidants in proteins.
+Proc Natl Acad Sci USA 93:15036–15040. 19.
+Chao CC, Ma YS, Stadtman ER (1997) Modiﬁcation of protein surface hydrophobicity and methionine oxidation by oxidative systems.
+Proc Natl Acad Sci USA 94:2969–2974. 20.
+Pankhurst G, et al. (2003) Characterization of speciﬁcally oxidized apolipoproteins in mildly oxidized high density lipoprotein.
+J Lipid Res 44:349–355. 21.
+Anantharamaiah GM, et al. (1988) Effect of oxidation on the properties of apolipoproteins A-I and A-II.
+J Lipid Res 29:309–318. 22.
+Bielicki JK, Forte TM (1999) Evidence that lipid hydroperoxides inhibit plasma lecithin- :Cholesterol acyltransferase activity.
+J Lipid Res 40:948–954. 23.
+Wang K, Subbaiah PV (2000) Importance of the free sulfhydryl groups of lecithincholesterol acyltransferase for its sensitivity to oxidative inactivation.
+Biochim Biophys Acta 1488:268–277. 24.
+McCall MR, Carr AC, Forte TM, Frei B (2001) LDL modiﬁed by hypochlorous acid is a potent inhibitor of lecithin-cholesterol acyltransferase activity.
+Arterioscler Thromb Vasc Biol 21:1040–1045. 25.
+Wu Z, et al. (2007) The reﬁned structure of nascent HDL reveals a key functional domain for particle maturation and dysfunction.
+Nat Struct Mol Biol 14:861–868. 26.
+Brock JW, et al. (2008) Increased methionine sulfoxide content of apoA-I in type 1 diabetes.
+J Lipid Res 49:847–855. 27.
+Sorci-ThomasMG,ThomasMJ(2002)TheeffectsofalteredapolipoproteinA-Istructure on plasma HDL concentration.
+Trends Cardiovasc Med 12:121–128. 28.
+Pattison DI, Davies MJ (2001) Absolute rate constants for the reaction of hypochlorous acid with protein side chains and peptide bonds.
+Chem Res Toxicol 14:1453–1464. 29.
+Winterbourn CC, Metodiewa D (1999) Reactivity of biologically important thiol compounds with superoxide and hydrogen peroxide.
+Free Radic Biol Med 27:322–328. 30.
+Bergt C, et al. (2004) Lysine residues direct the chlorination of tyrosines in YXXK motifs of apolipoprotein A-I when hypochlorous acid oxidizes HDL.
+J Biol Chem 279:7856– 7866. 31.
+Finley EL, Dillon J, Crouch RK, Schey KL (1998) Identiﬁcation of tryptophan oxidation products in bovine alpha-crystallin.
+Protein Sci 7:2391–2397. 32.
+Lineweaver H, Burk D (1934) The determination of enzyme dissociation constants.
+J Am Chem Soc 56:658–666. 33.
+Davidson WS, Thompson TB (2007) The structure of apolipoprotein A-I in high density lipoproteins.
+J Biol Chem 282:22249–22253.
+Downloaded from https://www.pnas.org by UNIVERSITY OF NEW BRUNSWICK on November 5, 2026 from IP address 138.119.240.149.
+Shao et al. PNAS  August 26, 2008  vol. 105  no. 34  12229 34.
+Thomas MJ, Bhat S, Sorci-Thomas MG (2006) The use of chemical cross-linking and mass spectrometry to elucidate the tertiary conformation of lipid-bound apolipoprotein A-I.
+Curr Opin Lipidol 17:214–220. 35.
+Kontush A, Chapman MJ (2006) Functionally defective high-density lipoprotein: A new therapeutic target at the crossroads of dyslipidemia, inﬂammation, and atherosclerosis.
+Pharmacol Rev 58:342–374. 36.
+Weissbach H, et al. (2002) Peptide methionine sulfoxide reductase: Structure, mechanism of action, and biological function.
+Arch Biochem Biophys 397:172–178. 37.
+Garner B, Waldeck AR, Witting PK, Rye KA, Stocker R (1998) Oxidation of high density lipoproteins.
+Evidence for direct reduction of lipid hydroperoxides by methionine residues of apolipoproteins AI and AII.
+J Biol Chem 273:6088–6095. 38.
+Panzenbock U, Kritharides L, Raftery M, Rye KA, Stocker R (2000) Oxidation of methionine residues to methionine sulfoxides does not decrease potential antiatherogenic properties of apolipoprotein A-I.
+J Biol Chem 275:19536–19544. 39.
+Segrest JP, et al. (1992) The amphipathic helix in the exchangeable apolipoproteins: A review of secondary structure and function.
+J Lipid Res 33:141–166. 40.
+Martin DD, Budamagunta MS, Ryan RO, Voss JC, Oda MN (2006) Apolipoprotein A-I assumes a ‘‘looped belt’’ conformation on reconstituted high density lipoprotein.
+J Biol Chem 281:20418–20426. 41.
+Mehta R, Gantz DL, Gursky O (2003) Human plasma high-density lipoproteins are stabilized by kinetic factors.
+J Mol Biol 328:183–192. 42.
+Bergt C, et al. (2000) Reagent or myeloperoxidase-generated hypochlorite affects discrete regions in lipid-free and lipid-associated human apolipoprotein A-I.
+Biochem J 346 Pt 2:345–354. 43.
+Mendez AJ, Oram JF, Bierman EL (1991) Protein kinase C as a mediator of high density lipoprotein receptor-dependent efﬂux of intracellular cholesterol.
+J Biol Chem 266:10104–10111. 44.
+Heinecke JW, Li W, Daehnke HLD, Goldstein JA (1993) Dityrosine, a speciﬁc marker of oxidation, is synthesized by the myeloperoxidase-hydrogen peroxide system of human neutrophils and macrophages.
+J Biol Chem 268:4069–4077. 45.
+Lowther WT, Brot N, Weissbach H, Honek JF, Matthews BW (2000) Thiol-disulﬁde exchange is involved in the catalytic mechanism of peptide methionine sulfoxide reductase.
+Proc Natl Acad Sci USA 97:6463–6468. 46.
+Ryan RO, Forte TM, Oda MN (2003) Optimized bacterial expression of human apolipoprotein A-I.
+Protein Expr Purif 27:98–103. 47.
+Cavigiolio G, et al. (2008) The interplay between size, morphology, stability, and functionality of high-density lipoprotein subclasses.
+Biochemistry 47:4770–4779. 48.
+Maiorano JN, Jandacek RJ, Horace EM, Davidson WS (2004) Identiﬁcation and structural ramiﬁcations of a hinge domain in apolipoprotein A-I discoidal high-density lipoproteins of different size.
+Biochemistry 43:11717–11726. 49.
+Heinecke JW, Baker L, Rosen H, Chait A (1986) Superoxide-mediated modiﬁcation of low density lipoprotein by arterial smooth muscle cells.
+J Clin Invest 77:757–761. 50.
+Beckman JS, Chen J, Ischiropoulos H, Crow JP (1994) Oxidative chemistry of peroxynitrite.
+Methods Enzymol 233:229–240. 51.
+Morris JC (1966) Acid ionization constant of HOCl from 5 to 35 degrees.
+J Phys Chem 70:3798–3805. 52.
+Nelson DP, Kiesow LA (1972) Enthalpy of decomposition of hydrogen peroxide by catalase at 25 degrees C (with molar extinction coefﬁcients of H2O2 solutions in the UV).
+Anal Biochem 49:474–478. 53.
+Shao B, et al. (2005) Acrolein impairs ATP binding cassette transporter A1-dependent cholesterol export from cells through site-speciﬁc modiﬁcation of apolipoprotein A-I.
+J Biol Chem 280:36386–36396. 54.
+Shao B, Heinecke JW (2008) Using tandem mass spectrometry to quantify site-speciﬁc chlorination and nitration of proteins: Model system studies with high-density lipoprotein oxidized by myeloperoxidase.
+Methods Enzymol 440:33–63. 55.
+Heinecke JW, et al. (1999) Detecting oxidative modiﬁcation of biomolecules with isotope dilution mass spectrometry: Sensitive and quantitative assays for oxidized amino acids in proteins and tissues.
+Methods Enzymol 300:124–144.
+BIOCHEMISTRY

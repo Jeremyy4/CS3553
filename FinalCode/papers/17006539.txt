@@ -1,0 +1,261 @@
+The EMBO Journal (2006) 25, 4707–4716 | & 2006 European Molecular Biology Organization| All Rights Reserved 0261-4189/06 www.embojournal.org Tissue kallikrein stimulates Ca2 þ reabsorption via PKC-dependent plasma membrane accumulation of TRPV5 Dimitra Gkika1,3, Catalin N Topala1,3, Qing Chang1, Nicolas Picard2, Ste´phanie The´bault1, Pascal Houillier2, Joost GJ Hoenderop1 and Rene´ JM Bindels1,* 1Department of Physiology, Nijmegen Centre for Molecular Life Sciences, Radboud University Nijmegen Medical Centre, Nijmegen, The Netherlands and 2INSERM, Unite´ 652 Institut Fe´de´ratif de Recherche 58 and Rene´ Descartes University Paris, Paris, France The transient receptor potential vanilloid 5 (TRPV5) channel determines urinary Ca2 þ excretion, and is therefore critical for Ca2 þ homeostasis.
+Interestingly, mice lacking the serine protease tissue kallikrein (TK) exhibit robust hypercalciuria comparable to the Ca2 þ leak in TRPV5 knockout mice.
+Here, we delineated the molecular mechanism through which TK stimulates Ca2 þ reabsorption.
+Using TRPV5-expressing primary cultures of renal Ca2 þ-transporting epithelial cells, we showed that TK activates Ca2 þ reabsorption.
+The stimulatory effect of TK was mimicked by bradykinin (BK) and could be reversed by application of JE049, a BK receptor type 2 antagonist.
+A cell permeable analog of DAG increased TRPV5 activity within 30 min via protein kinase C activation of the channel since mutation of TRPV5 at the putative PKC phosphorylation sites S299 and S654 prevented the stimulatory effect of TK.
+Cell surface labeling revealed that TK enhances the amount of wild-type TRPV5 channels, but not of the TRPV5 S299A and S654A mutants, at the plasma membrane by delaying its retrieval.
+In conclusion, TK stimulates Ca2 þ reabsorption via the BK-activated PLC/ DAG/PKC pathway and the subsequent stabilization of the TRPV5 channel at the plasma membrane.
+The EMBO Journal (2006) 25, 4707–4716. doi:10.1038/ sj.emboj.7601357; Published online 28 September 2006 Subject Categories: membranes & transport; signal transduction Keywords: Ca2 þ homeostasis; kidney; G-coupled receptor; plasma membrane stabilization; partner protein Introduction The overall Ca2 þ balance is regulated by a homeostatic mechanism tightly controlling the concerted actions of intestinal Ca2 þ absorption, exchange of Ca2 þ from bone mice.
+To this end, the relation between TK expression and hypercalciuria was investigated in vivo using TK/ and TRPV5/ mice.
+Subsequently, the effect of TK on transcellular Ca2 þ transport was examined in primary cultures of renal CNT/cortical collecting duct (CCD) cells.
+Finally, the signaling pathway through which TK acts on Ca2 þ reabsorption and its effect on TRPV5 surface expression were delineated in TRPV5-expressing cells.
+Received: 5 May 2006; accepted: 28 August 2006; published online: 28 September 2006 *Corresponding author.
+Department of Physiology, Radboud University Nijmegen Medical Centre, PO Box 9101, Nijmegen 6500 HB, The Netherlands.
+Tel.: þ 31 24 3614211; Fax: þ 31 24 3616413; E-mail: r.bindels@ncmls.ru.nl 3These authors contributed equally to this work &2006 European Molecular Biology Organization The EMBO Journal VOL 25 | NO 20 | 2006 EMBO THE EMBO THE EMBO JOURNAL JOURNAL and renal Ca2 þ reabsorption.
+In kidney, Ca2 þ can cross the epithelial cells and reach the blood compartment via two pathways: passive (paracellular) and active (transcellular) Ca2 þ reabsorption.
+Active Ca2 þ reabsorption takes place in the distal convoluted (DCT) and the connecting (CNT) tubules (Hoenderop et al, 2005).
+Although it accounts only for B15% of total renal Ca2 þ reabsorption, it is generally considered the site for ﬁne-tuning of urinary Ca2 þ excretion.
+Furthermore, active Ca2 þ reabsorption is the primary target for regulation by calciotropic hormones, including 1,25-dihydroxyvitamin D3 and parathyroid hormone (PTH), enabling the organism to regulate Ca2 þ reabsorption to the body’s demand.
+The transient receptor potential vanilloid 5 (TRPV5) channel is expressed along the apical membrane of DCT and CNT and represents the rate-limiting step in renal transcellular Ca2 þ reabsorption (Hoenderop et al, 2005).
+Inactivation of TRPV5 in mice (TRPV5/) abolishes active Ca2 þ reabsorption in kidney resulting in severe hypercalciuria (Hoenderop et al, 2003).
+To compensate this renal Ca2 þ leak, TRPV5/ mice exhibit intestinal Ca2 þ hyperabsorption.
+In addition, the bone structure of these mice is signiﬁcantly disturbed as illustrated by a reduced trabecular and cortical bone thickness (Hoenderop et al, 2003).
+Hence, these data demonstrate the key function of TRPV5 in active Ca2 þ reabsorption and its essential role in the body Ca2 þ homeostasis.
+Interestingly, hypercalciuria was recently observed in tissue kallikrein-deﬁcient (TK/) mice (Picard et al, 2005).
+TK is a serine protease produced in CNT (Figueroa et al, 1988), where it co-localizes with TRPV5 (Hoenderop et al, 2003).
+Proteolytic enzymes such as TK are synthesized as inactive precursors or zymogens, to prevent protein degradation and to enable spatial and temporal regulation of enzymatic activity.
+The precursor of TK is converted to the mature active form before entering the luminal tubular compartment.
+Trypsin, plasma kallikrein, plasmin and thermolysin can cleave in vitro the TK precursor, but the endogenous activator is still unknown (Margolius, 1995).
+Once activated, TK is excreted and can process low molecular weight kininogen to release kinin, which acts through kinin receptors such as the bradykinin (BK) 2 receptor (B2R) (Bhoola et al, 1992).
+Remarkably, recent studies show that TK can directly activate the B2R independently of BK release (Hecquet et al, 2000).
+However, the molecular events that link TK to Ca2 þ balance are at present unknown.
+The aim of this study was, therefore, to elucidate the molecular mechanism of hypercalciuria observed in TK/ 4707 Tissue kallikrein stimulates TRPV5 activity D Gkika et al Results TK expression levels inversely correlates with urinary Ca2 þ excretion The relation between urinary TK expression and urinary Ca2 þ excretion was investigated by using wild-type (WT) (TK þ / þ) and TK/ mice fed a 0. 3% w/w (normal) and 3% w/w (high) Na þ diet.
+Urinary Ca2 þ excretion was signiﬁcantly increased in TK þ / þ mice on high Na þ diet compared to mice on normal diet (Po0.05, n ¼ 12 mice) (Figure 1A).
+Conversely, Ca2 þ excretion in TK/ mice on normal Na þ diet was signiﬁcantly higher (140713%) than in TK þ / þ mice (Po0.05, n ¼ 12 mice), but remained constant on a high Na þ diet (P40.2, n ¼ 12 mice) (Figure 1A).
+On the high Na þ diet, there was no signiﬁcant difference in urinary Ca2 þ excretion between TK þ / þ and TK/ mice.
+Body weight, food intake, urinary creatinine as well as plasma values of Ca2 þ, creatinine and protein concentrations did not differ between mice genotypes on either diet (Table I).
+TK is upregulated in TRPV5/ mice The amount of TK excreted in the urine was determined by trichloroacetic acid (TCA) protein precipitation of 24 h urine collected from WT (TRPV5 þ / þ) and TRPV5/ mice fed either a 0.02% w/w (low) or a 2% w/w (high) Ca2 þ diet.
+Immunoblot analysis of the TCA precipitate showed the A B 2.5 * * 2 Ca2+ diet * UCa2+/UCr (mmol/mmol) TRPV5+/+ TRPV5–/– w/w 1.5 0.02% 1 0.5 TK 2% 0 0.3% 3% Na+diet w/w Figure 1 TK expression in relation to Ca2 þ excretion.
+(A) Twenty-four hours Ca2 þ excretion normalized for creatinine excretion (UCa2 þ/UCr) in WT (TK þ / þ, closed bars) and knockout (TK/, open bars) mice fed a 0.3% w/w or 3% w/w Na þ diet.
+Data are expressed as means7s.e.m.
+(n ¼ 12 mice). *Po0.05 versus TK þ / þ mice on 0.3% w/w diet.
+(B) Immunoblotting of urinary TK in WT (TRPV5 þ / þ) and knockout (TRPV5/) mice fed a 0.02% or a 2% w/w Ca2 þ diet.
+Each lane represents the protein TCA-precipitate of 24 h urine from one individual mouse.
+(C) The intensity of the immunopositive bands was quantiﬁed by densitometry and TK expression was depicted as a percent ratio to TRPV5 þ / þ mice (closed bars) fed with 0.02% w/w Ca2 þ diet.
+Data are expressed as means7s.e.m.
+(n ¼ 4 mice). *Po0.05 versus TRPV5 þ / þ mice on the same diet.
+Table I Phenotypic characterization of TK+/+ and TK/ mice on 0.3% w/w and 3% w/w Na+ diets 0.3% w/w Na+ 3% w/w Na+ TK+/+ TK/ TK+/+ TK/ Weight (g) 23.871.0 24.570.8 24.671.0 23.870.4 Food intake (g/24 h) 2.6870.64 2.0970.5 1.9170.32 2.1870.34 Plasma values Total Ca2+ (mM) 2.0570.06 1.9670.07 2.0170.08 2.0770.08 Creatinine (mM) 10.571.0 9.370.9 9.572.1 9.072.2 Protein (g/l) 46.370.9 44.970.9 49.371.0 44.871.0 Urine values Volume (ml/24 h) 1.4770.20 1.3670.26 3.4770.89* 2.1870.34 Creatinine excretion (mmol/24 h) 4.9470.42 4.5670.37 4.7970.39 4.7170.38 UNa+/UCr (mmol/mmol) 39.672.5 33.972.4 292.5738.3* 223.2723.8* *Po0.05 versus same genotype on 0.3% w/w Na+ (n ¼ 12 mice).
+The EMBO Journal VOL 25 | NO 20 | 2006 &2006 European Molecular Biology Organization 4708 speciﬁc TK band migrating at B40 kDa (Figure 1B).
+Semiquantitative densitometry of the TK corresponding protein band demonstrated that urinary TK excretion increased in TRPV5/ mice compared to TRPV5 þ / þ littermates on low Ca2 þ diet, whereas the high Ca2 þ diet did not affect TK excretion between TRPV5/ and TRPV5 þ / þ genotypes (Figure 1C).
+TK stimulates Ca2 þ transport in renal primary cell cultures The effect of TK on transcellular Ca2 þ transport was evaluated in primary cultures of renal CNT/CCD cells.
+Application of 100 nM TK to the apical side of the monolayer signiﬁcantly stimulated Ca2 þ transport compared to nontreated monolayers, while no effect was observed when TK was added to the basolateral side only (Figure 2A).
+Importantly, apical addition of TRPV5 channel blocker ruthenium red (10 mM) completely inhibited baseline transepithelial Ca2 þ transport and abolished the stimulatory effect of TK (Figure 2A).
+TK action was mimicked by apical addition of 100 nM trypsin, which like TK displays serine protease activity (Figure 2B), as well as 1 mM BK (Figure 2C).
+Interestingly, the stimulatory effect on Ca2 þ reabsorption of both BK and TK was inhibited by apical application of 1 mM JE049, a B2R antagonist (Figure 2C).
+Basolateral treatment of trypsin, BK C 250 TK protein expression (%OD) * 200 150 TK 100 50 0 0.02% 2% Ca2+ diet w/w * * * 150 A B C 150 Ca2+ transport (% of CTRL) Ca2+ transport (% of CTRL) 100 100 50 50 * # 0 0 CTRL TK basolateral TK both CTRL-RR TK apical-RR CTRL TK apical Figure 2 Stimulatory effect of TK on active Ca2 þ reabsorption.
+(A) Monolayers of rabbit primary cultures of CNT/CCD cells were incubated with 100 nM TK for 90 min at the apical, basolateral or both sides.
+In one condition, cell monolayers were incubated for 90 min in the presence of the TRPV5 blocker ruthenium red (RR, 10 mM, apical side) in the presence or absence of TK (100 nM, apical side).
+Vehicle-treated cells were used as control (CTRL) and net apical to basolateral Ca2 þ transport was measured.
+Data are expressed as means7s.e.m.
+(n ¼ 6 wells). *Po0.05 versus CTRL, #Po0.05 versus TK-treated.
+(B) Primary cells were treated apically with 100 nM trypsin or 100 nM TK.
+(C) 1 mM BK and 100 nM TK were applied at the apical side of the monolayers in the presence (open bars) or absence (closed bars) of 1 mM JE049, a B2R antagonist.
+In all experiments, vehicle-treated cells were used as control (CTRL) and net apical to basolateral Ca2 þ transport was measured.
+Data are expressed as means7s.e.m.
+(n ¼ 4 wells). *Po0.05 versus CTRL. or JE049 did not affect transcellular Ca2 þ transport across the monolayer (data not shown).
+TK enhances TRPV5 channel activity The stimulatory effect of TK on Ca2 þ transport was further examined in TRPV5-transfected human embryonic kidney (HEK) 293 cells.
+Incubation of these cells with TK concentrations ranging from 0.05 to 5000 nM enhanced 45Ca2 þ inﬂux in a dose-dependent manner with a maximal stimulation at 500 nM and an EC50 of 6.0070.04 nM (Figure 3A), whereas no effect was observed in mock-transfected cells (data not shown).
+Further, TK action on TRPV5 channel activity was investigated by the whole-cell patch-clamp technique in TRPV5-expressing HEK293 cells.
+Preincubation with 100 nM TK increased the inward Ca2 þ current in response to the step protocol, but the Ca2 þ-dependent inactivation of the TRPV5 currents remained unchanged (Figure 3B).
+The current–voltage (I–V) relation of the currents in response to a voltage ramp did not alter after preincubation with 100 nM TK (Figure 3C), but the inward Ca2 þ current at 80 mV increased by 167714% compared to non-treated control (CTRL) cells (Po0.05, n ¼ 15 cells) as depicted in Figure 3D.
+Likewise, in divalent free (DVF) solution, a signiﬁcant increase of 149717% in Na þ inward currents at 80 mV (Po0.05, n ¼ 15 cells) was observed, while the I–V relation remained unchanged (Figure 3E and F).
+TK increases TRPV5-mediated currents via the B2R Since BK mimicked the TK action on Ca2 þ transport in primary cultures of CNT/CCD cells, the effect of BK on TRPV5-expressing HEK293 cells was further studied.
+First, the expression of the B2R in HEK293 cells was conﬁrmed by immunoblot analysis.
+B2R-transfected HEK293 cells were used as a positive control.
+In both mock and B2R-transfected HEK293 cells, the receptor was detected as a single immunopositive band of B69 kDa (Figure 4A), conﬁrming the presence of the endogenous B2R in this cell line.
+Subsequently, &2006 European Molecular Biology Organization The EMBO Journal VOL 25 | NO 20 | 2006 4709 Tissue kallikrein stimulates TRPV5 activity D Gkika et al * 150 * * Ca2+ transport (% of CTRL) 100 50 0 CTRL TK BK Trypsin TK TRPV5-transfected HEK293 cells were incubated for 1 h with 1 mM BK and functionally characterized by patch-clamp measurements in comparison to non-treated (CTRL) cells.
+Interestingly, BK treatment resulted in a signiﬁcant increase of in both Ca2 þ (Figure 4D) and Na þ (Figure 4F) currents (Po0.05, n ¼ 12 cells) compared to CTRL cells, without affecting the Ca2 þ-dependent inactivation (Figure 4B) or the I–V relation of the currents (Figure 4C and E).
+Because the different treatments of TRPV5-expressing HEK293 cells affected both Ca2 þ and Na þ current amplitudes leaving unaffected the other current properties, only the Ca2 þ currents were depicted to demonstrate the effect of particular compounds.
+Incubation of TRPV5-transfected cells with 1 mM JE049 reversed the stimulatory effect of TK on TRPV5mediated currents.
+The Ca2 þ-dependent inactivation of Ca2 þ currents remained unchanged for cells treated with TK or TK and JE049 (Figure 4G).
+Ca2 þ current amplitudes measured from the step protocol were signiﬁcantly lower, 285750 pA/pF, for the JE049-treated cells (Po0.05, n ¼ 11 cells) compared to TK-treated cells (Figure 4H).
+TK stimulates TRPV5-mediated currents via the PLC-dependent PKC pathway To elucidate in detail the mechanism through which TK enhances TRPV5 activity, the following strategies were followed.
+First, pretreatment with 10 mM of the PLC inhibitor U73122 for 10 min abolished the TK stimulatory effect on TRPV5-mediated Ca2 þ currents, whereas 10 mM of its inactive analog U73343 had no effect (Po0.05, n ¼ 10 cells) (Figure 5A).
+Then, TRPV5-transfected cells were incubated for 1 h with 10 mM 1-oleoyl-acetyl-sn-glycerol (OAG), a synthetic DAG analog.
+OAG mimicked the stimulatory effect of TK on TRPV5-mediated Ca2 þ currents (Po0.05, n ¼ 10 cells) (Figure 5B).
+The stimulatory effect of OAG was observed within 30 min after addition (Figure 5C).
+Next, the effect of TK on the sextuple PKC phosphorylation-deﬁcient mutant was tested.
+In HEK293 cells expressing this mutant, the Tissue kallikrein stimulates TRPV5 activity D Gkika et al B A Time (s) 45Ca2+ influx (pmol/10 min/million cells) 0 100 4 3 2 1 150 I (pA/pF) –500 –400 –300 –200 –100 100 0.5 50 5000 TK (nM) 500 C D * V (mV) 400 0 –600 –500 –400 –300 –200 –100 –100 –50 50 100 I (pA/pF) I (pA/pF) I (pA/pF) 300 200 100 CTRL TK 900 F E * V (mV) –100 –50 50 100 600 I (pA/pF) –300 –600 300 0 –900 CTRL TK Figure 3 Effect of TK on TRPV5-transfected HEK293 cells.
+(A) HEK293 cells were transfected with TRPV5 and treated for 1 h with TK in concentrations ranging from 0.05 to 5000 nM and ﬁnally 45Ca2 þ uptake was measured.
+Values are expressed as means7s.e.m.
+(n ¼ 6 wells).
+(B) Averaged Ca2 þ currents measured with 10 mM Ca2 þ in the extracellular solution during a 3-s step to 100 mV from a holding potential of þ 70 mV in TRPV5-transfected HEK293 cells treated (dotted trace) or non-treated (solid trace) with 100 nM TK.
+(C) I–V relations measured from 450 ms voltage ramps in 10 mM Ca2 þ-containing extracellular solution from non-treated CTRL (solid trace) or TK treated (dotted trace) TRPV5-expressing HEK293 cells.
+(D) Average density of the Ca2 þ current measured as in (C) was 400756 pA/pF (n ¼ 15 cells) for TK treated cells compared to 240733 pA/pF (n ¼ 15 cells) for CTRL cells.
+(E) I–V relations measured from 450 ms voltage ramps in nominally DVF solution in TRPV5-transfected HEK293 cells treated (dotted trace) or non-treated (solid trace) with TK.
+(F) Average Na þ current density at 80 mV in nominally DVF solution were 745785 pA/pF (n ¼ 15 cells) for TK treated cells compared to 500755 pA/pF for CTRL cells (n ¼ 15 cells). *Po0.05 versus CTRL. stimulatory effect of TK was abolished (Figure 5D).
+Subsequently, the PKC phosphorylation sites were individually mutated into an alanine residue.
+TK increased Ca2 þ currents of all single PKC mutants, except of S299A and S654A (Po0.05, n ¼ 12 cells) (Figure 5E).
+Furthermore, to determine which PKC isoforms are involved in this process, cells were incubated for 24 h with 1 mM of phorbol ester (phorbol 12-myristate 13-acetate (PMA)) to downregulate the PMA-sensitive PKC isoforms expressed in HEK293 cells as previously described (Camden et al, 2005).
+Then, these PMA-pretreated cells were treated as aforementioned with The EMBO Journal VOL 25 | NO 20 | 2006 &2006 European Molecular Biology Organization 4710 B A Time (s) 100 4 3 2 1 mock B2R 0 kDa –100 I (pA/pF) 75 –200 50 –300 –400 D * C V (mV) 400 –100 –100 –50 50 100 300 I (pA/pF) I (pA/pF) I (pA/pF) –200 200 I (pA/pF) I (pA/pF) –300 100 –400 0 CTRL BK –500 750 E F * V (mV) 500 –100 –50 50 100 –250 250 –500 0 CTRL CTRL BK –750 G H 600 * Time (s) 0 100 4 3 2 1 400 # –500 –400 –300 –200 –100 I (pA/pF) 200 TK 0 TK+JE049 Figure 4 TK stimulation of TRPV5 activity is mediated by B2R.
+(A) B2R transfected and mock cells were lysed and calibrated for equally protein loading on gel.
+Immunoblot analysis of the samples shows the B2R expression.
+(B) Inward Ca2 þ currents in TRPV5transfected HEK293 cells treated (dotted trace) or non-treated (solid trace) with 1 mM BK for 1 h measured with the step protocol as in Figure 3B.
+(C) I–V relations measured from 450 ms voltage ramps in 10 mM Ca2 þ-containing extracellular solution from non-treated CTRL (solid trace) or BK treated (dotted trace) TRPV5-expressing HEK293 cells.
+(D) Amplitude of Ca2 þ current for BK treated cells was 363745 pA/pF and for control cells 240730 pA/pF (n ¼ 12 cells for each condition).
+(E) I–V relations measured from voltage ramps in nominally DVF extracellular solution from non-treated CTRL (solid trace) and BK (dotted trace) treated TRPV5-expressing HEK293 cells.
+(F) Average Na þ current for cells treated with BK was 615749 pA/pF and for CTRL cells 460746 pA/pF.
+(G) Inward Ca2 þ currents measured with 10 mM Ca2 þ in the extracellular solution during the voltage step to 100 mV of control non-treated cells (solid trace), cells treated with TK (dotted trace), and cells treated with both TK and 1 mM of the B2R antagonist JE049 (dashed trace).
+Inactivation of currents remained unchanged.
+(H) Average peak Ca2 þ current of cells treated with TK and JE049 was 285745 pA/pF and for CTRL cells 300750 pA/pF compared to 500755 pA/pF measured from TK treated cells. *Po0.05 versus CTRL.#Po0.05 versus TK treated cells.
+A B 500 * * * 400 400 300 I (pA/pF) I (pA/pF) I (pA/pF) I (pA/pF) I (pA/pF) 300 # 200 200 100 100 0 0 CTRL OAG CTRL TK TK+U73122 TK+U73343 * D C 150 450 400 * 100 350 300 50 250 200 0 CTRL TK 0 15 30 60 Time (min) * E F 300 * * * Ca2+currents (% of CTRL) * * 800 250 200 600 150 400 100 200 50 0 0 NT PMA CTRL S144A S299A S316A S654A S664A S699A Figure 5 TK action is mediated by the DAG/PKC-dependent PLC signaling pathway.
+TRPV5 expressing cells were incubated for 1 h with 100 nM TK and subsequently treated as described below.
+(A) Ten minutes incubation with 10 mM of the PLC inhibitor U73122 reverted the average Ca2 þ currents amplitude of the TK treated cells to values similar to CTRL cells, contrary to its inactive form U73343, which let the TK effect unaltered (n ¼ 10 cells).
+(B) Ca2 þ current amplitude of cells pretreated for 1 h with 10 mM OAG was 355730 pA/pF and for CTRL cells was 191725 pA/pF.
+(C) Time course of TRPV5 current stimulation by OAG.
+Points represent Ca2 þ peak current measured at 100 mV using the step protocol from cells pretreated with 10 mM OAG for 15, 30 and 60 min or non-treated cells. *Po0.05 versus non-treated cells at 0 min.
+(D) Average Ca2 þ currents for cells expressing TRPV5 mutated for all its six PKC phosphorylation sites were 123736 pA/pF and TK treated cells were 113725 pA/pF (n ¼ 10 cells for each condition).
+(E) Point mutation of the PKC phosphorylation sites S299 and S654 did not affect Ca2 þ currents in comparison with the other four PKC mutants upon TK treatment.
+Data are expressed as percentage of Ca2 þ currents measured of cells expressing PKC-TRPV5 point mutants treated with 100 nM TK normalized to non-treated CTRL cells (n ¼ 12 cells for each mutant).
+(F) At 24-h incubation with 1 mM PMA was used to downregulate the PMA-sensitive PKC isoforms in TRPV5-transfected cells.
+In both cases, non-treated (NT), or 24 h incubation with PMA, TK (black bars) was still able to signiﬁcantly increase TRPV5-mediated Ca2 þ currents compared to control cells (white bars) (n ¼ 14 cells for each condition). *Po0.05 versus CTRL cells. #Po0.05 versus TK treated cells. &2006 European Molecular Biology Organization The EMBO Journal VOL 25 | NO 20 | 2006 4711 Tissue kallikrein stimulates TRPV5 activity D Gkika et al 100 nM TK for 1 h.
+TK was still able to signiﬁcantly increase (164714% of control, Po0.05, n ¼ 14 cells) the TRPV5mediated Ca2 þ currents (Figure 5F).
+Vehicle-incubated (NT) cells were used as control for the effect of PMA on TRPV5 currents and PMA incubation left TRPV5-mediated currents unaffected.
+Subsequently, the possible involvement of other G-protein coupled receptors in addition to the B2R was investigated.
+To this end, purinergic receptors were activated by the addition of extracellullar ATP (1 mM for 1 h) to TRPV5-expressing HEK293 cells.
+Indeed, as shown in the Figure 6, ATP treatment enhanced the inward Ca2 þ currents in these cells, while leaving the I–V relationship and Ca2 þ-dependent inactivation unchanged.
+Moreover, after pretreatment with the B2R antagonist JE049, ATP was still able to stimulate the TRPV5 currents, indirectly demonstrating the speciﬁcity of TK stimulation via the B2R.
+TK increases cell surface expression of TRPV5 by delaying channel retrieval The effect of TK on the amount of TRPV5 channel expressed at the plasma membrane was investigated in HEK293 cells.
+TRPV5-transfected cells were incubated with 100 nM TK alone or in combination with 1 mM JE049 for 1 h and then subjected to cell surface biotinylation.
+Biotinylated cell lysates were precipitated with neutravidin-agarose beads and immunoblotted for TRPV5.
+Mock-transfected and non-biotin-treated cells were used as negative controls.
+TK treatment enhanced TRPV5 expression in the biotinylated fraction, whereas JE049 abolished this effect (Figure 7A, left panel).
+Importantly, TRPV5 was equally expressed in total cell lysates of all tested conditions (Figure 7A, right panel).
+The observed increase in cell surface expression of TRPV5 by TK could be due to either an enhanced trafﬁcking from the Golgi apparatus to the cell surface or a reduction in channel retrieval from the plasma membrane.
+The kinetics of cellsurface retrieval was measured in HEK293 cells using half-life cell-surface biotinylation.
+After a 1 h TK treatment, the retrieval of TRPV5 channel from the plasma membrane was decreased by 71, 46 and 17% (Po0.05, n ¼ 3 blots) at the time points of 1, 3 and 6 h, respectively (Figure 7B).
+TRPV5 expression in cell lysates was identical in all tested conditions (Figure 7C).
+These results suggested that TK increases cell surface expression of TRPV5 by delaying channel retrieval from the plasma membrane.
+TRPV5 PKC mutants S299A and S654A are insensitive to TK treatment The effect of TK on the TRPV5 PKC mutants S299A and S654A was investigated in HEK293 cells by half-life analysis.
+TRPV5 WT, S299A and S654A transfected cells were incubated with or without 100 nM TK for 1 h and then the kinetics of cell-surface retrieval was measured in HEK293 cells using half-life cell-surface biotinylation.
+Without TK treatment (Figure 8A), the plasma membrane expression of TRPV5 WT, S299A and S654A was decreased to a similar extent at the time points of 1, 3, 6 and 12 h.
+Interestingly, with TK treatment (Figure 8B), the retrieval of TRPV5 WT channel from the plasma membrane was decreased, but retrieval of S299A and S654A was not altered.
+TRPV5 WT, S299A and S654A expression in cell lysates was identical in all tested conditions (data not shown).
+These results indicated that the Tissue kallikrein stimulates TRPV5 activity D Gkika et al A B C Time (s) * * 100 4 3 2 1 V (mV) 0 –100 –100 –50 50 100 –100 I (pA/pF) –200 –200 –300 –300 –400 –400 0 –500 –500 Figure 6 B2R confers speciﬁcity to TK-dependent stimulation of TRPV5 activity.
+(A) Averaged Ca2 þ currents measured with 10 mM Ca2 þ in the extracellular solution during a 3 s step to 100 mV from a holding potential of þ 70 mV in TRPV5-transfected HEK293 cells treated with 1 mM ATP (dotted trace), treated with 1 mM ATP and 1 mM of the B2R antagonist JE049 (dashed line) or non-treated CTRL (solid trace).
+(B) I–V relationships measured from 450 ms voltage ramps in 10 mM Ca2 þ-containing solution in TRPV5-transfected HEK293 cells treated with ATP (dotted trace), treated with ATP and JE049 (dashed trace) or non-treated (solid trace) with ATP.
+(C) Average density of the Ca2 þ peak current measured as in (B) was 300754 pA/pF for ATP-treated cells and 322765 pA/pF for ATP and JE049, compared to 190723 pA/pF (n ¼ 15 cells) for CTRL cells. *Po0.05 versus CTRL.
+TK+JE049 TK+JE049 A w/o biotin w/o biotin CTRL CTRL Mock Mock TK TK kDa 100 75 Total cell lysates Plasma membrane B kDa 0 h 1 h 3 h 6 h 12 h 0 h 1 h 3 h 6 h 12 h 100 75 No treatment Treatment with TK Plasma membrane C kDa 0 h 1 h 3 h 6 h 12 h 0 h 1 h 3 h 6 h 12 h 75 No treatment Treatment with TK Total cell lysates Figure 7 TK affects the plasma membrane expression of TRPV5.
+(A) TRPV5-transfected HEK293 cells were treated with 100 nM TK with or without 1 mM JE049.
+Cells were subjected to cell surface biotinylation and after lysis precipitated with neutravidin-agarose beads.
+TRPV5 expression was analyzed by immunoblot for the plasma membrane fraction (left panel) and for the total cell lysates (right panel).
+As negative controls, mock cells were used and biotin was omitted in the procedure.
+(B, C) TK treated or non-treated TRPV5-transfected cells were subjected to biotinylation.
+Cells were immediately homogenized (time point 0), or further cultured for 1, 3, 6 and 12 h.
+Subsequently, the cells were lysed, following immunoprecipitation with neutravidin-agarose beads and TRPV5 expression of plasma membrane (B) and total lysates (C) was visualized by immunoblot analysis.
+TK effect of delaying channel retrieval from the plasma membrane was abolished in TRPV5 PKC mutants S299A and S654A.
+The EMBO Journal VOL 25 | NO 20 | 2006 &2006 European Molecular Biology Organization 4712 400 300 I (pA/pF) I (pA/pF) 200 100 ATP+JE049 CTRL ATP A kDa 0 h 1 h 3 h 6 h 12 h 0 h 1 h 3 h 6 h 12 h 0 h 1 h 3 h 6 h 12 h 100 75 S654A S299A WT B kDa 0 h 1 h 3 h 6 h 12 h 0 h 1 h 3 h 6 h 12 h 0 h 1 h 3 h 6 h 12 h 100 75 WT+TK S654A+TK S299A+TK Figure 8 TK does not affect the plasma membrane expression of TRPV5 PKC mutants S299A and S654A.
+TRPV5 WT, S299A and S654A-transfected HEK293 cells were treated for 1 h with vehicle (A) or with (B) 100 nM TK.
+Subsequently, cells were subjected to cell-surface biotinylation and then homogenized at 0, 1, 3, 6 and 12 h after biotinylation.
+Subsequently, cells were immediately homogenized (time point 0), or further cultured for 1, 3, 6 and 12 h.
+Then, the cells were lysed, following immunoprecipitation with neutravidin-agarose beads and TRPV5 expression of plasma membrane was visualized by immunoblot analysis.
+The expression of TRPV5 in the cell lysates was similar in the various conditions (data not shown).
+Discussion The present study showed that extracellular TK stimulates TRPV5-mediated Ca2 þ reabsorption by activating the B2R and subsequently the DAG/PKC pathway resulting in accumulation of TRPV5 channels at the cell surface.
+This conclusion is based on the following experimental observations: (i) Urinary Ca2 þ excretion in mice is inversely related to the expression of TK; (ii) TK stimulates Ca2 þ reabsorption in primary cultures of renal CNT/CCD cells, which can be blocked by the B2R antagonist JE049; (iii) the stimulatory effect of TK is mediated by the PLC/DAG/PKC pathway and requires the two conserved PKC sites S299 and S654 in TRPV5; and (iv) TK enhances Ca2 þ transport by increasing TRPV5 abundance at the plasma membrane.
+TK stimulated TRPV5-mediated Ca2 þ transport via the B2R receptor.
+The physiological relevance of this latter ﬁnding is substantiated by the co-localization of B2R with TK (Figueroa et al, 1995) and TRPV5 (Hoenderop et al, 2003) in DCT and CNT.
+B2R belongs to the seven-transmembrane domain G protein-coupled receptor superfamily (Hess et al, 1992) and signals via Gaq protein with consequent activation of PLC.
+PLC catalyzes the hydrolysis of phosphatidylinositol4,5-biphosphate (PIP2) in inositol trisphosphate (IP3) and DAG (Blaukat, 2003).
+Commonly, IP3 releases Ca2 þ from the endoplasmic reticulum stores, while DAG activates PKC (Blaukat, 2003).
+Certainly, our results show that TRPV5 activation requires PIP2 breakdown following B2R stimulation and relies on DAG as a downstream effector.
+Subsequently, DAG increases TRPV5 activity via PKC phosphorylation of the channel since potential PKC phosphorylation deﬁcient mutants of TRPV5 at positions S299 and S654 lack the TK effect.
+This is the ﬁrst study demonstrating that TRPV5 is activated through its PKC phosphorylation sites.
+Among the six predicted phosphorylation sites in the TRPV5 sequence, two serines, S299 and S654, are critical for TRPV5 activation by TK.
+Importantly, TRPV5 closest homolog, TRPV6, did not respond to TK (data not shown).
+Since the second serine (S654) is not conserved in TRPV6, both serines are apparently critical for stimulation of TRPV5 by TK.
+In addition, 24-h preincubation with PMA downregulates a, b and e isoforms of PKC, but not PKC z (Frecker et al, 2005).
+This latter PKC isoform is presumably involved in TK increase of TRPV5 currents since the stimulatory effect of PKC was similar in PMA-pretreated and control cells.
+Interestingly, stimulation of active Ca2 þ transport in primary cultures of renal CNT/CCD also involves PMA-insensitive PKC isotypes (Hoenderop et al, 1999) among which the isotype PKC z can be activated by B2R (Christopher et al, 2001).
+However, B2R knockout mice (B2R/) mice showed no change in urine Ca2 þ excretion (Picard et al, 2005), in contrast with TK/ mice, suggesting that compensation mechanisms could mask the TK effect on the Ca2 þ balance in these knockout mice.
+For instance, it has been shown that in these knockout mice a compensatory induction of the B1 receptor occurs that could theoretically be a new target for TK (Duka et al, 2001).
+Alternatively, TK exerts its in vivo effect via a mechanism independent of the B2R.
+Previous studies showed that TRP channels can be activated by different signaling molecules of the PLC pathway.
+For example, the three canonical TRP members TRPC3, 6 and 7 are characterized by their sensitivity to DAG (Hofmann et al, 1999).
+Alternatively, the vanilloid and melastatine members of TRP family, TRPV1 (Chuang et al, 2001), TRPV5 (Lee et al, 2005), TRPM4 (Nilius et al, 2006), TRPM5 (Liu and Liman, 2003), TRPM7 (Runnels et al, 2002) and TRPM8 (Liu and Qin, 2005), can be directly regulated by PIP2.
+Thus, in vivo TRPV5 activation by PIP2 (Lee et al, 2005) or DAG/PKC could adjust TRPV5 activity in response to physiological ﬂuctuations.
+In addition, Ca2 þ entering the cell through TRPV5 could prevent the electrostatic interaction between the negatively charged PIP2 and the channel by screening the negative charge on the lipid head group, as proposed for Mg2 þ and TRPM7 (Kozak and Cahalan, 2003).
+Stimulation of Ca2 þ transport through TRPV5 upon TK action could be the result of an increase in either open probability of the channel or in expression of TRPV5 at the plasma membrane.
+Surface biotinylation analysis showed &2006 European Molecular Biology Organization The EMBO Journal VOL 25 | NO 20 | 2006 4713 Tissue kallikrein stimulates TRPV5 activity D Gkika et al that TK increases the amount of TRPV5 channels at the plasma membrane.
+Thus, PKC activation of TRPV5 following the TK application would regulate the balance between constitutive exocytosis and endocytosis in favor of the former leading to the accumulation of TRPV5 at the cell surface.
+Similarly, the epidermal growth factor prevents the internalization of plasma membrane TRPC3 (Smyth et al, 2006).
+The role of the cytoskeleton in this translocation process is presently unknown.
+It is possible that PKC-dependent phosphorylation of TRPV5 leads to activation of motor proteins that transport the channels towards the plasma membrane.
+This process could involve the FKBP52 protein, characterized previously as a TRPV5 regulatory protein (Gkika et al, 2006), since FKBP52 is known to interact with the motor protein dynein (Czar et al, 1995; Silverstein et al, 1999).
+Interestingly, TRPM7 associates to the actomyosin cytoskeleton upon BK stimulation regulating cell adhesion (Clark et al, 2006).
+Remarkably, the protein synaptotagmin has been proposed to regulate the exocytosis of TRPC5 (Strubing et al, 2001).
+However, the cytoskeletal elements and the motor proteins participating in the incorporation of TRPV5 in the plasma membrane remain to be identiﬁed.
+Furthermore, accumulation of channels at the cell surface can also occur by increased incorporation into the plasma membrane.
+Indeed, PKC potentiation of TRPV1 promotes the recruitment of a channel vesicular pool to the cell surface (Morenilla-Palao et al, 2004).
+This exocytosis process of TRPV1 is dependent on the soluble N-ethylmaleimide-sensitive-factor attachment proteins receptor (Morenilla-Palao et al, 2004), known to act as membrane recognition molecules and acceptors for vesicle trafﬁcking, docking and fusion (Duman and Forte, 2003).
+It would be interesting to investigate the role of similar scaffold proteins in the assembly of TRPV5 and PKC upon TK treatment, considering that such signaling pathways are currently indicated to function in spatially distinct microdomains (Ambudkar, 2006).
+For instance, the A-kinase-anchoring protein has been described to coordinate the subcellular localization of second messenger-regulated enzymes, such as PKC in order to modulate the activity of K þ channel, KCNQ/M, upon agonist stimulation via Gq-coupled pathway (Hoshi et al, 2005).
+The aforementioned data are in support of plasma membrane recycling of TRPV5 protein as mechanism of channel regulation.
+A tight control of TRPV5 activity is of primordial importance for body Ca2 þ homeostasis, since TRPV5 constitutes the ﬁne-tuned Ca2 þ entry step in active Ca2 þ reabsorption (Hoenderop et al, 2005).
+Besides the hormonal regulation of TRPV5, accessory proteins play a role in modulating channel trafﬁcking and activity (van de Graaf et al, 2003; Gkika et al, 2004).
+Together with a recent report on the b-glucuronidase klotho (Chang et al, 2005), our study introduces a new mechanism of TRPV5 regulation, which is based on extracellular enzymatic activation.
+TK and klotho colocalize with TRPV5 in the distal part of the nephron where they activate the channel from the luminal side.
+A comparable enzymatic regulation is described for the epithelial Na þ channel, ENaC, present in CNT, by the channel activating proteases, CAP-1, CAP-2 and CAP-3 (Rossier, 2004).
+Unlike the protease CAP and the b-glucuronidase klotho, TK stimulates TRPV5 indirectly via activation of the B2R that then induces a redistribution of TRPV5 channels towards the plasma membrane.
+On the contrary, CAPs, which are mem- Tissue kallikrein stimulates TRPV5 activity D Gkika et al Figure 9 Schematic diagram of TK stimulatory effect on TRPV5.
+TK activates the B2R and subsequently PLC, leading to the hydrolysis of PIP2 in IP3 and DAG.
+DAG induces subsequently the phosphorylation of TRPV5 through PKC-dependent mechanism with consequent stabilization of TRPV5 channel in the plasma membrane.
+The increased number of channels at the plasma membrane is the result delayed channel retrieval ensuing enhanced Ca2 þ transport through TRPV5. brane-bound serine proteases, act directly on the channel gating by enhancing the open probability of ENaC (Vuagniaux et al, 2002) to stimulate epithelial Na þ absorption.
+Likewise, klotho directly activates TRPV5 by enzymatic modiﬁcation of the N-glycan to stabilize TRPV5 channels in the plasma membrane (Chang et al, 2005).
+Interestingly, we showed that an increase in Na þ supply induced a Ca2 þ wasting in WT mice.
+It is well know that a high Na þ diet increases the plasma volume that triggers the renin–angiotensin–aldosterone system (Nijenhuis et al, 2005).
+These hormones will reduce the reabsorption of Na þ and consequently Ca2 þ in the proximal tubules as a negative feedback response.
+Ultimately, this will increase the urinary excretion of Ca2 þ.
+However, the anticipated calciuria was not observed in TK/ mice, possibly these mice cannot further increase their urinary Ca2 þ excretion.
+In addition, the rates of urinary Ca2 þ excretion in WT and TK/ mice were similar on a high Na þ diet, whereas they markedly differed on a normal Na þ diet.
+This strongly supports the fact that TK participates in the renal response to a high Na þ diet and to the attendant decrease in urinary Ca2 þ reabsorption.
+Here, we demonstrated that TK displays autocrine or paracrine stimulation of active Ca2 þ reabsorption in a dose-dependent manner.
+As shown in the mice models, reduction in TK expression increases urinary Ca2 þ excretion due to impaired tubular Ca2 þ reabsorption.
+Conversely, genetic ablation of TRPV5 doubled the renal expression of TK possibly due to counterbalance the signiﬁcant Ca2 þ wasting observed in the TRPV5/ mice by maximally stimulating the process of Ca2 þ reabsorption.
+Indeed, an increase in dietary Ca2 þ intake as an alternative maneuver to offset the renal Ca2 þ loss in TRPV5/ mice prevented the compensatory increase in TK expression.
+These results underline the role of TK during Ca2 þ restriction.
+It is, therefore, interesting to study the Ca2 þ excretion in humans with a genetically reduced TK activity.
+In this respect, a loss-offunction polymorphism of the TK gene in which the activesite arginine at position 53 is changed into a histidine (R53H), reduces by 50–60% TK activity is interesting (Slim et al, The EMBO Journal VOL 25 | NO 20 | 2006 &2006 European Molecular Biology Organization 4714 2002).
+Partial genetic deﬁciency in TK activity of the R53H subjects is associated with a form of arterial dysfunction (Azizi et al, 2005).
+TK is well known as a vasodilator factor of renal cortical blood vessels through BK production, while abnormalities of TK levels has long been documented in the pathogenesis of hypertension (Chao and Chao, 2005).
+It is therefore tempting to speculate that TK stimulation of TRPV5-mediated Ca2 þ reabsorption plays a role in TK hypotensive action, since urinary Ca2 þ leak has been correlated with higher baseline systolic and diastolic blood pressures (McCarron and Reusser, 1999).
+In conclusion, our data demonstrated that TK reduces urinary Ca2 þ excretion by an autocrine and paracrine stimulation of TRPV5-mediated Ca2 þ reabsorption explaining the hypercalciuria in TK/ mice.
+Figure 9 illustrates the molecular pathway linking TK to stimulation of TRPV5, as elucidated in the present study.
+TK activates the B2R and through the PLC derived-messenger DAG initiates the phosphorylation of the TRPV5 PKC sites S299 and S654.
+Subsequently, Ca2 þ inﬂux through TRPV5 is enhanced by the accumulation and stabilization of the channel at the plasma membrane.
+Thus, TK-directed translocation of TRPV5 channels constitutes a mechanism by which renal cells can ﬁne-tune the Ca2 þ reabsorption.
+Materials and methods Animal experiments TK/ mice were produced as previously described (Meneton et al, 2001; Picard et al, 2005) and fed ad libitum two Na þ diets containing 0.3% w/w or 3% w/w for 14 days.
+Subsequently, 24 h urine was collected from TK/ and TK þ / þ mice housed in metabolic cages and blood was obtained by orbital puncture.
+Measurements of biological parameters in the animals plasma and urine were performed as previously described (Picard et al, 2005).
+Urinary Na þ, Ca2 þ and Mg2 þ excretion was expressed as ratios to urinary creatinine excretion to take into account the variations in urine collection.
+TRPV5/ mice were generated as described previously (Hoenderop et al, 2003).
+At the age of 4 weeks, mice were fed ad libitum two diets containing 0.02% w/w or 2% w/w Ca2 þ for 5 weeks and were subsequently placed in metabolic cages.
+At 24 h urine samples were collected and subjected to TCA precipitation.
+The animal ethics board of the Radboud University Nijmegen approved all animal experimental procedures.
+Urine protein precipitation by TCA Of the 24 h urine volume collected of TRPV5/ mice, 10% v/v was centrifuged at 200 g for 10 min at 41C to remove cell debris.
+Proteins in the urine were precipitated using ice-cold TCA (Acros organics, NJ, USA).
+The TCA mixture was centrifuged at 13 000 g for 10 min at 41C, and the pellet was subsequently washed with 300 ml acetone.
+Next, the pellet was air-dried for approximately 3 min, dissolved in Laemmli buffer containing 0.1 M DTT and 150 mM Tris (pH 8.8), and analyzed by immunoblot analysis for the expression of TK using a rabbit anti-TK antibody (Calbiochem, San Diego, CA, USA).
+Immunopositive bands were scanned using an imaging densitometer to determine pixel density (Molecular Analyst Software, BioRad Laboratories, Hercules, CA).
+DNA constructs and cell culture The TRPV5 pCINeo/IRES-GFP constructs were generated as described previously (van de Graaf et al, 2003).
+Single and combined PKC mutants were generated by alanine substitution of the six putative phosphorylation sites of TRPV5 (S144A, S299A, S316A, S654A, S664A, S698A) using in vitro mutagenesis (QuickChange Site-Directed Mutagenesis kit, Stratagene, La Jolla, CA, USA).
+The B2R pcDNA3 was a kind gift from Professor G Erdo¨s, MD (Department of Pharmacology, University of Illinois, Chicago, USA).
+HEK293 cells were transfected at 70% of conﬂuency using polyethylenimine (Polysciences, Inc., Warrington, USA) or Lipofectamin 2000 (Invitrogen Life Technologies, Breda, The Netherlands).
+After 48–60 h, cells were used for 45Ca2 þ uptake assays, patchclamp and/or biotinylation experiments.
+Prior to the assays, cells were incubated for 1 h in serum-free medium containing the particular compound.
+Transcellular Ca2 þ transport in renal primary cultures CNT/CCD tubules were immunodissected from kidney cortex of New Zealand White rabbits (B0.5 kg) using antibody R2G9 and then placed in primary culture on permeable ﬁlters (0.33 cm2; Costar, Cambridge, MA, USA) as described before (Bindels et al, 1991).
+At conﬂuence, monolayers were used for the transepithelial Ca2 þ transport assay as previously described (Bindels et al, 1991).
+Transepithelial potential difference and resistance were checked before and after transport measurement to conﬁrm the integrity of the monolayer. 45Ca2 þ uptake assay HEK293 cells were transfected with TRPV5 pCINeo/IRES-GFP or pCINeo/IRES-GFP cDNA.
+Ca2 þ uptake was determined in uptake medium (110 mM NaCl, 5 mM KCl, 1.2 mM MgCl2, 0.1 mM CaCl2, 10 mM Na-acetate, 2 mM NaH2PO4, 20 mM HEPES–Tris, pH 7.4 supplemented with 10 mM felodipine, 10 mM methoxy-verapamil, 1 mM BaCl2 and 1 mCi/ml 45CaCl2) for 10 min at room temperature (20–251C).
+Each well was washed extensively with stop buffer (110 mM NaCl, 5 mM KCl, 1.2 mM MgCl2, 0.5 mM CaCl2, 1.5 mM LaCl3, 10 mM Na-acetate, 20 mM HEPES–Tris, pH 7.4) at 41C, incubated with 0.05% w/v SDS and the lysates were counted for radioactivity using liquid scintillation.
+Electrophysiology and solutions Patch-clamp experiments were performed as described previously (Vennekens et al, 2000) in the tight seal whole-cell conﬁguration at
